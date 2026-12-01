@@ -1,0 +1,5 @@
+.
+sha256(cpf): 20 de 20 revertidos em 10^4 candidatos
+.hmac com a chave errada: 0; com a chave vazada: 20 de 20
+.
+3 passed in 0.07s

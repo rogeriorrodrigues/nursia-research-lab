@@ -1,0 +1,8 @@
+M1 sha256(cpf)                             regiao 8     100,000,000 candidatos    105 revertidos      18.9 s    5,291,470 h/s
+M2 sha256(sal fixo + cpf)                  regiao 8     100,000,000 candidatos    105 revertidos      19.0 s    5,267,467 h/s
+M3 hmac_sha256(chave, cpf), chave vazada   regiao 8     100,000,000 candidatos    105 revertidos      48.4 s    2,064,480 h/s
+M3 hmac_sha256(chave, cpf), chave errada   regiao 8     100,000,000 candidatos      0 revertidos      46.6 s    2,145,355 h/s
+M1 sha256(cpf)                             completo   1,000,000,000 candidatos   1000 revertidos     147.0 s    6,800,716 h/s
+M4 scrypt(n=2**14): 37.17 ms por hash; estimativa região: 1032.4 h, espaço inteiro: 430.2 dias (1 núcleo)
+
+CPFs sintéticos: 1000 · na região 8: 105 · Python 3.11.18 · 4 CPUs · 4 processos

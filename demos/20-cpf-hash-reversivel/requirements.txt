@@ -1,0 +1,2 @@
+# A demo só usa a biblioteca padrão do Python (3.11 ou mais novo).
+pytest==8.3.4
