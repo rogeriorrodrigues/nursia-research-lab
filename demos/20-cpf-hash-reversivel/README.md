@@ -2,7 +2,7 @@
 
 Muita base que vai pra treino de modelo, pra painel ou pra parceiro troca o CPF por um `sha256(cpf)` e chama isso de pseudonimização. O CPF tem 9 dígitos de base e 2 verificadores calculados, então só existem 10⁹ CPFs válidos. Esta demo pseudonimiza 1.000 CPFs sintéticos de quatro jeitos e ataca cada um com o que um atacante teria em mãos se copiasse a tabela: enumera os CPFs válidos, calcula o hash e confere.
 
-Resultado (01/12/2026, Linux, 4 núcleos, Python 3.11.18, só biblioteca padrão): com `sha256(cpf)` puro, os **10⁹ candidatos** foram testados em **147,0 s** e **1.000 de 1.000** CPFs voltaram. Sal fixo guardado junto da tabela não mudou nada (105 de 105 na região fiscal 8, mesmo tempo). Com **HMAC-SHA256 e a chave fora da tabela**, o ataque com uma chave errada reverteu **0**; com a chave vazada, **105 de 105**. O `scrypt` (n=2¹⁴) custou **37,17 ms por hash**: pela conta, uns **430 dias** de um núcleo pro espaço inteiro (estimativa, não enumerado).
+Resultado (30/11/2026 à noite, horário de Brasília; Linux, 4 núcleos, Python 3.11.18, só biblioteca padrão): com `sha256(cpf)` puro, os **10⁹ candidatos** foram testados em **147,0 s** e **1.000 de 1.000** CPFs voltaram. Sal fixo guardado junto da tabela não mudou nada (105 de 105 na região fiscal 8, mesmo tempo). Com **HMAC-SHA256 e a chave fora da tabela**, o ataque com uma chave errada reverteu **0**; com a chave vazada, **105 de 105**. O `scrypt` (n=2¹⁴) custou **37,17 ms por hash**: pela conta, uns **430 dias** de um núcleo pro espaço inteiro (estimativa, não enumerado).
 
 *English: Brazil's CPF tax ID has only 10^9 valid values (9 base digits plus 2 computed check digits). On a 4-core Linux machine, plain `sha256(cpf)` over 1,000 synthetic CPFs was fully reversed (1,000/1,000) by enumerating all 10^9 candidates in 147.0 s with Python's standard library. A fixed salt stored with the table changed nothing. HMAC-SHA256 with the key kept elsewhere: 0 reversed with a wrong key, all reversed with the leaked key. scrypt (n=2^14) cost 37.17 ms per hash, about 430 single-core days for the full space (estimate, not enumerated).*
 
@@ -72,7 +72,7 @@ Saída completa em [`results/resultado.txt`](results/resultado.txt) e [`results/
 ## Fonte
 
 - Python 3.11, módulos `hashlib` e `hmac` da biblioteca padrão (PSF License). Documentação: `Doc/library/hashlib.rst` e `Doc/library/hmac.rst` no repositório do CPython.
-- Lei 13.709/2018 (LGPD), art. 5º, III e XI; art. 12; art. 13, §4º. O site do Planalto não abriu nesta sessão; o texto foi lido numa cópia pública em Markdown no GitHub, em 01/12/2026.
+- Lei 13.709/2018 (LGPD), art. 5º, III e XI; art. 12; art. 13, §4º. O site do Planalto não abriu nesta sessão; o texto foi lido numa cópia pública em Markdown no GitHub, em 30/11/2026.
 
 ## Licença e crédito
 
