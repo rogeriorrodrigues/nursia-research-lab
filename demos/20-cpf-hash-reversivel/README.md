@@ -65,7 +65,7 @@ Saída completa em [`results/resultado.txt`](results/resultado.txt) e [`results/
 - **Python puro, CPU, 4 processos.** É o piso, não o teto. Ferramenta de quebra de hash em GPU faz muito mais hashes por segundo. Se o meu Python reverteu tudo em 2 min e meio, um atacante com GPU não demora mais.
 - **O scrypt não foi enumerado.** Os 430 dias são conta: custo médio por hash vezes 10⁹. Com muitos núcleos o tempo cai na mesma proporção. Hash lento compra tempo; não transforma CPF em dado anonimizado.
 - **HMAC só vale o que a guarda da chave vale.** Com a chave vazada, a tabela volta igual ao SHA-256 puro. A demo gera a chave com `os.urandom` e não grava.
-- **Formato do CPF.** A demo usa 11 dígitos sem pontuação. Se a base usa `123.456.789-09`, o atacante testa os dois formatos e dobra o custo. Só isso.
+- **Formato do CPF.** A demo usa 11 dígitos sem pontuação. Se a base usa o formato com pontuação (`XXX.XXX.XXX-XX`), o atacante testa os dois formatos e dobra o custo. Só isso.
 - **Não é parecer jurídico.** A LGPD define pseudonimização (art. 13, §4º) e dado anonimizado (art. 5º, III, e art. 12). A demo mede o esforço técnico; o enquadramento é com o seu jurídico e o seu encarregado.
 - **Dado sintético.** CPFs válidos pelo algoritmo e sorteados com semente fixa. Um número válido pode coincidir com o de alguém real; por isso nenhum é impresso nem gravado.
 
