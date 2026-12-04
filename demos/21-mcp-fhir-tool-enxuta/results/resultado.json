@@ -1,0 +1,574 @@
+{
+  "bundle": {
+    "Patient": 20,
+    "Observation": 269,
+    "Condition": 38
+  },
+  "partida_ms": 447,
+  "tools_list_tokens": {
+    "cruas": {
+      "o200k_base": 207,
+      "cl100k_base": 205
+    },
+    "enxutas": {
+      "o200k_base": 255,
+      "cl100k_base": 256
+    }
+  },
+  "certas": {
+    "cru": 10,
+    "enxuta": 10
+  },
+  "tokens_total": {
+    "cru": {
+      "o200k_base": 3870,
+      "cl100k_base": 3818
+    },
+    "enxuta": {
+      "o200k_base": 257,
+      "cl100k_base": 262
+    }
+  },
+  "identificadores_total": {
+    "cru": {
+      "cpf": 2,
+      "cns": 2,
+      "nome": 20,
+      "telefone": 2,
+      "endereco": 2,
+      "nascimento": 4
+    },
+    "enxuta": {
+      "cpf": 0,
+      "cns": 0,
+      "nome": 0,
+      "telefone": 0,
+      "endereco": 0,
+      "nascimento": 0
+    }
+  },
+  "perguntas_com_cpf": {
+    "cru": 2,
+    "enxuta": 0
+  },
+  "perguntas_com_nome": {
+    "cru": 10,
+    "enxuta": 0
+  },
+  "busca_sem_filtro_pac01": {
+    "observations": 12,
+    "tokens": {
+      "o200k_base": 2138,
+      "cl100k_base": 2119
+    }
+  },
+  "perguntas": [
+    {
+      "n": 1,
+      "pergunta": "Quantos anos tem pac-01?",
+      "gabarito": 71,
+      "cru": {
+        "tool": "fhir_ler_patient",
+        "args": {
+          "id": "pac-01"
+        },
+        "resposta": 71,
+        "certa": true,
+        "tokens": {
+          "o200k_base": 263,
+          "cl100k_base": 265
+        },
+        "bytes": 840,
+        "identificadores": {
+          "cpf": 1,
+          "cns": 1,
+          "nome": 1,
+          "telefone": 1,
+          "endereco": 1,
+          "nascimento": 2
+        }
+      },
+      "enxuta": {
+        "tool": "paciente_resumo",
+        "args": {
+          "id": "pac-01"
+        },
+        "resposta": 71,
+        "certa": true,
+        "tokens": {
+          "o200k_base": 17,
+          "cl100k_base": 17
+        },
+        "bytes": 45,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 0,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      }
+    },
+    {
+      "n": 2,
+      "pergunta": "Qual o sexo de pac-02?",
+      "gabarito": "male",
+      "cru": {
+        "tool": "fhir_ler_patient",
+        "args": {
+          "id": "pac-02"
+        },
+        "resposta": "male",
+        "certa": true,
+        "tokens": {
+          "o200k_base": 265,
+          "cl100k_base": 267
+        },
+        "bytes": 844,
+        "identificadores": {
+          "cpf": 1,
+          "cns": 1,
+          "nome": 1,
+          "telefone": 1,
+          "endereco": 1,
+          "nascimento": 2
+        }
+      },
+      "enxuta": {
+        "tool": "paciente_resumo",
+        "args": {
+          "id": "pac-02"
+        },
+        "resposta": "male",
+        "certa": true,
+        "tokens": {
+          "o200k_base": 17,
+          "cl100k_base": 17
+        },
+        "bytes": 45,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 0,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      }
+    },
+    {
+      "n": 3,
+      "pergunta": "Última HbA1c de pac-03 (data e valor)?",
+      "gabarito": [
+        "2026-09-03",
+        7.8
+      ],
+      "cru": {
+        "tool": "fhir_buscar_observation",
+        "args": {
+          "paciente": "pac-03",
+          "codigo": "4548-4"
+        },
+        "resposta": [
+          "2026-09-03",
+          7.8
+        ],
+        "certa": true,
+        "tokens": {
+          "o200k_base": 898,
+          "cl100k_base": 892
+        },
+        "bytes": 2939,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 5,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      },
+      "enxuta": {
+        "tool": "ultimas_medidas",
+        "args": {
+          "paciente": "pac-03",
+          "loinc": "4548-4"
+        },
+        "resposta": [
+          "2026-09-03",
+          7.8
+        ],
+        "certa": true,
+        "tokens": {
+          "o200k_base": 23,
+          "cl100k_base": 23
+        },
+        "bytes": 49,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 0,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      }
+    },
+    {
+      "n": 4,
+      "pergunta": "Última pressão sistólica de pac-03 (data e valor)?",
+      "gabarito": [
+        "2026-05-12",
+        158.2
+      ],
+      "cru": {
+        "tool": "fhir_buscar_observation",
+        "args": {
+          "paciente": "pac-03",
+          "codigo": "8480-6"
+        },
+        "resposta": [
+          "2026-05-12",
+          158.2
+        ],
+        "certa": true,
+        "tokens": {
+          "o200k_base": 746,
+          "cl100k_base": 737
+        },
+        "bytes": 2520,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 4,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      },
+      "enxuta": {
+        "tool": "ultimas_medidas",
+        "args": {
+          "paciente": "pac-03",
+          "loinc": "8480-6"
+        },
+        "resposta": [
+          "2026-05-12",
+          158.2
+        ],
+        "certa": true,
+        "tokens": {
+          "o200k_base": 26,
+          "cl100k_base": 26
+        },
+        "bytes": 56,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 0,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      }
+    },
+    {
+      "n": 5,
+      "pergunta": "Peso mais recente de pac-04 (data e valor)?",
+      "gabarito": [
+        "2026-07-06",
+        88.1
+      ],
+      "cru": {
+        "tool": "fhir_buscar_observation",
+        "args": {
+          "paciente": "pac-04",
+          "codigo": "29463-7"
+        },
+        "resposta": [
+          "2026-07-06",
+          88.1
+        ],
+        "certa": true,
+        "tokens": {
+          "o200k_base": 358,
+          "cl100k_base": 357
+        },
+        "bytes": 1221,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 2,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      },
+      "enxuta": {
+        "tool": "ultimas_medidas",
+        "args": {
+          "paciente": "pac-04",
+          "loinc": "29463-7"
+        },
+        "resposta": [
+          "2026-07-06",
+          88.1
+        ],
+        "certa": true,
+        "tokens": {
+          "o200k_base": 23,
+          "cl100k_base": 23
+        },
+        "bytes": 51,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 0,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      }
+    },
+    {
+      "n": 6,
+      "pergunta": "pac-03 tem diabetes tipo 2 ativo?",
+      "gabarito": true,
+      "cru": {
+        "tool": "fhir_buscar_condition",
+        "args": {
+          "paciente": "pac-03"
+        },
+        "resposta": true,
+        "certa": true,
+        "tokens": {
+          "o200k_base": 190,
+          "cl100k_base": 184
+        },
+        "bytes": 678,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 1,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      },
+      "enxuta": {
+        "tool": "condicoes",
+        "args": {
+          "paciente": "pac-03"
+        },
+        "resposta": true,
+        "certa": true,
+        "tokens": {
+          "o200k_base": 34,
+          "cl100k_base": 36
+        },
+        "bytes": 97,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 0,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      }
+    },
+    {
+      "n": 7,
+      "pergunta": "pac-01 tem diabetes tipo 2 ativo?",
+      "gabarito": false,
+      "cru": {
+        "tool": "fhir_buscar_condition",
+        "args": {
+          "paciente": "pac-01"
+        },
+        "resposta": false,
+        "certa": true,
+        "tokens": {
+          "o200k_base": 203,
+          "cl100k_base": 194
+        },
+        "bytes": 713,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 1,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      },
+      "enxuta": {
+        "tool": "condicoes",
+        "args": {
+          "paciente": "pac-01"
+        },
+        "resposta": false,
+        "certa": true,
+        "tokens": {
+          "o200k_base": 1,
+          "cl100k_base": 1
+        },
+        "bytes": 2,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 0,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      }
+    },
+    {
+      "n": 8,
+      "pergunta": "Desde quando pac-02 tem hipertensão?",
+      "gabarito": "2022-08-08",
+      "cru": {
+        "tool": "fhir_buscar_condition",
+        "args": {
+          "paciente": "pac-02"
+        },
+        "resposta": "2022-08-08",
+        "certa": true,
+        "tokens": {
+          "o200k_base": 186,
+          "cl100k_base": 180
+        },
+        "bytes": 672,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 1,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      },
+      "enxuta": {
+        "tool": "condicoes",
+        "args": {
+          "paciente": "pac-02"
+        },
+        "resposta": "2022-08-08",
+        "certa": true,
+        "tokens": {
+          "o200k_base": 32,
+          "cl100k_base": 34
+        },
+        "bytes": 94,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 0,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      }
+    },
+    {
+      "n": 9,
+      "pergunta": "A glicose de jejum de pac-05 subiu entre as duas últimas medidas?",
+      "gabarito": false,
+      "cru": {
+        "tool": "fhir_buscar_observation",
+        "args": {
+          "paciente": "pac-05",
+          "codigo": "1558-6"
+        },
+        "resposta": false,
+        "certa": true,
+        "tokens": {
+          "o200k_base": 558,
+          "cl100k_base": 548
+        },
+        "bytes": 1825,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 3,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      },
+      "enxuta": {
+        "tool": "ultimas_medidas",
+        "args": {
+          "paciente": "pac-05",
+          "loinc": "1558-6",
+          "n": 2
+        },
+        "resposta": false,
+        "certa": true,
+        "tokens": {
+          "o200k_base": 47,
+          "cl100k_base": 47
+        },
+        "bytes": 109,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 0,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      }
+    },
+    {
+      "n": 10,
+      "pergunta": "pac-01 já teve sinusite?",
+      "gabarito": true,
+      "cru": {
+        "tool": "fhir_buscar_condition",
+        "args": {
+          "paciente": "pac-01"
+        },
+        "resposta": true,
+        "certa": true,
+        "tokens": {
+          "o200k_base": 203,
+          "cl100k_base": 194
+        },
+        "bytes": 713,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 1,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      },
+      "enxuta": {
+        "tool": "condicoes",
+        "args": {
+          "paciente": "pac-01",
+          "situacao": "todas"
+        },
+        "resposta": true,
+        "certa": true,
+        "tokens": {
+          "o200k_base": 37,
+          "cl100k_base": 38
+        },
+        "bytes": 102,
+        "identificadores": {
+          "cpf": 0,
+          "cns": 0,
+          "nome": 0,
+          "telefone": 0,
+          "endereco": 0,
+          "nascimento": 0
+        }
+      }
+    }
+  ]
+}

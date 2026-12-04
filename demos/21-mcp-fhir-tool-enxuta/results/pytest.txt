@@ -1,0 +1,6 @@
+
+certas: {'cru': 10, 'enxuta': 10}
+.tokens o200k_base: cru 3870 · enxuta 257
+.identificadores cru: {'cpf': 2, 'cns': 2, 'nome': 20, 'telefone': 2, 'endereco': 2, 'nascimento': 4}
+.
+3 passed in 0.01s

@@ -1,0 +1,22 @@
+Bundle sintético: {'Patient': 20, 'Observation': 269, 'Condition': 38}  |  servidor subiu em 447 ms
+
+nº  pergunta                                                   cru tok enx tok  certa c/e  CPF c/e
+ 1  Quantos anos tem pac-01?                                       263      17  sim/sim  1/0
+ 2  Qual o sexo de pac-02?                                         265      17  sim/sim  1/0
+ 3  Última HbA1c de pac-03 (data e valor)?                         898      23  sim/sim  0/0
+ 4  Última pressão sistólica de pac-03 (data e valor)?             746      26  sim/sim  0/0
+ 5  Peso mais recente de pac-04 (data e valor)?                    358      23  sim/sim  0/0
+ 6  pac-03 tem diabetes tipo 2 ativo?                              190      34  sim/sim  0/0
+ 7  pac-01 tem diabetes tipo 2 ativo?                              203       1  sim/sim  0/0
+ 8  Desde quando pac-02 tem hipertensão?                           186      32  sim/sim  0/0
+ 9  A glicose de jejum de pac-05 subiu entre as duas últimas m     558      47  sim/sim  0/0
+10  pac-01 já teve sinusite?                                       203      37  sim/sim  0/0
+
+total de tokens nas respostas (o200k_base): cru 3870 · enxuta 257  (cl100k_base: 3818 · 262)
+respostas certas: cru 10/10 · enxuta 10/10
+perguntas cuja resposta levou o CPF junto: cru 2/10 · enxuta 0/10
+perguntas cuja resposta levou o nome junto: cru 10/10 · enxuta 0/10
+identificadores nas 10 respostas, cru: {'cpf': 2, 'cns': 2, 'nome': 20, 'telefone': 2, 'endereco': 2, 'nascimento': 4}
+identificadores nas 10 respostas, enxuta: {'cpf': 0, 'cns': 0, 'nome': 0, 'telefone': 0, 'endereco': 0, 'nascimento': 0}
+definições das 3 tools (o200k_base): cruas 207 · enxutas 255
+busca crua sem filtro de código (pac-01): 12 Observation, 2138 tokens

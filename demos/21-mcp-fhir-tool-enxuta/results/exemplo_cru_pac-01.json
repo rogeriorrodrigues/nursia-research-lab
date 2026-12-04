@@ -1,0 +1,58 @@
+{
+ "resourceType": "Patient",
+ "id": "pac-01",
+ "meta": {
+  "profile": [
+   "http://hl7.org/fhir/StructureDefinition/Patient"
+  ]
+ },
+ "text": {
+  "status": "generated",
+  "div": "<div xmlns=\"http://www.w3.org/1999/xhtml\">Ana Sintetico, nascido em 1955-07-23</div>"
+ },
+ "identifier": [
+  {
+   "use": "official",
+   "system": "http://rnds.saude.gov.br/fhir/r4/NamingSystem/cpf",
+   "value": "647.378.288-58",
+   "assigner": {
+    "display": "SINTETICO, gerado por algoritmo"
+   }
+  },
+  {
+   "use": "official",
+   "system": "http://rnds.saude.gov.br/fhir/r4/NamingSystem/cns",
+   "value": "730 0596 1233 0669",
+   "assigner": {
+    "display": "SINTETICO, gerado por algoritmo"
+   }
+  }
+ ],
+ "name": [
+  {
+   "use": "official",
+   "family": "Sintetico",
+   "given": [
+    "Ana"
+   ]
+  }
+ ],
+ "telecom": [
+  {
+   "system": "phone",
+   "value": "+55 00 90000-0001",
+   "use": "mobile"
+  }
+ ],
+ "gender": "male",
+ "birthDate": "1955-07-23",
+ "address": [
+  {
+   "use": "home",
+   "line": [
+    "Rua Ficticia, 10"
+   ],
+   "city": "Cidade Sintetica"
+  }
+ ]
+}
