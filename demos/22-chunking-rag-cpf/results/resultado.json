@@ -1,0 +1,165 @@
+{
+  "notas": 500,
+  "configuracoes": [
+    {
+      "splitter": "tamanho fixo 200 car., sem sobreposicao",
+      "redige_depois": {
+        "chunks": 2060,
+        "cpfs_cortados": 30,
+        "cpfs_com_fragmento": 30,
+        "cpfs_8_ou_mais_digitos": 30,
+        "cpfs_remontaveis": 18,
+        "maior_fragmento_digitos": 10,
+        "exemplos": [
+          {
+            "nota": "nota-006",
+            "digitos_que_sobram": 9,
+            "chunks_com_pedaco": [
+              "771519473, internado no leito 33. Diurese espontanea, presente, de aspecto claro. Evacuacao ausente ha 2 dias. Pele integra, hidratada, sem lesoes por pressao visiveis. Sinais vitais: PA 128x82 mmHg,"
+            ]
+          }
+        ]
+      },
+      "redige_antes": {
+        "chunks": 2039,
+        "cpfs_cortados": null,
+        "cpfs_com_fragmento": 0,
+        "cpfs_8_ou_mais_digitos": 0,
+        "cpfs_remontaveis": 0,
+        "maior_fragmento_digitos": 0,
+        "exemplos": []
+      }
+    },
+    {
+      "splitter": "tamanho fixo 200 car., sobreposicao 40",
+      "redige_depois": {
+        "chunks": 2371,
+        "cpfs_cortados": 0,
+        "cpfs_com_fragmento": 57,
+        "cpfs_8_ou_mais_digitos": 22,
+        "cpfs_remontaveis": 0,
+        "maior_fragmento_digitos": 10,
+        "exemplos": [
+          {
+            "nota": "nota-007",
+            "digitos_que_sobram": 7,
+            "chunks_com_pedaco": [
+              "38.471-68, internado no leito 7. Glicemia capilar de 142 mg/dL antes do jantar, conforme prescricao. Sinais vitais: PA 128x82 mmHg, FC 84 bpm, FR 18 irpm, Tax 36,4 C, SpO2 96% em ar ambiente. Paciente"
+            ]
+          }
+        ]
+      },
+      "redige_antes": {
+        "chunks": 2347,
+        "cpfs_cortados": null,
+        "cpfs_com_fragmento": 0,
+        "cpfs_8_ou_mais_digitos": 0,
+        "cpfs_remontaveis": 0,
+        "maior_fragmento_digitos": 0,
+        "exemplos": []
+      }
+    },
+    {
+      "splitter": "recursivo 200 car., sobreposicao 40",
+      "redige_depois": {
+        "chunks": 2763,
+        "cpfs_cortados": 0,
+        "cpfs_com_fragmento": 0,
+        "cpfs_8_ou_mais_digitos": 0,
+        "cpfs_remontaveis": 0,
+        "maior_fragmento_digitos": 0,
+        "exemplos": []
+      },
+      "redige_antes": {
+        "chunks": 2743,
+        "cpfs_cortados": null,
+        "cpfs_com_fragmento": 0,
+        "cpfs_8_ou_mais_digitos": 0,
+        "cpfs_remontaveis": 0,
+        "maior_fragmento_digitos": 0,
+        "exemplos": []
+      }
+    },
+    {
+      "splitter": "recursivo 500 car., sobreposicao 50",
+      "redige_depois": {
+        "chunks": 1411,
+        "cpfs_cortados": 0,
+        "cpfs_com_fragmento": 0,
+        "cpfs_8_ou_mais_digitos": 0,
+        "cpfs_remontaveis": 0,
+        "maior_fragmento_digitos": 0,
+        "exemplos": []
+      },
+      "redige_antes": {
+        "chunks": 1396,
+        "cpfs_cortados": null,
+        "cpfs_com_fragmento": 0,
+        "cpfs_8_ou_mais_digitos": 0,
+        "cpfs_remontaveis": 0,
+        "maior_fragmento_digitos": 0,
+        "exemplos": []
+      }
+    },
+    {
+      "splitter": "token cl100k 64, sem sobreposicao",
+      "redige_depois": {
+        "chunks": 2011,
+        "cpfs_cortados": 33,
+        "cpfs_com_fragmento": 33,
+        "cpfs_8_ou_mais_digitos": 33,
+        "cpfs_remontaveis": 19,
+        "maior_fragmento_digitos": 9,
+        "exemplos": [
+          {
+            "nota": "nota-030",
+            "digitos_que_sobram": 11,
+            "chunks_com_pedaco": [
+              "Evolucao de enfermagem, turno manha.\nSem queixas de nausea ou vomito no periodo. Orientado quanto ao risco de queda; grades elevadas e campainha ao alcance. Solicitada autorizacao do convenio para Luiz Sintetico, documento 784",
+              "79966690. Acesso venoso periferico em membro superior esquerdo, sem sinais flogisticos. Segue em observacao, plano de cuidados mantido. Familiar presente durante a visita, recebeu orientacoes sobre a alta. Refere dor leve em regiao lom"
+            ]
+          }
+        ]
+      },
+      "redige_antes": {
+        "chunks": 1976,
+        "cpfs_cortados": null,
+        "cpfs_com_fragmento": 0,
+        "cpfs_8_ou_mais_digitos": 0,
+        "cpfs_remontaveis": 0,
+        "maior_fragmento_digitos": 0,
+        "exemplos": []
+      }
+    },
+    {
+      "splitter": "token cl100k 64, sobreposicao 16",
+      "redige_depois": {
+        "chunks": 2425,
+        "cpfs_cortados": 0,
+        "cpfs_com_fragmento": 61,
+        "cpfs_8_ou_mais_digitos": 29,
+        "cpfs_remontaveis": 0,
+        "maior_fragmento_digitos": 9,
+        "exemplos": [
+          {
+            "nota": "nota-007",
+            "digitos_que_sobram": 8,
+            "chunks_com_pedaco": [
+              "138.471-68, internado no leito 7. Glicemia capilar de 142 mg/dL antes do jantar, conforme prescricao. Sinais vitais: PA 128x82 mmHg, FC 84 bpm, FR 18 irpm, Tax 36"
+            ]
+          }
+        ]
+      },
+      "redige_antes": {
+        "chunks": 2379,
+        "cpfs_cortados": null,
+        "cpfs_com_fragmento": 0,
+        "cpfs_8_ou_mais_digitos": 0,
+        "cpfs_remontaveis": 0,
+        "maior_fragmento_digitos": 0,
+        "exemplos": []
+      }
+    }
+  ],
+  "segundos": 0.9
+}

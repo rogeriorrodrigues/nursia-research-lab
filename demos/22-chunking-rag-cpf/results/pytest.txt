@@ -1,0 +1,4 @@
+..
+tamanho fixo 200: 30 CPFs cortados, 30 com fragmento depois do redator, 18 remontaveis; redigindo antes: 0
+..
+4 passed in 0.31s

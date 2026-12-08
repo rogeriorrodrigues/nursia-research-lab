@@ -1,0 +1,4 @@
+python 3.13.18 (Linux x86_64)
+langchain-text-splitters 1.2.0
+langchain-core 1.9.2
+tiktoken 0.14.0
