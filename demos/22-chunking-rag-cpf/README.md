@@ -55,7 +55,7 @@ def redige(texto):
 - **8+ dígitos**: somando os pedaços, 8 ou mais dos 11 dígitos estão à vista. Faltam no máximo 3: são até 1.000 candidatos.
 - **remontáveis**: os 11 dígitos aparecem somando os pedaços.
 
-Com sobreposição, o CPF aparece inteiro no chunk seguinte e o redator pega ali. O pedaço que ficou no fim do chunk anterior, não. Por isso a sobreposição zerou os cortados e aumentou os pedaços (57 contra 30 no tamanho fixo). A medição toda levou 0,81 s.
+Com sobreposição, o CPF aparece inteiro no chunk seguinte e o redator pega ali. O pedaço que ficou no fim do chunk anterior, não. Por isso a sobreposição zerou os cortados e aumentou os pedaços (57 contra 30 no tamanho fixo). A medição toda levou 0,90 s.
 
 Exemplo do token splitter sem sobreposição (`nota-030`, o CPF inteiro somando os dois chunks):
 
