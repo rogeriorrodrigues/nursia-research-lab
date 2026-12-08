@@ -1,4 +1,4 @@
-# 22 · Chunking de RAG e CPF: o redator roda antes ou depois do splitter?
+# 22 · Redator de dado pessoal no RAG: antes ou depois do splitter?
 
 Num pipeline de RAG, o texto é partido em pedaços (chunks) antes de virar embedding. Se o redator de dado pessoal roda **depois** do splitter, em cada chunk, ele só reconhece o CPF que ficou inteiro. CPF cortado na fronteira de dois chunks passa como dois números soltos e vai pro banco vetorial. Esta demo mede isso com o `langchain-text-splitters` 1.2.0 em 500 notas de enfermagem sintéticas, cada uma com um CPF, e compara com o redator rodando **antes** do splitter.
 
@@ -6,7 +6,7 @@ Resultado (07/12/2026, Linux, CPU): com o splitter de tamanho fixo (200 caracter
 
 *English: In a RAG pipeline, if the PII redactor runs per chunk after splitting, a CPF (Brazilian taxpayer number, synthetic and invalid by construction here) cut at a chunk boundary is missed. With langchain-text-splitters 1.2.0 on 500 synthetic nursing notes: a fixed 200-character splitter cut 30 of 500 CPFs; after per-chunk redaction all 30 still showed at least 8 of 11 digits and 18 could be rebuilt by joining two neighbouring chunks. A 40-character overlap left 57 CPFs with a 3+ digit fragment at a chunk edge. TokenTextSplitter (cl100k, 64 tokens): 33 cut, 19 rebuildable; with a 16-token overlap, 61 with a fragment. RecursiveCharacterTextSplitter cut none. Redacting before splitting: 0 in all 6 configurations.*
 
-Artigo: https://rogerio.eti.br/chunking-rag-cpf-redator/
+Artigo: https://rogerio.eti.br/redator-rag-chunking/
 
 ## Como rodar (3 comandos)
 
