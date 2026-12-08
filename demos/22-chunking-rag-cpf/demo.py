@@ -29,6 +29,9 @@ RE_CPF = re.compile(r"(?<!\d)\d{3}\.?\d{3}\.?\d{3}-?\d{2}(?!\d)")
 # Sequencia de digitos, aceitando . e - no meio (pega "230.97" e "2.151-44").
 RE_DIGITOS = re.compile(r"\d(?:[\d.\-]*\d)?")
 PONTA = " \n.-()"
+# --ponta-simples refaz a 1a contagem (com bug): so espaco conta como "ponta".
+if "--ponta-simples" in sys.argv:
+    PONTA = None
 
 
 def redige(texto):
@@ -150,6 +153,9 @@ def main():
                     linhas.append(f"  chunk termina: ...{ch[-70:]!r}")
     texto = "\n".join(linhas)
     print(texto)
+    if PONTA is None:
+        (RESULTS / "saida_ponta_simples.txt").write_text(texto + "\n", encoding="utf-8")
+        return
     (RESULTS / "saida.txt").write_text(texto + "\n", encoding="utf-8")
     (RESULTS / "resultado.json").write_text(json.dumps(resultado, ensure_ascii=False, indent=2), encoding="utf-8")
     (RESULTS / "versoes.txt").write_text(

@@ -1,0 +1,29 @@
+500 notas sinteticas, 1 CPF por nota (250 formatados, 250 so digitos)
+
+splitter                                   chunks cortados | depois: frag 8+ dig remonta | antes: frag remonta
+--------------------------------------------------------------------------------------------------------------
+tamanho fixo 200 car., sem sobreposicao      2060       30 |           29     26      15 |           0       0
+tamanho fixo 200 car., sobreposicao 40       2371        0 |           47     17       0 |           0       0
+recursivo 200 car., sobreposicao 40          2763        0 |            0      0       0 |           0       0
+recursivo 500 car., sobreposicao 50          1411        0 |            0      0       0 |           0       0
+token cl100k 64, sem sobreposicao            2011       33 |           28     20       3 |           0       0
+token cl100k 64, sobreposicao 16             2425        0 |           41     21       0 |           0       0
+
+cortados = CPF que nao ficou inteiro em nenhum chunk
+frag = CPF com pedaco de 3+ digitos sobrando na ponta de um chunk, depois do redator
+8+ dig = CPF com 8 ou mais dos 11 digitos sobrando (faltam 3 ou menos: no maximo 1.000 candidatos)
+remonta = CPF cujos 11 digitos aparecem somando os pedacos
+tempo total: 0.85 s
+
+exemplo (tamanho fixo 200 car., sem sobreposicao, nota-006, sobram 9 de 11 digitos):
+  chunk comeca: '771519473, internado no leito 33. Diurese espontanea, presente, de asp'...
+
+exemplo (tamanho fixo 200 car., sobreposicao 40, nota-007, sobram 7 de 11 digitos):
+  chunk comeca: '38.471-68, internado no leito 7. Glicemia capilar de 142 mg/dL antes d'...
+
+exemplo (token cl100k 64, sem sobreposicao, nota-030, sobram 11 de 11 digitos):
+  chunk termina: ...' Solicitada autorizacao do convenio para Luiz Sintetico, documento 784'
+  chunk comeca: '79966690. Acesso venoso periferico em membro superior esquerdo, sem si'...
+
+exemplo (token cl100k 64, sobreposicao 16, nota-007, sobram 8 de 11 digitos):
+  chunk comeca: '138.471-68, internado no leito 7. Glicemia capilar de 142 mg/dL antes '...

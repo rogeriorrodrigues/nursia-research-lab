@@ -25,7 +25,7 @@ CPU, sem GPU, sem chave de API, sem conta, sem modelo. Na primeira execução o 
 - `gera_notas.py`: 500 evoluções de enfermagem sintéticas, de 464 a 971 caracteres, semente fixa (22). Cada nota tem um CPF numa frase de identificação, em posição sorteada: 250 formatados (`123.456.789-09`) e 250 só com dígitos.
 - `demo.py`: 6 configurações de splitter. Pra cada uma, parte as notas e roda o mesmo redator de duas formas: depois de partir (em cada chunk) e antes de partir (na nota inteira). Conta CPFs cortados, CPFs com pedaço à vista e CPFs remontáveis.
 - `tests/test_chunking.py`: confere que o CPF é inválido, que o redator pega os dois formatos e que, no splitter de tamanho fixo, redigir depois vaza e redigir antes não.
-- `results/`: `saida.txt` (a tabela), `resultado.json` (tudo, com um exemplo por configuração), `versoes.txt`, `pytest.txt`.
+- `results/`: `saida.txt` (a tabela), `resultado.json` (tudo, com um exemplo por configuração), `versoes.txt`, `pytest.txt` e `saida_ponta_simples.txt` (a primeira contagem, com o erro descrito no artigo: `python3 demo.py --ponta-simples`).
 
 O redator é uma regex comum de CPF, e a correção é só a ordem:
 
