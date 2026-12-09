@@ -1,6 +1,6 @@
 # 24 · Docling 2.157.0: o rótulo certo de cada campo de formulário PDF
 
-Formulário PDF preenchível (AcroForm) guarda o valor de cada campo, mas o nome técnico do campo quase nunca diz o que ele é (`Text12`, `campo_3`). Quem extrai precisa ligar o valor ao rótulo impresso ao lado. A versão 2.157.0 do Docling (MIT, 08/12/2026) passou a fazer isso, por padrão, com um classificador pequeno (`form_field_keying="classifier"`) no lugar da regra geométrica (`"geometric"`). Esta demo compara os dois modos numa ficha de admissão de enfermagem **sintética** com 28 campos, em 9 layouts de rótulo.
+Formulário PDF preenchível (AcroForm) guarda o valor de cada campo, mas o nome técnico do campo quase nunca diz o que ele é (`Text12`, `campo_3`). Quem extrai precisa ligar o valor ao rótulo impresso ao lado. No Docling 2.157.0 (MIT, PyPI em 08/12/2026), o padrão pra isso é um classificador pequeno (`form_field_keying="classifier"`); a regra geométrica continua como `"geometric"`. Esta demo compara os dois modos numa ficha de admissão de enfermagem **sintética** com 28 campos, em 9 layouts de rótulo.
 
 Resultado (09/12/2026, Linux, CPU, OCR desligado): o **classifier** acertou o rótulo de **27 de 28** campos; o **geometric**, **22 de 28**, e deixou 3 campos sem chave. A diferença está em 3 layouts: legenda abaixo do campo (0/2 contra 2/2), rótulo com pontilhado até o campo (o geometric devolve `Convênio ........`) e rótulo colado no campo vizinho (2/3 contra 3/3). Numa grade de 3 turnos, os dois erram o terceiro. Tempo por conversão da página: cerca de 0,9 a 1 s nos dois modos, sem diferença acima do ruído entre rodadas.
 
@@ -50,7 +50,7 @@ conv = DocumentConverter(format_options={InputFormat.PDF: PdfFormatOption(pipeli
 
 ## Limites
 
-- Uma página, um formulário, feito por mim. O PR do Docling mediu 1.912 campos de 100 páginas do CommonForms (58,8% para 85,7%); aqui são 28 campos e o número não generaliza.
+- Uma página, um formulário, feito por mim. O PR do Docling traz um benchmark maior, em formulários reais, que eu não conferi; aqui são 28 campos e o número não generaliza.
 - Só AcroForm nativo. Formulário escaneado ou "achatado" (sem widgets) não passa por esse caminho.
 - Comparação exata do texto (sem caixa, sem `:` final). O pontilhado conta como erro na coluna principal.
 - Tempo é da conversão inteira da página, não só da etapa de formulário.

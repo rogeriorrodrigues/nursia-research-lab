@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Teste mínimo: roda a demo num diretório temporário e confere as 4 afirmações centrais.
+# Teste mínimo: roda a demo num diretório temporário e confere as 5 afirmações centrais.
 set -euo pipefail
 cd "$(dirname "$0")/../src"
 tmp=$(mktemp -d)

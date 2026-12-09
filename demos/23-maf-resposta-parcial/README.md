@@ -1,12 +1,14 @@
 # 23 · Agent Framework .NET 1.29.0: o que fica no histórico quando o streaming é cancelado
 
-A versão 1.29.0 do Microsoft Agent Framework para .NET (NuGet `Microsoft.Agents.AI`, MIT, publicada em 08/12/2026) trouxe a opção experimental `PersistPartialMessagesOnCancellation`. Ela decide o que acontece com a conversa quando o usuário cancela uma resposta em streaming no meio. Esta demo mede isso com um `IChatClient` falso e determinístico, sem modelo e sem rede: a resposta completa tem 120 palavras e o chamador cancela na 40ª.
+A versão 1.29.0 do Microsoft Agent Framework para .NET (NuGet `Microsoft.Agents.AI`, MIT, publicada no NuGet em 07/12/2026) tem a opção experimental `PersistPartialMessagesOnCancellation`. Ela decide o que acontece com a conversa quando o usuário cancela uma resposta em streaming no meio. Esta demo mede isso com um `IChatClient` falso e determinístico, sem modelo e sem rede: a resposta completa tem 120 palavras e o chamador cancela na 40ª.
 
 Resultado (09/12/2026, Linux, .NET 10.0.16): com a opção **desligada (padrão)**, o histórico fica com **0 mensagens**. Some a resposta parcial e some também a pergunta do usuário; no turno seguinte o modelo recebe 1 mensagem só. **Ligada**, o histórico guarda **2 mensagens** (a pergunta e as **40 palavras** recebidas), com a marca `agent_framework.partial_response_message`, e o modelo recebe 3 mensagens no turno seguinte. A opção da execução (`ChatClientAgentRunOptions`) vence a do agente nos dois sentidos. Sem efeito: `RunAsync` sem streaming e sair do laço sem cancelar o token (0 mensagens nos dois). Num cenário com chamada de tool, o chamador só recebeu a 40ª atualização depois que o cliente falso tinha gerado as 121; ele cancelou ali, e a tool rodou **depois** do pedido de cancelamento.
 
 *English: Microsoft Agent Framework .NET 1.29.0 added the experimental `PersistPartialMessagesOnCancellation` option. With a deterministic fake `IChatClient` (no model, no network) streaming a 120-word answer and the caller cancelling at update 40: default (off) leaves 0 messages in the session history, so even the user's question is lost and the next turn sends 1 message to the model; on, the history keeps 2 messages (the question and the 40 words received), tagged with `agent_framework.partial_response_message`, and the next turn sends 3. The per-run option overrides the agent option both ways. No effect on non-streaming `RunAsync` or when the caller breaks out of the loop without cancelling the token. In a run with a tool call, the 40th update only reached the caller after the fake client had produced all 121, and the tool ran after cancellation was requested.*
 
 Artigo: https://rogerio.eti.br/agent-framework-resposta-parcial-cancelamento/
+
+No cenário E, o `FunctionInvokingChatClient` segura as atualizações da iteração em que aparece a chamada de tool (comentário em `InvocableFunctionBypassingChatClient.cs` na tag) e o laço da demo continua lendo depois do `Cancel()`, sem `break`: foi nessa leitura que a tool rodou.
 
 ## Como rodar (3 comandos)
 

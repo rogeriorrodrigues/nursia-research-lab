@@ -1,0 +1,4 @@
+Tentativa com net8.0 (09/12/2026): build ok com avisos de pacotes 11.x sem suporte a net8.0; em execução,
+System.MissingMethodException: Method not found: 'Void System.Text.Json.Schema.JsonSchemaExporterOptions.set_TreatNullObliviousAsNonNullable(Boolean)'
+em Microsoft.Extensions.AI.AIJsonUtilities.CreateJsonSchemaCore (AIFunctionFactory.Create). Por isso o projeto usa net10.0.
+O resultado.json saiu igual em duas execuções seguidas (diff vazio).
