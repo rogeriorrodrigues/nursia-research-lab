@@ -1,0 +1,5 @@
+Microsoft.Agents.AI 1.29.0 (NuGet, MIT)
+Microsoft.Extensions.AI 11.0.1 (dependência transitiva)
+.NET SDK 10.0.405, runtime 10.0.16
+Linux 6.18.44-fc-v1422
+Rodado em 2026-12-09 14:13 -0300

@@ -1,0 +1,11 @@
+Microsoft.Agents.AI 1.29.0 · .NET 10.0.16
+Resposta completa: 120 palavras. Cancelamento depois da atualização 40.
+
+cen | configuração                                             | receb. | emitid. | exceção                    | msgs no histórico | palavras guardadas | marca parcial | tool call guardada | msgs que o modelo viu no turno 2 | tool
+A   | padrão (desligado), streaming, cancelado                 |     40 |      40 | OperationCanceledException |                 0 |                  0 |         False |              False |                                1 | não rodou
+B   | ligado no agente, streaming, cancelado                   |     40 |      40 | OperationCanceledException |                 2 |                 40 |          True |              False |                                3 | não rodou
+C   | desligado no agente, ligado só nesta execução            |     40 |      40 | OperationCanceledException |                 2 |                 40 |          True |              False |                                3 | não rodou
+D   | ligado no agente, desligado nesta execução               |     40 |      40 | OperationCanceledException |                 0 |                  0 |         False |              False |                                1 | não rodou
+E   | ligado, resposta com chamada de tool na 40ª atualização  |    122 |     121 | OperationCanceledException |                 3 |                120 |          True |               True |                                4 | depois do cancelamento
+F   | ligado, sem streaming (RunAsync), cancelado              |      0 |      -1 | TaskCanceledException      |                 0 |                  0 |         False |              False |                                1 | não rodou
+G   | ligado, chamador sai do laço sem cancelar o token        |     40 |      -1 | nenhuma                    |                 0 |                  0 |         False |              False |                                1 | não rodou

@@ -1,0 +1,5 @@
+ok   A: padrão não guarda nada
+ok   B: ligado guarda pergunta + 40 palavras
+ok   C/D: a opção da execução vence a do agente
+ok   F/G: sem streaming ou sem cancelar o token, nada
+ok   E: a tool rodou depois do pedido de cancelamento
