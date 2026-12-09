@@ -1,0 +1,6 @@
+Python 3.13.18
+Linux 6.18.44-fc-v1422
+OCR desligado, CPU, sem GPU
+Modelo do classifier: docling-project/docling-form-field-classifier, revisão 4f29a8a99a3fe1a549078e354df2dc5ef3c67466, model.npz 599.283 bytes
+Cache do Hugging Face depois da primeira execução: 506 MB (modelos de layout + classificador)
+Rodado em 2026-12-09 14:19 -0300

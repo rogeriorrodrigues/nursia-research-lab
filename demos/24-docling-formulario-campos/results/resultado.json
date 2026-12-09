@@ -1,0 +1,535 @@
+{
+ "versoes": {
+  "docling": "2.157.0",
+  "docling-slim": "2.157.0",
+  "docling-core": "2.110.0",
+  "docling-parse": "7.29.0",
+  "torch": "2.15.0+cpu"
+ },
+ "campos": 28,
+ "repeticoes": 5,
+ "modos": {
+  "geometric": {
+   "certos": 22,
+   "certos_sem_pontilhado": 24,
+   "sem_chave": 3,
+   "itens_extraidos": 28,
+   "mediana_ms_conversao": 931.5,
+   "campos": [
+    {
+     "campo": "esq_0",
+     "layout": "esquerda",
+     "rotulo": "Nome social",
+     "chave": "Nome social:",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "esq_1",
+     "layout": "esquerda",
+     "rotulo": "Leito",
+     "chave": "Leito:",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "esq_2",
+     "layout": "esquerda",
+     "rotulo": "Setor",
+     "chave": "Setor:",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "esq_3",
+     "layout": "esquerda",
+     "rotulo": "Data de admissão",
+     "chave": "Data de admissão:",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "esq_4",
+     "layout": "esquerda",
+     "rotulo": "Hora",
+     "chave": "Hora:",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "esq_5",
+     "layout": "esquerda",
+     "rotulo": "Procedência",
+     "chave": "Procedência:",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "acima_0",
+     "layout": "acima",
+     "rotulo": "Alergias conhecidas",
+     "chave": "Alergias conhecidas",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "acima_1",
+     "layout": "acima",
+     "rotulo": "Medicamentos em uso",
+     "chave": "Medicamentos em uso",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "acima_2",
+     "layout": "acima",
+     "rotulo": "Queixa principal",
+     "chave": "Queixa principal",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "duas_0",
+     "layout": "duas linhas",
+     "rotulo": "Pressão arterial (mmHg)",
+     "chave": "Pressão arterial (mmHg)",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "duas_1",
+     "layout": "duas linhas",
+     "rotulo": "Frequência cardíaca (bpm)",
+     "chave": "Frequência cardíaca (bpm)",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "duas_2",
+     "layout": "duas linhas",
+     "rotulo": "Saturação de oxigênio (%)",
+     "chave": "Saturação de oxigênio (%)",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "colado_0",
+     "layout": "colado",
+     "rotulo": "Peso (kg)",
+     "chave": "Peso (kg)",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "colado_1",
+     "layout": "colado",
+     "rotulo": "Altura (cm)",
+     "chave": "Altura (cm)",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "colado_2",
+     "layout": "colado",
+     "rotulo": "IMC",
+     "chave": "",
+     "dica": "",
+     "certo": false,
+     "certo_sem_pontilhado": false
+    },
+    {
+     "campo": "check_0",
+     "layout": "checkbox",
+     "rotulo": "Diabetes",
+     "chave": "Diabetes",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "check_1",
+     "layout": "checkbox",
+     "rotulo": "Hipertensão",
+     "chave": "Hipertensão",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "check_2",
+     "layout": "checkbox",
+     "rotulo": "Tabagismo",
+     "chave": "Tabagismo",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "check_3",
+     "layout": "checkbox",
+     "rotulo": "Gestante",
+     "chave": "Gestante",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "abaixo_0",
+     "layout": "legenda abaixo",
+     "rotulo": "Enfermeiro responsável",
+     "chave": "",
+     "dica": "",
+     "certo": false,
+     "certo_sem_pontilhado": false
+    },
+    {
+     "campo": "abaixo_1",
+     "layout": "legenda abaixo",
+     "rotulo": "Registro profissional",
+     "chave": "",
+     "dica": "",
+     "certo": false,
+     "certo_sem_pontilhado": false
+    },
+    {
+     "campo": "direita_0",
+     "layout": "direita",
+     "rotulo": "dias de internação prévia",
+     "chave": "dias de internação prévia",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "direita_1",
+     "layout": "direita",
+     "rotulo": "horas de jejum",
+     "chave": "horas de jejum",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "pontilhado_0",
+     "layout": "pontilhado",
+     "rotulo": "Convênio",
+     "chave": "Convênio ........................................",
+     "dica": "",
+     "certo": false,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "pontilhado_1",
+     "layout": "pontilhado",
+     "rotulo": "Contato de emergência",
+     "chave": "Contato de emergência ........................................",
+     "dica": "",
+     "certo": false,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "grade_0",
+     "layout": "grade",
+     "rotulo": "Temperatura (°C)",
+     "chave": "Manhã",
+     "dica": "Temperatura (°C)",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "grade_1",
+     "layout": "grade",
+     "rotulo": "Temperatura (°C)",
+     "chave": "Tarde",
+     "dica": "Temperatura (°C)",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "grade_2",
+     "layout": "grade",
+     "rotulo": "Temperatura (°C)",
+     "chave": "Noite",
+     "dica": "",
+     "certo": false,
+     "certo_sem_pontilhado": false
+    }
+   ]
+  },
+  "classifier": {
+   "certos": 27,
+   "certos_sem_pontilhado": 27,
+   "sem_chave": 0,
+   "itens_extraidos": 28,
+   "mediana_ms_conversao": 914.0,
+   "campos": [
+    {
+     "campo": "esq_0",
+     "layout": "esquerda",
+     "rotulo": "Nome social",
+     "chave": "Nome social:",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "esq_1",
+     "layout": "esquerda",
+     "rotulo": "Leito",
+     "chave": "Leito:",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "esq_2",
+     "layout": "esquerda",
+     "rotulo": "Setor",
+     "chave": "Setor:",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "esq_3",
+     "layout": "esquerda",
+     "rotulo": "Data de admissão",
+     "chave": "Data de admissão:",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "esq_4",
+     "layout": "esquerda",
+     "rotulo": "Hora",
+     "chave": "Hora:",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "esq_5",
+     "layout": "esquerda",
+     "rotulo": "Procedência",
+     "chave": "Procedência:",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "acima_0",
+     "layout": "acima",
+     "rotulo": "Alergias conhecidas",
+     "chave": "Alergias conhecidas",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "acima_1",
+     "layout": "acima",
+     "rotulo": "Medicamentos em uso",
+     "chave": "Medicamentos em uso",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "acima_2",
+     "layout": "acima",
+     "rotulo": "Queixa principal",
+     "chave": "Queixa principal",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "duas_0",
+     "layout": "duas linhas",
+     "rotulo": "Pressão arterial (mmHg)",
+     "chave": "Pressão arterial (mmHg)",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "duas_1",
+     "layout": "duas linhas",
+     "rotulo": "Frequência cardíaca (bpm)",
+     "chave": "Frequência cardíaca (bpm)",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "duas_2",
+     "layout": "duas linhas",
+     "rotulo": "Saturação de oxigênio (%)",
+     "chave": "Saturação de oxigênio (%)",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "colado_0",
+     "layout": "colado",
+     "rotulo": "Peso (kg)",
+     "chave": "Peso (kg)",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "colado_1",
+     "layout": "colado",
+     "rotulo": "Altura (cm)",
+     "chave": "Altura (cm)",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "colado_2",
+     "layout": "colado",
+     "rotulo": "IMC",
+     "chave": "IMC",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "check_0",
+     "layout": "checkbox",
+     "rotulo": "Diabetes",
+     "chave": "Diabetes",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "check_1",
+     "layout": "checkbox",
+     "rotulo": "Hipertensão",
+     "chave": "Hipertensão",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "check_2",
+     "layout": "checkbox",
+     "rotulo": "Tabagismo",
+     "chave": "Tabagismo",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "check_3",
+     "layout": "checkbox",
+     "rotulo": "Gestante",
+     "chave": "Gestante",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "abaixo_0",
+     "layout": "legenda abaixo",
+     "rotulo": "Enfermeiro responsável",
+     "chave": "Enfermeiro responsável",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "abaixo_1",
+     "layout": "legenda abaixo",
+     "rotulo": "Registro profissional",
+     "chave": "Registro profissional",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "direita_0",
+     "layout": "direita",
+     "rotulo": "dias de internação prévia",
+     "chave": "dias de internação prévia",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "direita_1",
+     "layout": "direita",
+     "rotulo": "horas de jejum",
+     "chave": "horas de jejum",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "pontilhado_0",
+     "layout": "pontilhado",
+     "rotulo": "Convênio",
+     "chave": "Convênio",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "pontilhado_1",
+     "layout": "pontilhado",
+     "rotulo": "Contato de emergência",
+     "chave": "Contato de emergência",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "grade_0",
+     "layout": "grade",
+     "rotulo": "Temperatura (°C)",
+     "chave": "Temperatura (°C)",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "grade_1",
+     "layout": "grade",
+     "rotulo": "Temperatura (°C)",
+     "chave": "Temperatura (°C)",
+     "dica": "",
+     "certo": true,
+     "certo_sem_pontilhado": true
+    },
+    {
+     "campo": "grade_2",
+     "layout": "grade",
+     "rotulo": "Temperatura (°C)",
+     "chave": "Noite",
+     "dica": "",
+     "certo": false,
+     "certo_sem_pontilhado": false
+    }
+   ]
+  }
+ }
+}

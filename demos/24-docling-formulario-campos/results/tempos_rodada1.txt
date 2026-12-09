@@ -1,0 +1,3 @@
+Primeira rodada do demo.py (09/12/2026), mesmos acertos, tempos diferentes:
+geometric 1052.1 ms · classifier 1010.4 ms (mediana de 5 conversões)
+A rodada gravada em saida.txt é a segunda.

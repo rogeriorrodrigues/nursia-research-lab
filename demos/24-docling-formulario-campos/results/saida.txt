@@ -1,0 +1,25 @@
+docling 2.157.0 · 28 campos AcroForm sintéticos · OCR desligado
+
+modo        | rótulo certo | certo ignorando pontilhado | sem chave | mediana por conversão
+geometric   |        22 /28 |                      24 /28 |         3 | 931.5 ms
+classifier  |        27 /28 |                      27 /28 |         0 | 914.0 ms
+
+Por layout (geometric / classifier):
+  esquerda        6/6  /  6/6
+  acima           3/3  /  3/3
+  duas linhas     3/3  /  3/3
+  colado          2/3  /  3/3
+  checkbox        4/4  /  4/4
+  legenda abaixo  0/2  /  2/2
+  direita         2/2  /  2/2
+  pontilhado      0/2  /  2/2
+  grade           2/3  /  2/3
+
+Campos em que os modos discordam:
+  colado_2      esperado 'IMC': geometric '' · classifier 'IMC'
+  abaixo_0      esperado 'Enfermeiro responsável': geometric '' · classifier 'Enfermeiro responsável'
+  abaixo_1      esperado 'Registro profissional': geometric '' · classifier 'Registro profissional'
+  pontilhado_0  esperado 'Convênio': geometric 'Convênio ........................................' · classifier 'Convênio'
+  pontilhado_1  esperado 'Contato de emergência': geometric 'Contato de emergência ........................................' · classifier 'Contato de emergência'
+  grade_0       esperado 'Temperatura (°C)': geometric 'Manhã' (dica 'Temperatura (°C)') · classifier 'Temperatura (°C)'
+  grade_1       esperado 'Temperatura (°C)': geometric 'Tarde' (dica 'Temperatura (°C)') · classifier 'Temperatura (°C)'

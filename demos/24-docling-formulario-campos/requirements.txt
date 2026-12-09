@@ -1,0 +1,9 @@
+docling==2.157.0
+docling-core==2.110.0
+docling-ibm-models==4.0.5
+docling-parse==7.29.0
+docling-slim==2.157.0
+pytest==9.0.2
+reportlab==4.4.4
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu

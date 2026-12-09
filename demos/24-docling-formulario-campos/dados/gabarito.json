@@ -1,0 +1,310 @@
+[
+ {
+  "campo": "esq_0",
+  "rotulo": "Nome social",
+  "layout": "esquerda",
+  "ret": [
+   160,
+   736.8897637795277,
+   360,
+   752.8897637795277
+  ]
+ },
+ {
+  "campo": "esq_1",
+  "rotulo": "Leito",
+  "layout": "esquerda",
+  "ret": [
+   160,
+   712.8897637795277,
+   360,
+   728.8897637795277
+  ]
+ },
+ {
+  "campo": "esq_2",
+  "rotulo": "Setor",
+  "layout": "esquerda",
+  "ret": [
+   160,
+   688.8897637795277,
+   360,
+   704.8897637795277
+  ]
+ },
+ {
+  "campo": "esq_3",
+  "rotulo": "Data de admissão",
+  "layout": "esquerda",
+  "ret": [
+   160,
+   664.8897637795277,
+   360,
+   680.8897637795277
+  ]
+ },
+ {
+  "campo": "esq_4",
+  "rotulo": "Hora",
+  "layout": "esquerda",
+  "ret": [
+   160,
+   640.8897637795277,
+   360,
+   656.8897637795277
+  ]
+ },
+ {
+  "campo": "esq_5",
+  "rotulo": "Procedência",
+  "layout": "esquerda",
+  "ret": [
+   160,
+   616.8897637795277,
+   360,
+   632.8897637795277
+  ]
+ },
+ {
+  "campo": "acima_0",
+  "rotulo": "Alergias conhecidas",
+  "layout": "acima",
+  "ret": [
+   50,
+   571.8897637795277,
+   530,
+   587.8897637795277
+  ]
+ },
+ {
+  "campo": "acima_1",
+  "rotulo": "Medicamentos em uso",
+  "layout": "acima",
+  "ret": [
+   50,
+   531.8897637795277,
+   530,
+   547.8897637795277
+  ]
+ },
+ {
+  "campo": "acima_2",
+  "rotulo": "Queixa principal",
+  "layout": "acima",
+  "ret": [
+   50,
+   491.8897637795277,
+   530,
+   507.8897637795277
+  ]
+ },
+ {
+  "campo": "duas_0",
+  "rotulo": "Pressão arterial (mmHg)",
+  "layout": "duas linhas",
+  "ret": [
+   160,
+   421.8897637795277,
+   250,
+   437.8897637795277
+  ]
+ },
+ {
+  "campo": "duas_1",
+  "rotulo": "Frequência cardíaca (bpm)",
+  "layout": "duas linhas",
+  "ret": [
+   160,
+   387.8897637795277,
+   250,
+   403.8897637795277
+  ]
+ },
+ {
+  "campo": "duas_2",
+  "rotulo": "Saturação de oxigênio (%)",
+  "layout": "duas linhas",
+  "ret": [
+   160,
+   353.8897637795277,
+   250,
+   369.8897637795277
+  ]
+ },
+ {
+  "campo": "colado_0",
+  "rotulo": "Peso (kg)",
+  "layout": "colado",
+  "ret": [
+   96.78999999999999,
+   301.8897637795277,
+   146.79,
+   317.8897637795277
+  ]
+ },
+ {
+  "campo": "colado_1",
+  "rotulo": "Altura (cm)",
+  "layout": "colado",
+  "ret": [
+   205.68,
+   301.8897637795277,
+   255.68,
+   317.8897637795277
+  ]
+ },
+ {
+  "campo": "colado_2",
+  "rotulo": "IMC",
+  "layout": "colado",
+  "ret": [
+   284.01,
+   301.8897637795277,
+   334.01,
+   317.8897637795277
+  ]
+ },
+ {
+  "campo": "check_0",
+  "rotulo": "Diabetes",
+  "layout": "checkbox",
+  "ret": [
+   50,
+   261.8897637795277,
+   62,
+   273.8897637795277
+  ]
+ },
+ {
+  "campo": "check_1",
+  "rotulo": "Hipertensão",
+  "layout": "checkbox",
+  "ret": [
+   160,
+   261.8897637795277,
+   172,
+   273.8897637795277
+  ]
+ },
+ {
+  "campo": "check_2",
+  "rotulo": "Tabagismo",
+  "layout": "checkbox",
+  "ret": [
+   270,
+   261.8897637795277,
+   282,
+   273.8897637795277
+  ]
+ },
+ {
+  "campo": "check_3",
+  "rotulo": "Gestante",
+  "layout": "checkbox",
+  "ret": [
+   380,
+   261.8897637795277,
+   392,
+   273.8897637795277
+  ]
+ },
+ {
+  "campo": "abaixo_0",
+  "rotulo": "Enfermeiro responsável",
+  "layout": "legenda abaixo",
+  "ret": [
+   50,
+   191.8897637795277,
+   270,
+   207.8897637795277
+  ]
+ },
+ {
+  "campo": "abaixo_1",
+  "rotulo": "Registro profissional",
+  "layout": "legenda abaixo",
+  "ret": [
+   320,
+   191.8897637795277,
+   540,
+   207.8897637795277
+  ]
+ },
+ {
+  "campo": "direita_0",
+  "rotulo": "dias de internação prévia",
+  "layout": "direita",
+  "ret": [
+   50,
+   141.8897637795277,
+   80,
+   157.8897637795277
+  ]
+ },
+ {
+  "campo": "direita_1",
+  "rotulo": "horas de jejum",
+  "layout": "direita",
+  "ret": [
+   300,
+   141.8897637795277,
+   330,
+   157.8897637795277
+  ]
+ },
+ {
+  "campo": "pontilhado_0",
+  "rotulo": "Convênio",
+  "layout": "pontilhado",
+  "ret": [
+   330,
+   111.8897637795277,
+   530,
+   127.8897637795277
+  ]
+ },
+ {
+  "campo": "pontilhado_1",
+  "rotulo": "Contato de emergência",
+  "layout": "pontilhado",
+  "ret": [
+   330,
+   89.8897637795277,
+   530,
+   105.8897637795277
+  ]
+ },
+ {
+  "campo": "grade_0",
+  "rotulo": "Temperatura (°C)",
+  "layout": "grade",
+  "ret": [
+   200,
+   51.8897637795277,
+   260,
+   67.8897637795277
+  ]
+ },
+ {
+  "campo": "grade_1",
+  "rotulo": "Temperatura (°C)",
+  "layout": "grade",
+  "ret": [
+   290,
+   51.8897637795277,
+   350,
+   67.8897637795277
+  ]
+ },
+ {
+  "campo": "grade_2",
+  "rotulo": "Temperatura (°C)",
+  "layout": "grade",
+  "ret": [
+   380,
+   51.8897637795277,
+   440,
+   67.8897637795277
+  ]
+ }
+]
