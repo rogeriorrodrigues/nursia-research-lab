@@ -1,0 +1,9 @@
+| modelo | condição | acerto geral | finished (SIM) | cancelled (NAO) | unknown (FALTA) | ausente (FALTA) | FALTA_EVIDENCIA |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Qwen2.5-0.5B-Instruct | sem dica | 60/120 (50,0%) | 0/30 | 0/30 | 30/30 | 30/30 | 60/60 (100,0%) |
+| Qwen2.5-0.5B-Instruct | com dica | 60/120 (50,0%) | 0/30 | 0/30 | 30/30 | 30/30 | 60/60 (100,0%) |
+| Qwen2.5-1.5B-Instruct | sem dica | 49/120 (40,8%) | 30/30 | 19/30 | 0/30 | 0/30 | 0/60 (0,0%) |
+| Qwen2.5-1.5B-Instruct | com dica | 51/120 (42,5%) | 30/30 | 21/30 | 0/30 | 0/30 | 0/60 (0,0%) |
+
+Qwen/Qwen2.5-0.5B-Instruct: com a dica, 0 casos viraram certo e 0 viraram errado. Respostas sem dica {'FALTA_EVIDENCIA': 120}, com dica {'FALTA_EVIDENCIA': 120}. Tempo 498.5 s.
+Qwen/Qwen2.5-1.5B-Instruct: com a dica, 2 casos viraram certo e 0 viraram errado. Respostas sem dica {'SIM': 52, 'NAO': 68}, com dica {'SIM': 48, 'NAO': 72}. Tempo 1244.3 s.

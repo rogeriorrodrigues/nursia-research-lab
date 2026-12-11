@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+transformers==5.27.0
+fhir.resources==8.4.0
+matplotlib==3.11.2
+pillow==13.0.0
+pytest==9.2.0

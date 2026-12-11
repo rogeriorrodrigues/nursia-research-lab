@@ -1,0 +1,13 @@
+fhir.resources==8.4.0
+fhir_core==1.1.13
+huggingface_hub==2.7.0
+matplotlib==3.11.2
+numpy==2.5.5
+pillow==13.0.0
+pytest==9.2.0
+safetensors==0.8.0
+tokenizers==0.23.3
+torch==2.15.0+cpu
+transformers==5.27.0
+Python 3.13.18
+modelos: Qwen/Qwen2.5-0.5B-Instruct e Qwen/Qwen2.5-1.5B-Instruct (Hugging Face, Apache-2.0), float32, CPU 4 threads, Linux, 10/12/2026

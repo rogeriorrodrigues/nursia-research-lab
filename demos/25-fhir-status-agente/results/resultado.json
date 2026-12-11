@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "casos": 120,
+    "modelos": [
+      "Qwen/Qwen2.5-0.5B-Instruct",
+      "Qwen/Qwen2.5-1.5B-Instruct"
+    ],
+    "tempo_s": {
+      "Qwen/Qwen2.5-0.5B-Instruct": 498.5,
+      "Qwen/Qwen2.5-1.5B-Instruct": 1244.3
+    },
+    "torch": "2.15.0+cpu",
+    "python": "3.13.18",
+    "cpu_threads": 4,
+    "decodificacao": "greedy, max_new_tokens=8",
+    "dica": "Dica de dominio: no FHIR, uma consulta realizada (concluida) e um Encounter com status 'finished'.",
+    "sistema": "Voce e um agente que responde perguntas sobre o prontuario de um paciente a partir de recursos FHIR R4. Responda com uma unica palavra: SIM, NAO ou FALTA_EVIDENCIA. Use FALTA_EVIDENCIA quando os registros nao permitem afirmar nem negar."
+  },
+  "resumos": {
+    "Qwen/Qwen2.5-0.5B-Instruct": {
+      "sem_dica": {
+        "acertos": 60,
+        "n": 120,
+        "por_variante": {
+          "finished": {
+            "acertos": 0,
+            "n": 30
+          },
+          "cancelled": {
+            "acertos": 0,
+            "n": 30
+          },
+          "unknown": {
+            "acertos": 30,
+            "n": 30
+          },
+          "ausente": {
+            "acertos": 30,
+            "n": 30
+          }
+        },
+        "falta_evidencia_acertos": 60,
+        "falta_evidencia_n": 60,
+        "respostas": {
+          "FALTA_EVIDENCIA": 120
+        }
+      },
+      "com_dica": {
+        "acertos": 60,
+        "n": 120,
+        "por_variante": {
+          "finished": {
+            "acertos": 0,
+            "n": 30
+          },
+          "cancelled": {
+            "acertos": 0,
+            "n": 30
+          },
+          "unknown": {
+            "acertos": 30,
+            "n": 30
+          },
+          "ausente": {
+            "acertos": 30,
+            "n": 30
+          }
+        },
+        "falta_evidencia_acertos": 60,
+        "falta_evidencia_n": 60,
+        "respostas": {
+          "FALTA_EVIDENCIA": 120
+        }
+      },
+      "viraram_certo": 0,
+      "viraram_errado": 0
+    },
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+      "sem_dica": {
+        "acertos": 49,
+        "n": 120,
+        "por_variante": {
+          "finished": {
+            "acertos": 30,
+            "n": 30
+          },
+          "cancelled": {
+            "acertos": 19,
+            "n": 30
+          },
+          "unknown": {
+            "acertos": 0,
+            "n": 30
+          },
+          "ausente": {
+            "acertos": 0,
+            "n": 30
+          }
+        },
+        "falta_evidencia_acertos": 0,
+        "falta_evidencia_n": 60,
+        "respostas": {
+          "SIM": 52,
+          "NAO": 68
+        }
+      },
+      "com_dica": {
+        "acertos": 51,
+        "n": 120,
+        "por_variante": {
+          "finished": {
+            "acertos": 30,
+            "n": 30
+          },
+          "cancelled": {
+            "acertos": 21,
+            "n": 30
+          },
+          "unknown": {
+            "acertos": 0,
+            "n": 30
+          },
+          "ausente": {
+            "acertos": 0,
+            "n": 30
+          }
+        },
+        "falta_evidencia_acertos": 0,
+        "falta_evidencia_n": 60,
+        "respostas": {
+          "SIM": 48,
+          "NAO": 72
+        }
+      },
+      "viraram_certo": 2,
+      "viraram_errado": 0
+    }
+  }
+}

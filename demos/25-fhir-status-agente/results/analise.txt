@@ -1,0 +1,4 @@
+Qwen/Qwen2.5-0.5B-Instruct sem_dica: cancelled e unknown com a mesma resposta em 30/30 pacientes; 'SIM' com status unknown em 0/30; respostas {'FALTA_EVIDENCIA': 120}
+Qwen/Qwen2.5-0.5B-Instruct com_dica: cancelled e unknown com a mesma resposta em 30/30 pacientes; 'SIM' com status unknown em 0/30; respostas {'FALTA_EVIDENCIA': 120}
+Qwen/Qwen2.5-1.5B-Instruct sem_dica: cancelled e unknown com a mesma resposta em 28/30 pacientes; 'SIM' com status unknown em 11/30; respostas {'SIM': 52, 'NAO': 68}
+Qwen/Qwen2.5-1.5B-Instruct com_dica: cancelled e unknown com a mesma resposta em 28/30 pacientes; 'SIM' com status unknown em 9/30; respostas {'SIM': 48, 'NAO': 72}

@@ -1,0 +1,4 @@
+{"saida": "results/capa.webp",
+ "titulo": "Dica de status FHIR pro agente: mudou 2 de 120",
+ "linhas": [["ENCOUNTER.STATUS", "b"], ["FINISHED   -> SIM", "a"], ["UNKNOWN    -> SIM 11/30", "a"], ["COM A DICA -> SIM  9/30", "a"], ["0x FALTA EVIDENCIA", "d"]],
+ "rodape": "Qwen2.5-1.5B local, 30 pacientes sintéticos, prontuário FHIR R4"}
