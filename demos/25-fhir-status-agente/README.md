@@ -63,7 +63,7 @@ Do `results/analise.txt`:
 - **Os 4 estados de evidência são meus.** O paper define os dele; os rótulos daqui (unknown e ausente = FALTA_EVIDENCIA) são uma escolha minha, defendida na spec do FHIR R4 (`unknown` é "status desconhecido").
 - **Um prompt só, em português sem acento.** Outro texto de sistema, outra pergunta ou exemplos no prompt (few-shot) podem mudar tudo. Não testei.
 - **A dica é de R4.** No FHIR R5 o código `finished` virou `completed`. Uma dica escrita pra R4 aplicada num servidor R5 fala de um código que não existe mais.
-- **n pequeno.** 30 pacientes. A diferença de 2 casos no 1.5B não sustenta conclusão de efeito; o que sustenta é o padrão (0 de 60 em FALTA_EVIDENCIA, 28 de 30 respostas iguais pra `cancelled` e `unknown`).
+- **n pequeno.** 30 pacientes. A diferença de 2 acertos no 1.5B não sustenta conclusão de efeito; o que sustenta é o padrão (0 de 60 em FALTA_EVIDENCIA, 28 de 30 respostas iguais pra `cancelled` e `unknown`, que pedem respostas diferentes).
 - Todo dado é sintético: nome com sobrenome "Sintetico", sem identificador, sem dado clínico além do tipo de consulta.
 
 ## Fonte
