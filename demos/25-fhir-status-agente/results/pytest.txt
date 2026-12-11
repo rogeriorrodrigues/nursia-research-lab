@@ -3,4 +3,4 @@ Qwen/Qwen2.5-0.5B-Instruct com_dica: 60/120 certos, FALTA_EVIDENCIA 60/60
 Qwen/Qwen2.5-1.5B-Instruct sem_dica: 49/120 certos, FALTA_EVIDENCIA 0/60
 Qwen/Qwen2.5-1.5B-Instruct com_dica: 51/120 certos, FALTA_EVIDENCIA 0/60
 .
-11 passed in 1.81s
+11 passed in 1.93s

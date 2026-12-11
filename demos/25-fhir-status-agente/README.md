@@ -2,9 +2,9 @@
 
 Um agente que lê prontuário FHIR precisa interpretar o campo `status`. Um `Encounter` (o recurso de atendimento) com `status = finished` é consulta que aconteceu; `cancelled` não aconteceu; `unknown` não permite afirmar nada. O paper PatientFlowSynth (arXiv 2611.31521, 23/11/2026) mediu que uma linha de instrução sobre o status sobe o acerto de um modelo grande e derruba o "falta evidência". Esta demo refaz a ideia em escala pequena, com dois modelos locais em CPU, e mede **só a interpretação**: o prontuário inteiro vai no prompt, sem busca.
 
-Resultado (10/12/2026, Linux, CPU): com 30 pacientes sintéticos e 4 variantes pareadas cada (120 casos), a dica "consulta realizada = Encounter com status 'finished'" mudou **2 de 120** respostas do Qwen2.5-1.5B-Instruct (49 para 51 acertos) e **0 de 120** do Qwen2.5-0.5B-Instruct. O 1.5B **nunca** respondeu FALTA_EVIDENCIA (0 de 60 casos em que era a resposta certa) e disse SIM pra consulta com status `unknown` em **11 de 30** pacientes (9 com a dica). O 0.5B respondeu FALTA_EVIDENCIA nas **120** perguntas, com e sem a dica: acertou 60 de 60 nesse rótulo sem ler nada.
+Resultado (10/12/2026, Linux, CPU): com 30 pacientes sintéticos e 4 variantes pareadas cada (120 casos), a dica "consulta realizada = Encounter com status 'finished'" mudou **4 de 120** respostas do Qwen2.5-1.5B-Instruct, todas de SIM pra NAO, e só 2 viraram acerto (49 para 51). No Qwen2.5-0.5B-Instruct, mudou **0 de 120**. O 1.5B **nunca** respondeu FALTA_EVIDENCIA (0 de 60 casos em que era a resposta certa) e disse SIM pra consulta com status `unknown` em **11 de 30** pacientes (9 com a dica). O 0.5B respondeu FALTA_EVIDENCIA nas **120** perguntas, com e sem a dica: acertou 60 de 60 nesse rótulo sem ler nada.
 
-*English: A one-line hint ("a completed visit is an Encounter with status 'finished'") changed 2 of 120 answers from Qwen2.5-1.5B-Instruct and 0 of 120 from Qwen2.5-0.5B-Instruct, on 30 synthetic FHIR R4 charts with 4 matched variants each (finished, cancelled, unknown, no Encounter). The 1.5B model never answered INSUFFICIENT_EVIDENCE (0 of 60) and said YES to an `unknown` visit for 11 of 30 patients (9 with the hint). The 0.5B model answered INSUFFICIENT_EVIDENCE to all 120 questions, so its 60/60 on that label means nothing. Retrieval is not tested: the whole chart goes in the prompt.*
+*English: A one-line hint ("a completed visit is an Encounter with status 'finished'") changed 4 of 120 answers from Qwen2.5-1.5B-Instruct (2 became correct, 49 to 51) and 0 of 120 from Qwen2.5-0.5B-Instruct, on 30 synthetic FHIR R4 charts with 4 matched variants each (finished, cancelled, unknown, no Encounter). The 1.5B model never answered INSUFFICIENT_EVIDENCE (0 of 60) and said YES to an `unknown` visit for 11 of 30 patients (9 with the hint). The 0.5B model answered INSUFFICIENT_EVIDENCE to all 120 questions, so its 60/60 on that label means nothing. Retrieval is not tested: the whole chart goes in the prompt.*
 
 Artigo: https://rogerio.eti.br/fhir-status-encounter-agente/
 
@@ -50,8 +50,9 @@ DICA = (" Dica de dominio: no FHIR, uma consulta realizada (concluida) e um "
 
 Do `results/analise.txt`:
 
-- 1.5B: `cancelled` e `unknown` tiveram a **mesma resposta em 28 de 30 pacientes**, nas duas condições. O status não decidiu a resposta: o paciente decidiu.
+- 1.5B: `cancelled` e `unknown` tiveram a **mesma resposta em 28 de 30 pacientes**, nas duas condições. Entre `cancelled` e `unknown` o status não pesou e o que sobrou dependeu do paciente (nos extremos pesou: `finished` deu SIM nos 30, sem o `Encounter` deu NAO nos 30).
 - 1.5B: SIM com status `unknown` (afirmar uma consulta sem evidência) em 11 de 30 sem a dica e 9 de 30 com a dica. Sem o `Encounter` da especialidade, respondeu NAO nos 30.
+- 1.5B: a dica mudou 4 de 120 respostas, todas de SIM pra NAO (2 em `cancelled`, que viraram acerto, e 2 em `unknown`, que seguiram erradas).
 - 0.5B: FALTA_EVIDENCIA nas 120 respostas, nas duas condições.
 
 ![Acertos por status e condição](results/grafico-dica-status.webp)

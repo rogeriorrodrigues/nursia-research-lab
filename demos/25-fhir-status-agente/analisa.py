@@ -15,5 +15,10 @@ for modelo in sorted({l["modelo"] for l in linhas}):
         sim_sem_evid = sum(r[(p, "unknown")] == "SIM" for p in pacs)
         out.append(f"{modelo} {cond}: cancelled e unknown com a mesma resposta em {iguais}/{len(pacs)} pacientes; "
                    f"'SIM' com status unknown em {sim_sem_evid}/{len(pacs)}; respostas {dict(Counter(l['resposta'] for l in ls))}")
+for modelo in sorted({l["modelo"] for l in linhas}):
+    sem = {l["caso"]: l["resposta"] for l in linhas if l["modelo"] == modelo and l["condicao"] == "sem_dica"}
+    com = {l["caso"]: l["resposta"] for l in linhas if l["modelo"] == modelo and l["condicao"] == "com_dica"}
+    mud = sorted(f"{k}: {sem[k]}->{com[k]}" for k in sem if sem[k] != com[k])
+    out.append(f"{modelo}: a dica mudou {len(mud)}/{len(sem)} respostas {mud}")
 (RES / "analise.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
 print("\n".join(out))
