@@ -1,0 +1,4 @@
+.
+R5 padrão recusou 97 de 200; convertidos aceitos 200; Encounter com 'finished' aceito em R5: 8 de 20
+..
+3 passed in 0.36s

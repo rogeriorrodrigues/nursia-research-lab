@@ -1,0 +1,115 @@
+{
+  "versoes": {
+    "python": "3.13.18",
+    "fhir.resources": "8.4.0",
+    "fhir-core": "1.1.13",
+    "pydantic": "2.14.4"
+  },
+  "total": 200,
+  "por_tipo": {
+    "Patient": {
+      "r4b_ok": 20,
+      "r5_ok": 20,
+      "r5_convertido_ok": 20
+    },
+    "Practitioner": {
+      "r4b_ok": 20,
+      "r5_ok": 20,
+      "r5_convertido_ok": 20
+    },
+    "Encounter": {
+      "r4b_ok": 20,
+      "r5_ok": 0,
+      "r5_convertido_ok": 20
+    },
+    "Observation": {
+      "r4b_ok": 20,
+      "r5_ok": 20,
+      "r5_convertido_ok": 20
+    },
+    "Condition": {
+      "r4b_ok": 20,
+      "r5_ok": 6,
+      "r5_convertido_ok": 20
+    },
+    "AllergyIntolerance": {
+      "r4b_ok": 20,
+      "r5_ok": 3,
+      "r5_convertido_ok": 20
+    },
+    "MedicationRequest": {
+      "r4b_ok": 20,
+      "r5_ok": 0,
+      "r5_convertido_ok": 20
+    },
+    "Procedure": {
+      "r4b_ok": 20,
+      "r5_ok": 5,
+      "r5_convertido_ok": 20
+    },
+    "Immunization": {
+      "r4b_ok": 20,
+      "r5_ok": 9,
+      "r5_convertido_ok": 20
+    },
+    "DiagnosticReport": {
+      "r4b_ok": 20,
+      "r5_ok": 20,
+      "r5_convertido_ok": 20
+    }
+  },
+  "r4b_aceitos": 200,
+  "r5_aceitos": 103,
+  "r5_recusados": 97,
+  "tipos_r5_100": [
+    "Patient",
+    "Practitioner",
+    "Observation",
+    "DiagnosticReport"
+  ],
+  "tipos_r5_0": [
+    "Encounter",
+    "MedicationRequest"
+  ],
+  "campos_que_derrubaram_r5": {
+    "Encounter.class": 20,
+    "Encounter.period": 20,
+    "MedicationRequest.medication": 20,
+    "MedicationRequest.medicationCodeableConcept": 20,
+    "AllergyIntolerance.type": 16,
+    "Procedure.performedDateTime": 13,
+    "Encounter.reasonCode": 11,
+    "Condition.recorder": 11,
+    "MedicationRequest.reasonCode": 11,
+    "AllergyIntolerance.recorder": 8,
+    "Immunization.education": 7,
+    "Condition.asserter": 6,
+    "Procedure.reasonCode": 6,
+    "Immunization.reasonCode": 5,
+    "Encounter.hospitalization": 2
+  },
+  "convertidos_aceitos_r5": 200,
+  "campos_que_derrubaram_convertidos": {},
+  "linhas_do_conversor": 34,
+  "encounter_status_r4": {
+    "planned": 5,
+    "finished": 8,
+    "cancelled": 5,
+    "in-progress": 2
+  },
+  "encounter_status_fora_do_r5_aceitos": 8,
+  "encounter_status_inventado_aceito": true,
+  "encounter_status_fora_do_r5_depois_do_mapa": 0,
+  "encounter_status_enum_no_modelo": [
+    "planned",
+    "in-progress",
+    "on-hold",
+    "discharged",
+    "completed",
+    "cancelled",
+    "discontinued",
+    "entered-in-error",
+    "unknown"
+  ],
+  "immunization_education_descartados": 7
+}

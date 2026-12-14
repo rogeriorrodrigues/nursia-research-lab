@@ -1,0 +1,42 @@
+fhir.resources 8.4.0 (fhir-core 1.1.13, pydantic 2.14.4), Python 3.13.18
+200 recursos FHIR R4 sintéticos e válidos, 10 tipos x 20
+
+tipo                   R4B  R5 padrão  R5 convertido
+Patient                 20         20             20
+Practitioner            20         20             20
+Encounter               20          0             20
+Observation             20         20             20
+Condition               20          6             20
+AllergyIntolerance      20          3             20
+MedicationRequest       20          0             20
+Procedure               20          5             20
+Immunization            20          9             20
+DiagnosticReport        20         20             20
+total                  200        103            200
+
+Recusados pelo import padrão (R5): 97 de 200
+Campos que derrubaram (recursos por campo):
+  Encounter.class: 20
+  Encounter.period: 20
+  MedicationRequest.medication: 20
+  MedicationRequest.medicationCodeableConcept: 20
+  AllergyIntolerance.type: 16
+  Procedure.performedDateTime: 13
+  Encounter.reasonCode: 11
+  Condition.recorder: 11
+  MedicationRequest.reasonCode: 11
+  AllergyIntolerance.recorder: 8
+  Immunization.education: 7
+  Condition.asserter: 6
+  Procedure.reasonCode: 6
+  Immunization.reasonCode: 5
+  Encounter.hospitalization: 2
+
+Conversor r4_para_r5: 34 linhas de código; aceitos depois: 200 de 200
+Immunization.education descartado na conversão (R5 não tem o campo): 7 recursos
+
+Status dos 20 Encounter (R4): {'planned': 5, 'finished': 8, 'cancelled': 5, 'in-progress': 2}
+Encounter convertido com status que não existe no R5 e mesmo assim aceito: 8 de 20
+Encounter com status 'status-que-nao-existe' aceito pelo modelo R5: True
+Lista de status no metadado do campo Encounter.status (R5): ['planned', 'in-progress', 'on-hold', 'discharged', 'completed', 'cancelled', 'discontinued', 'entered-in-error', 'unknown']
+Com o mapa de status (finished -> completed): fora do R5 0 de 20

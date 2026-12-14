@@ -1,0 +1,8 @@
+fhir.resources==8.4.0
+fhir_core==1.1.13
+matplotlib==3.11.2
+pillow==13.0.0
+pydantic==2.14.4
+pydantic_core==2.50.5
+pytest==9.2.0
+Python 3.13.18
