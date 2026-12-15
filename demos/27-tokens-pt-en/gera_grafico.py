@@ -48,7 +48,7 @@ for k, g in enumerate(grupos):
                  f"{tt['razao']:.2f}x\n{tt['pt']}/{tt['en']}", ha="center", va="bottom", fontsize=9.5)
 ax2.axhline(1.0, color="#333", lw=0.8, ls="--")
 ax2.set_xticks(range(len(toks)), toks)
-ax2.set_ylim(0.9, 1.62)
+ax2.set_ylim(0, 1.95)
 ax2.set_ylabel("tokens PT ÷ tokens EN")
 ax2.set_title("Mesmo conteúdo, PT-BR contra EN: quanto o português paga a mais", loc="left", fontsize=13, weight="bold")
 ax2.legend(frameon=False, loc="upper center", ncol=2)

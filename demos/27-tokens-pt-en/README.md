@@ -26,14 +26,14 @@ Python 3.11+. Clone o repositório e entre em `demos/27-tokens-pt-en`.
 ```bash
 pip install -r requirements.txt
 python3 demo.py && python3 gera_grafico.py   # gera results/saida.txt, resultado.json e o gráfico
-python3 -m pytest tests -q -s                 # confere os números do artigo
+python3 -m pytest tests -q -s                 # confere as afirmações do artigo
 ```
 
-Na primeira execução, o `tiktoken` baixa os arquivos das codificações e o `demo.py` baixa o `tokenizer.json` do Qwen2.5 (cerca de 7 MB, revisão fixa `060db649`, guardado em `~/.cache/nursia-demo27`, fora do repositório). Depois disso roda em menos de 1 segundo, sem GPU e sem chave.
+Na primeira execução, o `tiktoken` baixa os arquivos das codificações e o `demo.py` baixa o `tokenizer.json` do Qwen2.5 (cerca de 7 MB, revisão fixa `060db649`, guardado em `~/.cache/nursia-demo27`, fora do repositório). Depois disso roda sem rede, sem GPU e sem chave.
 
 ## O que tem aqui
 
-- `textos.py`: os 6 pares PT/EN e 4 pares curtos. Tudo sintético, nomes fictícios ("Ana Teste", "João Exemplo"), sem documento de identificação (o teste confere).
+- `textos.py`: os 6 pares PT/EN e 4 pares curtos. Tudo sintético, nomes fictícios ("Ana Teste", "João Exemplo"), sem número de CPF nem de CNS (o teste confere).
 - `demo.py`: conta tokens, caracteres e palavras; soma por grupo; compara `cl100k_base` com `o200k_base`; mostra como cada termo é cortado.
 - `gera_grafico.py`, `gera_capa.py`: as imagens de `results/`. A capa usa Inter e JetBrains Mono (OFL), que não estão no repositório.
 - `results/`: `saida.txt`, `resultado.json`, `versoes.txt` (com o SHA-256 do `tokenizer.json`), `pytest.txt`, `grafico-tokens-pt-en.webp`, `capa.webp`.
@@ -41,7 +41,7 @@ Na primeira execução, o `tiktoken` baixa os arquivos das codificações e o `d
 ## Limites
 
 - Amostra pequena: 6 pares, 2.928 caracteres em PT. A razão depende da tradução: escrevi as duas versões, e outra tradução, mais curta ou mais longa, muda o número.
-- Cada modelo tem o seu tokenizador. O `tiktoken` conta pelos modelos da OpenAI que usam essas codificações; não conta pelo Claude nem pelo Gemini, que não publicam o tokenizador como pacote. O Qwen2.5 entra como exemplo de tokenizador aberto.
+- Cada modelo tem o seu tokenizador. O `tiktoken` conta pelos modelos da OpenAI que usam essas codificações. Esta demo não conta pelo Claude nem pelo Gemini; pra eles, o caminho confiável é o endpoint de contagem do provedor, com conta e chave. O Qwen2.5 entra como exemplo de tokenizador aberto.
 - Contagem de token não é conta de custo. O preço por milhão de tokens muda por modelo e por data, e a saída do modelo é cobrada à parte. Aqui só tem a entrada.
 - Nada aqui mede qualidade de resposta. Prompt em inglês para tarefa em português pode gastar menos token e responder pior; não testei.
 
