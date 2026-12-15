@@ -1,0 +1,6 @@
+.cl100k_base {'pt': 614, 'en': 445, 'razao': 1.38, 'extra_pct': 38.0}
+o200k_base {'pt': 514, 'en': 437, 'razao': 1.18, 'extra_pct': 17.6}
+qwen2.5 {'pt': 628, 'en': 462, 'razao': 1.36, 'extra_pct': 35.9}
+..{'pt': {'cl100k': 933, 'o200k': 829, 'corte_pct': 11.1}, 'en': {'cl100k': 741, 'o200k': 733, 'corte_pct': 1.1}}
+.
+4 passed in 0.01s

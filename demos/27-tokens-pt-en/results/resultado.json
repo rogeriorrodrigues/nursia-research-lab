@@ -1,0 +1,299 @@
+{
+  "versoes": {
+    "python": "3.13.18",
+    "tiktoken": "0.14.0",
+    "tokenizers": "0.23.3",
+    "qwen_tokenizer": "Qwen/Qwen2.5-0.5B@060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "qwen_tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+  },
+  "pares": [
+    {
+      "id": "prompt_sistema",
+      "tipo": "prosa",
+      "chars_pt": 526,
+      "chars_en": 516,
+      "palavras_pt": 86,
+      "palavras_en": 90,
+      "cl100k_base_pt": 155,
+      "cl100k_base_en": 108,
+      "cl100k_base_razao": 1.44,
+      "o200k_base_pt": 128,
+      "o200k_base_en": 109,
+      "o200k_base_razao": 1.17,
+      "qwen2.5_pt": 153,
+      "qwen2.5_en": 108,
+      "qwen2.5_razao": 1.42
+    },
+    {
+      "id": "nota_enfermagem",
+      "tipo": "nota clínica",
+      "chars_pt": 747,
+      "chars_en": 712,
+      "palavras_pt": 104,
+      "palavras_en": 106,
+      "cl100k_base_pt": 239,
+      "cl100k_base_en": 174,
+      "cl100k_base_razao": 1.37,
+      "o200k_base_pt": 201,
+      "o200k_base_en": 169,
+      "o200k_base_razao": 1.19,
+      "qwen2.5_pt": 249,
+      "qwen2.5_en": 186,
+      "qwen2.5_razao": 1.34
+    },
+    {
+      "id": "passagem_plantao",
+      "tipo": "nota clínica",
+      "chars_pt": 440,
+      "chars_en": 441,
+      "palavras_pt": 64,
+      "palavras_en": 68,
+      "cl100k_base_pt": 152,
+      "cl100k_base_en": 109,
+      "cl100k_base_razao": 1.39,
+      "o200k_base_pt": 131,
+      "o200k_base_en": 106,
+      "o200k_base_razao": 1.24,
+      "qwen2.5_pt": 158,
+      "qwen2.5_en": 113,
+      "qwen2.5_razao": 1.4
+    },
+    {
+      "id": "pergunta_aluno",
+      "tipo": "prosa",
+      "chars_pt": 233,
+      "chars_en": 266,
+      "palavras_pt": 42,
+      "palavras_en": 46,
+      "cl100k_base_pt": 68,
+      "cl100k_base_en": 54,
+      "cl100k_base_razao": 1.26,
+      "o200k_base_pt": 54,
+      "o200k_base_en": 53,
+      "o200k_base_razao": 1.02,
+      "qwen2.5_pt": 68,
+      "qwen2.5_en": 55,
+      "qwen2.5_razao": 1.24
+    },
+    {
+      "id": "fhir_observation",
+      "tipo": "JSON",
+      "chars_pt": 702,
+      "chars_en": 677,
+      "palavras_pt": 63,
+      "palavras_en": 59,
+      "cl100k_base_pt": 232,
+      "cl100k_base_en": 215,
+      "cl100k_base_razao": 1.08,
+      "o200k_base_pt": 228,
+      "o200k_base_en": 214,
+      "o200k_base_razao": 1.07,
+      "qwen2.5_pt": 247,
+      "qwen2.5_en": 230,
+      "qwen2.5_razao": 1.07
+    },
+    {
+      "id": "sql_consulta",
+      "tipo": "SQL",
+      "chars_pt": 280,
+      "chars_en": 274,
+      "palavras_pt": 45,
+      "palavras_en": 45,
+      "cl100k_base_pt": 87,
+      "cl100k_base_en": 81,
+      "cl100k_base_razao": 1.07,
+      "o200k_base_pt": 87,
+      "o200k_base_en": 82,
+      "o200k_base_razao": 1.06,
+      "qwen2.5_pt": 94,
+      "qwen2.5_en": 88,
+      "qwen2.5_razao": 1.07
+    }
+  ],
+  "totais": {
+    "tudo": {
+      "cl100k_base": {
+        "pt": 933,
+        "en": 741,
+        "razao": 1.26,
+        "extra_pct": 25.9
+      },
+      "o200k_base": {
+        "pt": 829,
+        "en": 733,
+        "razao": 1.13,
+        "extra_pct": 13.1
+      },
+      "qwen2.5": {
+        "pt": 969,
+        "en": 780,
+        "razao": 1.24,
+        "extra_pct": 24.2
+      }
+    },
+    "texto livre (prosa + nota)": {
+      "cl100k_base": {
+        "pt": 614,
+        "en": 445,
+        "razao": 1.38,
+        "extra_pct": 38.0
+      },
+      "o200k_base": {
+        "pt": 514,
+        "en": 437,
+        "razao": 1.18,
+        "extra_pct": 17.6
+      },
+      "qwen2.5": {
+        "pt": 628,
+        "en": 462,
+        "razao": 1.36,
+        "extra_pct": 35.9
+      }
+    },
+    "estruturado (JSON + SQL)": {
+      "cl100k_base": {
+        "pt": 319,
+        "en": 296,
+        "razao": 1.08,
+        "extra_pct": 7.8
+      },
+      "o200k_base": {
+        "pt": 315,
+        "en": 296,
+        "razao": 1.06,
+        "extra_pct": 6.4
+      },
+      "qwen2.5": {
+        "pt": 341,
+        "en": 318,
+        "razao": 1.07,
+        "extra_pct": 7.2
+      }
+    }
+  },
+  "troca_cl100k_o200k": {
+    "pt": {
+      "cl100k": 933,
+      "o200k": 829,
+      "corte_pct": 11.1
+    },
+    "en": {
+      "cl100k": 741,
+      "o200k": 733,
+      "corte_pct": 1.1
+    }
+  },
+  "tokens_por_caractere_pt": {
+    "prosa": {
+      "cl100k_base": 0.294,
+      "o200k_base": 0.24,
+      "qwen2.5": 0.291
+    },
+    "nota clínica": {
+      "cl100k_base": 0.329,
+      "o200k_base": 0.28,
+      "qwen2.5": 0.343
+    },
+    "JSON": {
+      "cl100k_base": 0.33,
+      "o200k_base": 0.325,
+      "qwen2.5": 0.352
+    },
+    "SQL": {
+      "cl100k_base": 0.311,
+      "o200k_base": 0.311,
+      "qwen2.5": 0.336
+    }
+  },
+  "curtos": [
+    {
+      "pt": "São Paulo",
+      "en": "New York",
+      "cl100k_base_pt": 3,
+      "o200k_base_pt": 2,
+      "qwen2.5_pt": 3,
+      "cl100k_base_en": 2,
+      "o200k_base_en": 2,
+      "qwen2.5_en": 2
+    },
+    {
+      "pt": "Engenharia de Dados",
+      "en": "Data Engineering",
+      "cl100k_base_pt": 6,
+      "o200k_base_pt": 4,
+      "qwen2.5_pt": 6,
+      "cl100k_base_en": 2,
+      "o200k_base_en": 2,
+      "qwen2.5_en": 2
+    },
+    {
+      "pt": "saturação de oxigênio",
+      "en": "oxygen saturation",
+      "cl100k_base_pt": 8,
+      "o200k_base_pt": 7,
+      "qwen2.5_pt": 8,
+      "cl100k_base_en": 3,
+      "o200k_base_en": 2,
+      "qwen2.5_en": 3
+    },
+    {
+      "pt": "evolução de enfermagem",
+      "en": "nursing progress note",
+      "cl100k_base_pt": 7,
+      "o200k_base_pt": 6,
+      "qwen2.5_pt": 7,
+      "cl100k_base_en": 5,
+      "o200k_base_en": 4,
+      "qwen2.5_en": 5
+    }
+  ],
+  "pedacos": {
+    "cl100k_base": {
+      "saturação de oxigênio": [
+        "s",
+        "atur",
+        "ação",
+        " de",
+        " ox",
+        "ig",
+        "ên",
+        "io"
+      ],
+      "oxygen saturation": [
+        "o",
+        "xygen",
+        " saturation"
+      ]
+    },
+    "o200k_base": {
+      "saturação de oxigênio": [
+        "s",
+        "atur",
+        "ação",
+        " de",
+        " ox",
+        "ig",
+        "ênio"
+      ],
+      "oxygen saturation": [
+        "oxygen",
+        " saturation"
+      ]
+    }
+  },
+  "escala_1000_notas": {
+    "cl100k_base": {
+      "pt_dia": 239000,
+      "en_dia": 174000
+    },
+    "o200k_base": {
+      "pt_dia": 201000,
+      "en_dia": 169000
+    },
+    "qwen2.5": {
+      "pt_dia": 249000,
+      "en_dia": 186000
+    }
+  }
+}

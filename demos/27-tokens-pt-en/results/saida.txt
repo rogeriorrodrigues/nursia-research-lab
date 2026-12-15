@@ -1,0 +1,30 @@
+Tokens do mesmo conteúdo em PT-BR e EN
+tiktoken 0.14.0 · tokenizers 0.23.3 · Qwen2.5 tokenizer @060db649
+
+texto             tipo           chars PT/EN           cl100k_base            o200k_base               qwen2.5
+prompt_sistema    prosa              526/516       155/108 = 1.44x       128/109 = 1.17x       153/108 = 1.42x
+nota_enfermagem   nota clínica       747/712       239/174 = 1.37x       201/169 = 1.19x       249/186 = 1.34x
+passagem_plantao  nota clínica       440/441       152/109 = 1.39x       131/106 = 1.24x       158/113 = 1.40x
+pergunta_aluno    prosa              233/266         68/54 = 1.26x         54/53 = 1.02x         68/55 = 1.24x
+fhir_observation  JSON               702/677       232/215 = 1.08x       228/214 = 1.07x       247/230 = 1.07x
+sql_consulta      SQL                280/274         87/81 = 1.07x         87/82 = 1.06x         94/88 = 1.07x
+
+[tudo] PT/EN: cl100k_base 933/741 = 1.26x (+25.9%) · o200k_base 829/733 = 1.13x (+13.1%) · qwen2.5 969/780 = 1.24x (+24.2%)
+[texto livre (prosa + nota)] PT/EN: cl100k_base 614/445 = 1.38x (+38.0%) · o200k_base 514/437 = 1.18x (+17.6%) · qwen2.5 628/462 = 1.36x (+35.9%)
+[estruturado (JSON + SQL)] PT/EN: cl100k_base 319/296 = 1.08x (+7.8%) · o200k_base 315/296 = 1.06x (+6.4%) · qwen2.5 341/318 = 1.07x (+7.2%)
+
+cl100k -> o200k (PT): 933 -> 829 tokens, corte de 11.1%
+cl100k -> o200k (EN): 741 -> 733 tokens, corte de 1.1%
+
+tokens por caractere (PT): prosa: 0.294/0.240/0.291 · nota clínica: 0.329/0.280/0.343 · JSON: 0.330/0.325/0.352 · SQL: 0.311/0.311/0.336  (cl100k/o200k/qwen)
+
+exemplos curtos (tokens PT | EN):
+  'São Paulo'                | 'New York'               cl100k_base 3|2 · o200k_base 2|2 · qwen2.5 3|2
+  'Engenharia de Dados'      | 'Data Engineering'       cl100k_base 6|2 · o200k_base 4|2 · qwen2.5 6|2
+  'saturação de oxigênio'    | 'oxygen saturation'      cl100k_base 8|3 · o200k_base 7|2 · qwen2.5 8|3
+  'evolução de enfermagem'   | 'nursing progress note'  cl100k_base 7|5 · o200k_base 6|4 · qwen2.5 7|5
+
+cl100k_base: 'saturação de oxigênio' -> ['s', 'atur', 'ação', ' de', ' ox', 'ig', 'ên', 'io'] | 'oxygen saturation' -> ['o', 'xygen', ' saturation']
+o200k_base: 'saturação de oxigênio' -> ['s', 'atur', 'ação', ' de', ' ox', 'ig', 'ênio'] | 'oxygen saturation' -> ['oxygen', ' saturation']
+
+1.000 notas de enfermagem por dia (só entrada): cl100k_base 239.000 PT vs 174.000 EN · o200k_base 201.000 PT vs 169.000 EN · qwen2.5 249.000 PT vs 186.000 EN

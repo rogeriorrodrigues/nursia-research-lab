@@ -1,0 +1,10 @@
+huggingface_hub==2.7.0
+matplotlib==3.11.2
+pillow==13.0.0
+pytest==9.2.0
+regex==2026.12.10
+tiktoken==0.14.0
+tokenizers==0.23.3
+Python 3.13.18
+Linux x86_64
+    "qwen_tokenizer_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
