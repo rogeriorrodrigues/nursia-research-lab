@@ -57,16 +57,16 @@
    "leiga": {
     "top1": 15,
     "top3": 23,
-    "mrr": 0.516,
+    "mrr": 0.517,
     "n": 40,
-    "nao_voltou": 1
+    "nao_voltou": 0
    },
    "todas": {
     "top1": 55,
     "top3": 63,
-    "mrr": 0.758,
+    "mrr": 0.759,
     "n": 80,
-    "nao_voltou": 1
+    "nao_voltou": 0
    }
   },
   "híbrido BM25 + denso (RRF)": {
@@ -80,16 +80,16 @@
    "leiga": {
     "top1": 13,
     "top3": 23,
-    "mrr": 0.491,
+    "mrr": 0.492,
     "n": 40,
-    "nao_voltou": 1
+    "nao_voltou": 0
    },
    "todas": {
     "top1": 53,
     "top3": 63,
     "mrr": 0.746,
     "n": 80,
-    "nao_voltou": 1
+    "nao_voltou": 0
    }
   }
  },
@@ -1282,8 +1282,8 @@
    "posicao": {
     "BM25": null,
     "shimmer (esparso)": null,
-    "blink (denso)": null,
-    "híbrido BM25 + denso (RRF)": null
+    "blink (denso)": 23,
+    "híbrido BM25 + denso (RRF)": 23
    },
    "primeiro": {
     "BM25": null,
@@ -1756,10 +1756,10 @@
  },
  "tempos_s": {
   "bm25": 0.001,
-  "carga_sparse": 1.405,
+  "carga_sparse": 1.443,
   "sparse": 0.002,
-  "carga_denso": 1.209,
-  "denso": 0.003
+  "carga_denso": 1.348,
+  "denso": 0.002
  },
  "tamanho_em_disco_bytes": {
   "minishlab/shimmer-multilingual": 33591642,

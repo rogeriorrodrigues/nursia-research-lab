@@ -3,16 +3,16 @@ Demo 28 · 40 evoluções sintéticas, 80 perguntas (40 técnicas, 40 leigas)
 método                         | técnica top1  top3    MRR | leiga top1  top3    MRR | todas top1    MRR
 BM25                           |        39/40    40  0.988 |       6/40     9  0.200 |      45/80  0.594
 shimmer (esparso)              |        40/40    40  1.000 |      12/40    17  0.397 |      52/80  0.699
-blink (denso)                  |        40/40    40  1.000 |      15/40    23  0.516 |      55/80  0.758
-híbrido BM25 + denso (RRF)     |        40/40    40  1.000 |      13/40    23  0.491 |      53/80  0.746
+blink (denso)                  |        40/40    40  1.000 |      15/40    23  0.517 |      55/80  0.759
+híbrido BM25 + denso (RRF)     |        40/40    40  1.000 |      13/40    23  0.492 |      53/80  0.746
 ('-' ou 'não voltou' = a nota certa não apareceu no resultado; conta como erro)
-Nota certa fora do resultado: BM25 0+29, shimmer (esparso) 0+7, blink (denso) 0+1, híbrido BM25 + denso (RRF) 0+1 (técnica+leiga)
+Nota certa fora do resultado: BM25 0+29, shimmer (esparso) 0+7, blink (denso) 0+0, híbrido BM25 + denso (RRF) 0+0 (técnica+leiga)
 
 Perguntas leigas sem nenhuma palavra de conteúdo em comum com a nota-alvo: 29 de 40
 Perguntas em que o BM25 deu zero pra todas as notas: técnicas 0, leigas 19
 Perguntas em que o shimmer deu zero pra todas as notas: técnicas 0, leigas 0
 
-Tempo (s, CPU, 40 notas + 80 perguntas, modelo já baixado): bm25 0.001, carga_sparse 1.405, sparse 0.002, carga_denso 1.209, denso 0.003
+Tempo (s, CPU, 40 notas + 80 perguntas, modelo já baixado): bm25 0.001, carga_sparse 1.443, sparse 0.002, carga_denso 1.348, denso 0.002
 Tamanho em disco (cache do Hugging Face): minishlab/shimmer-multilingual 33.6 MB, minishlab/blink-multilingual-64M 267.7 MB
 Vocabulário do esparso: 250000 · dimensão do denso: 256
 
@@ -45,7 +45,7 @@ Perguntas leigas: posição da nota certa (BM25 / shimmer / blink / híbrido)
   n26 assadura na região da fralda                         1 / 1 / 1 / 1   em comum: fralda, região
   n27 sangramento pelo nariz                               - / - / 4 / 4
   n28 açúcar alto, com muita sede e urinando bastante      - / 27 / 2 / 2
-  n29 teve um ataque e se debateu                          - / - / - / -
+  n29 teve um ataque e se debateu                          - / - / 23 / 23
   n30 corpo gelado, mãos e pés frios                       - / 2 / 1 / 1
   n31 ficou roxo e sem ar no chuveiro                      - / 13 / 5 / 6
   n32 a mão inchou e ficou fria onde corria o soro         1 / 1 / 1 / 1   em comum: mão, soro

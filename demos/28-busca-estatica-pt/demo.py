@@ -1,7 +1,7 @@
 """Demo 28: busca em evolução de enfermagem em português, sem GPU.
 
 Compara, nas mesmas 40 evoluções sintéticas e 80 perguntas:
-  - BM25 (implementação de referência, 25 linhas, sem stemming);
+  - BM25 (implementação de referência, sem stemming);
   - shimmer-multilingual (modelo esparso do model2vec 0.13.0, vendido como substituto do BM25);
   - blink-multilingual-64M (embedding denso estático do model2vec);
   - híbrido BM25 + denso por Reciprocal Rank Fusion (RRF, k=60).
@@ -60,11 +60,13 @@ class BM25:
         return out
 
 
-def rank_de(scores):
-    """Ordem dos docs com pontuação > 0, da maior pra menor. Doc com zero não é devolvido,
-    como num índice invertido de verdade: pergunta sem palavra em comum volta vazia."""
+def rank_de(scores, so_positivos=True):
+    """Ordem dos docs, da maior pontuação pra menor.
+    Busca por índice (BM25, esparso): doc com zero não é devolvido, como num índice invertido
+    de verdade, e pergunta sem palavra em comum volta vazia.
+    Busca densa (so_positivos=False): devolve todos os docs, mesmo com cosseno negativo."""
     ordem = np.argsort(-scores, kind="stable")
-    return [int(j) for j in ordem if scores[j] > 0]
+    return [int(j) for j in ordem if (scores[j] > 0 or not so_positivos)]
 
 
 def rrf(n, *ordens, k=60):
@@ -124,7 +126,8 @@ def main():
     s_dn = Qe @ De.T; tempos["denso"] = time.perf_counter() - t
 
     metodos = {"BM25": s_bm, "shimmer (esparso)": s_sp, "blink (denso)": s_dn}
-    ordens = {m: [rank_de(s[i]) for i in range(len(qs))] for m, s in metodos.items()}
+    ordens = {m: [rank_de(s[i], so_positivos=(m != "blink (denso)")) for i in range(len(qs))]
+              for m, s in metodos.items()}
     ordens["híbrido BM25 + denso (RRF)"] = [
         rank_de(rrf(len(ids), ordens["BM25"][i], ordens["blink (denso)"][i])) for i in range(len(qs))]
 

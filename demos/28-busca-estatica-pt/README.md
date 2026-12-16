@@ -2,7 +2,7 @@
 
 O `model2vec` 0.13.0 (PyPI, 12/12/2026) trouxe dois tipos de modelo estático, que não rodam transformer na hora da busca: cada token vira um vetor pronto e o texto é a soma deles. O `blink-multilingual-64M` é denso (embedding de 256 dimensões). O `shimmer-multilingual` é esparso e o README do projeto diz que ele "outperforms BM25 on all five multilingual retrieval benchmarks we tested". Esta demo testa as duas coisas num caso nosso: achar a evolução de enfermagem certa quando a pergunta vem com o termo técnico ("dispneia aos esforços") e quando vem em linguagem leiga ("falta de ar quando anda um pouco").
 
-Resultado (15/12/2026, Linux, CPU): com o termo técnico, todo mundo acerta (BM25 39 de 40 em 1º lugar, os outros 40 de 40). Com a pergunta leiga, o BM25 pôs a nota certa em 1º lugar em **6 de 40**; o shimmer, em **12 de 40**; o blink denso, em **15 de 40**; o híbrido BM25 + denso (RRF), em 13 de 40. Nos 3 primeiros: 9, 17, 23 e 23. O BM25 nem devolveu a nota certa em 29 das 40 perguntas leigas. Os dois modelos juntos ocupam 301 MB em disco e codificaram as 120 frases em 3 ms cada um, depois de carregados.
+Resultado (15/12/2026, Linux, CPU): com o termo técnico, todo mundo acerta (BM25 39 de 40 em 1º lugar, os outros 40 de 40). Com a pergunta leiga, o BM25 pôs a nota certa em 1º lugar em **6 de 40**; o shimmer, em **12 de 40**; o blink denso, em **15 de 40**; o híbrido BM25 + denso (RRF), em 13 de 40. Nos 3 primeiros: 9, 17, 23 e 23. O BM25 nem devolveu a nota certa em 29 das 40 perguntas leigas. Os dois modelos juntos ocupam 301 MB em disco e codificaram as 120 frases em 2 ms cada um, depois de carregados.
 
 *English: model2vec 0.13.0 (released 12 Dec 2026) ships static models: shimmer-multilingual (sparse, sold as a BM25 replacement) and blink-multilingual-64M (dense). On 40 synthetic Brazilian Portuguese nursing notes and 80 queries, all methods found the right note first for queries using the clinical term (BM25 39/40, others 40/40). For lay-language queries, top-1 hits were BM25 6/40, shimmer 12/40, blink 15/40 and a BM25 + dense RRF hybrid 13/40. CPU only, no GPU, no API key.*
 
@@ -10,12 +10,12 @@ Artigo: https://rogerio.eti.br/busca-sem-gpu-model2vec-bm25/
 
 ## Como rodar (3 comandos)
 
-Python 3.11+. Clone o repositório e entre em `demos/28-busca-estatica-pt`.
+Python 3.11+. O teste não precisa de rede nem de modelo.
 
 ```bash
+git clone https://github.com/rogeriorrodrigues/nursia-research-lab && cd nursia-research-lab/demos/28-busca-estatica-pt
 pip install -r requirements.txt
-python3 gera_corpus.py && python3 demo.py     # 40 notas, 80 perguntas, 4 métodos; grava results/
-python3 -m pytest tests -q                    # corpus e BM25, sem rede e sem modelo
+python3 gera_corpus.py && python3 demo.py && python3 -m pytest tests -q   # 40 notas, 80 perguntas, 4 métodos; grava results/
 ```
 
 CPU, sem GPU, sem chave de API, sem conta. Na primeira execução o `demo.py` baixa os dois modelos do Hugging Face (cerca de 300 MB). Sem `HF_TOKEN`, o download é anônimo e pode ficar lento.
@@ -48,15 +48,15 @@ s_dn = Q @ D.T
 |---|---:|---:|---:|---:|---:|---:|
 | BM25 | 39/40 | 40 | 0,988 | 6/40 | 9 | 0,200 |
 | shimmer-multilingual (esparso) | 40/40 | 40 | 1,000 | 12/40 | 17 | 0,397 |
-| blink-multilingual-64M (denso) | 40/40 | 40 | 1,000 | 15/40 | 23 | 0,516 |
-| híbrido BM25 + denso (RRF) | 40/40 | 40 | 1,000 | 13/40 | 23 | 0,491 |
+| blink-multilingual-64M (denso) | 40/40 | 40 | 1,000 | 15/40 | 23 | 0,517 |
+| híbrido BM25 + denso (RRF) | 40/40 | 40 | 1,000 | 13/40 | 23 | 0,492 |
 
 - **MRR** (mean reciprocal rank): média de 1/posição da nota certa. 1,0 é sempre em 1º lugar; 0,5 é, em média, em 2º.
-- Nota certa que não voltou no resultado conta como erro (MRR 0). Isso aconteceu em 29 perguntas leigas no BM25, 7 no shimmer e 1 no denso e no híbrido.
+- Nota certa que não voltou no resultado conta como erro (MRR 0). Isso aconteceu em 29 perguntas leigas no BM25, 7 no shimmer e nenhuma no denso e no híbrido (a busca densa devolve todas as notas, mesmo com cosseno negativo).
 - Das 40 perguntas leigas, 29 não têm nenhuma palavra de conteúdo em comum com a nota certa. Em 19, o BM25 deu zero pra todas as 40 notas e voltou vazio.
 - O único erro técnico do BM25 (`insônia associada a ansiedade`) foi por causa de "associada": a palavra também está na nota de vertigem e puxou ela pro 1º lugar.
 - O híbrido não melhorou o denso nas leigas (13 contra 15 em 1º lugar, 23 e 23 nos 3 primeiros): quando o BM25 volta vazio, ele não ajuda; quando volta a nota errada, atrapalha.
-- Tempo, CPU, modelo já baixado: carga de 1,4 s (shimmer) e 1,1 s (blink); codificar 40 notas e 80 perguntas, 3 ms em cada. Em disco: shimmer 33,6 MB, blink 267,7 MB.
+- Tempo, CPU, modelo já baixado: carga de 1,4 s (shimmer) e 1,3 s (blink); codificar 40 notas e 80 perguntas, 2 ms em cada. Os tempos variam alguns décimos entre rodadas. Em disco: shimmer 33,6 MB, blink 267,7 MB.
 
 ## Limites honestos
 
