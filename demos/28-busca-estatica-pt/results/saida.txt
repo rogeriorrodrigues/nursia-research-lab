@@ -1,0 +1,59 @@
+Demo 28 · 40 evoluções sintéticas, 80 perguntas (40 técnicas, 40 leigas)
+
+método                         | técnica top1  top3    MRR | leiga top1  top3    MRR | todas top1    MRR
+BM25                           |        39/40    40  0.988 |       6/40     9  0.200 |      45/80  0.594
+shimmer (esparso)              |        40/40    40  1.000 |      12/40    17  0.397 |      52/80  0.699
+blink (denso)                  |        40/40    40  1.000 |      15/40    23  0.516 |      55/80  0.758
+híbrido BM25 + denso (RRF)     |        40/40    40  1.000 |      13/40    23  0.491 |      53/80  0.746
+('-' ou 'não voltou' = a nota certa não apareceu no resultado; conta como erro)
+Nota certa fora do resultado: BM25 0+29, shimmer (esparso) 0+7, blink (denso) 0+1, híbrido BM25 + denso (RRF) 0+1 (técnica+leiga)
+
+Perguntas leigas sem nenhuma palavra de conteúdo em comum com a nota-alvo: 29 de 40
+Perguntas em que o BM25 deu zero pra todas as notas: técnicas 0, leigas 19
+Perguntas em que o shimmer deu zero pra todas as notas: técnicas 0, leigas 0
+
+Tempo (s, CPU, 40 notas + 80 perguntas, modelo já baixado): bm25 0.001, carga_sparse 1.405, sparse 0.002, carga_denso 1.209, denso 0.003
+Tamanho em disco (cache do Hugging Face): minishlab/shimmer-multilingual 33.6 MB, minishlab/blink-multilingual-64M 267.7 MB
+Vocabulário do esparso: 250000 · dimensão do denso: 256
+
+Perguntas leigas: posição da nota certa (BM25 / shimmer / blink / híbrido)
+  n01 falta de ar quando anda um pouco                     1 / 1 / 12 / 1   em comum: ar
+  n02 açúcar no sangue muito baixo de madrugada, suando e  - / 2 / 1 / 2
+  n03 pressão alta com dor na nuca                         - / 30 / 7 / 10
+  n04 braço vermelho e inchado onde estava o soro          - / 4 / 12 / 12
+  n05 ferida na parte de baixo das costas de ficar muito t - / 18 / 14 / 15
+  n06 vomitou depois de comer                              - / 4 / 1 / 1
+  n07 ficou quente e tremendo de frio à tarde              - / 21 / 3 / 3
+  n08 não conseguia fazer xixi e a barriga embaixo doía    - / 10 / 29 / 29
+  n09 está sem ir ao banheiro faz quatro dias              1 / 1 / 2 / 1   em comum: dias
+  n10 intestino solto várias vezes no dia                  - / 9 / 5 / 5
+  n11 ficou confuso de noite e arrancou o soro             1 / 3 / 3 / 1   em comum: noite
+  n12 caiu da cama de madrugada e ralou o joelho           1 / 1 / 1 / 1   em comum: joelho
+  n13 dor forte no peito que vai para o braço              4 / 1 / 3 / 3   em comum: dor
+  n14 coceira no corpo todo e manchas depois do remédio    - / 12 / 17 / 17
+  n15 pernas inchadas que afundam quando aperta            - / - / 2 / 2
+  n16 tossindo e soltando catarro amarelo                  - / 1 / 9 / 9
+  n17 não consegue dormir de preocupação                   - / 27 / 5 / 5
+  n18 engasga quando tenta engolir comida                  - / 1 / 1 / 1
+  n19 sangue no xixi da sonda                              2 / 1 / 1 / 2   em comum: sonda
+  n20 coração acelerado                                    - / - / 4 / 4
+  n21 coração batendo muito devagar                        - / - / 5 / 5
+  n22 fica tonto quando levanta da cama                    - / 1 / 1 / 2
+  n23 dor de cabeça na testa e a luz incomoda              2 / 5 / 3 / 3   em comum: luz
+  n24 enjoado e quase não comeu                            - / - / 1 / 1
+  n25 dor do lado direito embaixo da barriga               4 / 2 / 2 / 3   em comum: dor
+  n26 assadura na região da fralda                         1 / 1 / 1 / 1   em comum: fralda, região
+  n27 sangramento pelo nariz                               - / - / 4 / 4
+  n28 açúcar alto, com muita sede e urinando bastante      - / 27 / 2 / 2
+  n29 teve um ataque e se debateu                          - / - / - / -
+  n30 corpo gelado, mãos e pés frios                       - / 2 / 1 / 1
+  n31 ficou roxo e sem ar no chuveiro                      - / 13 / 5 / 6
+  n32 a mão inchou e ficou fria onde corria o soro         1 / 1 / 1 / 1   em comum: mão, soro
+  n33 dor nas costas quando mexe na cama                   - / - / 1 / 6
+  n34 está triste, chorando e não quer comer               - / 1 / 1 / 1
+  n35 molhou a cama à noite                                2 / 1 / 1 / 1   em comum: cama
+  n36 babando muito depois do derrame                      - / 8 / 17 / 17
+  n37 olho vermelho com remela amarela                     - / 14 / 5 / 5
+  n38 sensação de que o quarto está girando                - / 30 / 1 / 1
+  n39 batata da perna inchada e doendo de um lado só       - / 19 / 6 / 6
+  n40 vomitou sangue e as fezes estão pretas               - / 2 / 1 / 2

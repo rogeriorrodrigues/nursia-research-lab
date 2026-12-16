@@ -1,0 +1,80 @@
+{"alvo": "n01", "tipo": "tecnica", "texto": "dispneia aos esforços com saturação baixa"}
+{"alvo": "n01", "tipo": "leiga", "texto": "falta de ar quando anda um pouco"}
+{"alvo": "n02", "tipo": "tecnica", "texto": "hipoglicemia com glicemia capilar 52"}
+{"alvo": "n02", "tipo": "leiga", "texto": "açúcar no sangue muito baixo de madrugada, suando e tremendo"}
+{"alvo": "n03", "tipo": "tecnica", "texto": "hipertensão arterial com cefaleia occipital"}
+{"alvo": "n03", "tipo": "leiga", "texto": "pressão alta com dor na nuca"}
+{"alvo": "n04", "tipo": "tecnica", "texto": "flebite grau 2 no acesso venoso periférico"}
+{"alvo": "n04", "tipo": "leiga", "texto": "braço vermelho e inchado onde estava o soro"}
+{"alvo": "n05", "tipo": "tecnica", "texto": "lesão por pressão estágio 2 sacral"}
+{"alvo": "n05", "tipo": "leiga", "texto": "ferida na parte de baixo das costas de ficar muito tempo deitado"}
+{"alvo": "n06", "tipo": "tecnica", "texto": "êmese após a dieta"}
+{"alvo": "n06", "tipo": "leiga", "texto": "vomitou depois de comer"}
+{"alvo": "n07", "tipo": "tecnica", "texto": "febre com calafrios e hemoculturas coletadas"}
+{"alvo": "n07", "tipo": "leiga", "texto": "ficou quente e tremendo de frio à tarde"}
+{"alvo": "n08", "tipo": "tecnica", "texto": "retenção urinária com cateterismo vesical de alívio"}
+{"alvo": "n08", "tipo": "leiga", "texto": "não conseguia fazer xixi e a barriga embaixo doía"}
+{"alvo": "n09", "tipo": "tecnica", "texto": "constipação intestinal há 4 dias"}
+{"alvo": "n09", "tipo": "leiga", "texto": "está sem ir ao banheiro faz quatro dias"}
+{"alvo": "n10", "tipo": "tecnica", "texto": "diarreia com evacuações líquidas"}
+{"alvo": "n10", "tipo": "leiga", "texto": "intestino solto várias vezes no dia"}
+{"alvo": "n11", "tipo": "tecnica", "texto": "delirium com agitação psicomotora noturna"}
+{"alvo": "n11", "tipo": "leiga", "texto": "ficou confuso de noite e arrancou o soro"}
+{"alvo": "n12", "tipo": "tecnica", "texto": "queda do leito com escoriação"}
+{"alvo": "n12", "tipo": "leiga", "texto": "caiu da cama de madrugada e ralou o joelho"}
+{"alvo": "n13", "tipo": "tecnica", "texto": "dor torácica em aperto irradiada para membro superior esquerdo"}
+{"alvo": "n13", "tipo": "leiga", "texto": "dor forte no peito que vai para o braço"}
+{"alvo": "n14", "tipo": "tecnica", "texto": "placas urticariformes após antibiótico"}
+{"alvo": "n14", "tipo": "leiga", "texto": "coceira no corpo todo e manchas depois do remédio"}
+{"alvo": "n15", "tipo": "tecnica", "texto": "edema de membros inferiores com cacifo"}
+{"alvo": "n15", "tipo": "leiga", "texto": "pernas inchadas que afundam quando aperta"}
+{"alvo": "n16", "tipo": "tecnica", "texto": "tosse produtiva com secreção amarelada"}
+{"alvo": "n16", "tipo": "leiga", "texto": "tossindo e soltando catarro amarelo"}
+{"alvo": "n17", "tipo": "tecnica", "texto": "insônia associada a ansiedade"}
+{"alvo": "n17", "tipo": "leiga", "texto": "não consegue dormir de preocupação"}
+{"alvo": "n18", "tipo": "tecnica", "texto": "disfagia para sólidos com engasgos"}
+{"alvo": "n18", "tipo": "leiga", "texto": "engasga quando tenta engolir comida"}
+{"alvo": "n19", "tipo": "tecnica", "texto": "hematúria macroscópica na sonda vesical"}
+{"alvo": "n19", "tipo": "leiga", "texto": "sangue no xixi da sonda"}
+{"alvo": "n20", "tipo": "tecnica", "texto": "taquicardia sinusal FC 128"}
+{"alvo": "n20", "tipo": "leiga", "texto": "coração acelerado"}
+{"alvo": "n21", "tipo": "tecnica", "texto": "bradicardia com FC 44"}
+{"alvo": "n21", "tipo": "leiga", "texto": "coração batendo muito devagar"}
+{"alvo": "n22", "tipo": "tecnica", "texto": "hipotensão postural com tontura"}
+{"alvo": "n22", "tipo": "leiga", "texto": "fica tonto quando levanta da cama"}
+{"alvo": "n23", "tipo": "tecnica", "texto": "cefaleia frontal com fotofobia"}
+{"alvo": "n23", "tipo": "leiga", "texto": "dor de cabeça na testa e a luz incomoda"}
+{"alvo": "n24", "tipo": "tecnica", "texto": "náusea persistente com baixa aceitação da dieta"}
+{"alvo": "n24", "tipo": "leiga", "texto": "enjoado e quase não comeu"}
+{"alvo": "n25", "tipo": "tecnica", "texto": "dor abdominal em fossa ilíaca direita com defesa"}
+{"alvo": "n25", "tipo": "leiga", "texto": "dor do lado direito embaixo da barriga"}
+{"alvo": "n26", "tipo": "tecnica", "texto": "dermatite associada à incontinência com pele macerada"}
+{"alvo": "n26", "tipo": "leiga", "texto": "assadura na região da fralda"}
+{"alvo": "n27", "tipo": "tecnica", "texto": "epistaxe anterior em uso de anticoagulante"}
+{"alvo": "n27", "tipo": "leiga", "texto": "sangramento pelo nariz"}
+{"alvo": "n28", "tipo": "tecnica", "texto": "hiperglicemia 386 com poliúria"}
+{"alvo": "n28", "tipo": "leiga", "texto": "açúcar alto, com muita sede e urinando bastante"}
+{"alvo": "n29", "tipo": "tecnica", "texto": "crise convulsiva tônico-clônica"}
+{"alvo": "n29", "tipo": "leiga", "texto": "teve um ataque e se debateu"}
+{"alvo": "n30", "tipo": "tecnica", "texto": "hipotermia 34,8 com extremidades frias"}
+{"alvo": "n30", "tipo": "leiga", "texto": "corpo gelado, mãos e pés frios"}
+{"alvo": "n31", "tipo": "tecnica", "texto": "dessaturação com cianose durante o banho"}
+{"alvo": "n31", "tipo": "leiga", "texto": "ficou roxo e sem ar no chuveiro"}
+{"alvo": "n32", "tipo": "tecnica", "texto": "infiltração no acesso venoso com edema frio"}
+{"alvo": "n32", "tipo": "leiga", "texto": "a mão inchou e ficou fria onde corria o soro"}
+{"alvo": "n33", "tipo": "tecnica", "texto": "lombalgia mecânica ao mobilizar"}
+{"alvo": "n33", "tipo": "leiga", "texto": "dor nas costas quando mexe na cama"}
+{"alvo": "n34", "tipo": "tecnica", "texto": "humor deprimido com recusa alimentar"}
+{"alvo": "n34", "tipo": "leiga", "texto": "está triste, chorando e não quer comer"}
+{"alvo": "n35", "tipo": "tecnica", "texto": "incontinência urinária noturna"}
+{"alvo": "n35", "tipo": "leiga", "texto": "molhou a cama à noite"}
+{"alvo": "n36", "tipo": "tecnica", "texto": "sialorreia com dificuldade de manejo de secreção oral"}
+{"alvo": "n36", "tipo": "leiga", "texto": "babando muito depois do derrame"}
+{"alvo": "n37", "tipo": "tecnica", "texto": "conjuntivite com secreção purulenta"}
+{"alvo": "n37", "tipo": "leiga", "texto": "olho vermelho com remela amarela"}
+{"alvo": "n38", "tipo": "tecnica", "texto": "vertigem rotatória posicional"}
+{"alvo": "n38", "tipo": "leiga", "texto": "sensação de que o quarto está girando"}
+{"alvo": "n39", "tipo": "tecnica", "texto": "suspeita de trombose venosa profunda em panturrilha"}
+{"alvo": "n39", "tipo": "leiga", "texto": "batata da perna inchada e doendo de um lado só"}
+{"alvo": "n40", "tipo": "tecnica", "texto": "hemorragia digestiva alta com hematêmese"}
+{"alvo": "n40", "tipo": "leiga", "texto": "vomitou sangue e as fezes estão pretas"}

@@ -1,0 +1,8 @@
+model2vec[sparse]==0.13.0
+model2vec-rs==0.6.1
+tokenizers==0.23.3
+huggingface_hub==2.7.0
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+pytest==9.2.0

@@ -1,0 +1,1770 @@
+{
+ "metodos": {
+  "BM25": {
+   "tecnica": {
+    "top1": 39,
+    "top3": 40,
+    "mrr": 0.988,
+    "n": 40,
+    "nao_voltou": 0
+   },
+   "leiga": {
+    "top1": 6,
+    "top3": 9,
+    "mrr": 0.2,
+    "n": 40,
+    "nao_voltou": 29
+   },
+   "todas": {
+    "top1": 45,
+    "top3": 49,
+    "mrr": 0.594,
+    "n": 80,
+    "nao_voltou": 29
+   }
+  },
+  "shimmer (esparso)": {
+   "tecnica": {
+    "top1": 40,
+    "top3": 40,
+    "mrr": 1.0,
+    "n": 40,
+    "nao_voltou": 0
+   },
+   "leiga": {
+    "top1": 12,
+    "top3": 17,
+    "mrr": 0.397,
+    "n": 40,
+    "nao_voltou": 7
+   },
+   "todas": {
+    "top1": 52,
+    "top3": 57,
+    "mrr": 0.699,
+    "n": 80,
+    "nao_voltou": 7
+   }
+  },
+  "blink (denso)": {
+   "tecnica": {
+    "top1": 40,
+    "top3": 40,
+    "mrr": 1.0,
+    "n": 40,
+    "nao_voltou": 0
+   },
+   "leiga": {
+    "top1": 15,
+    "top3": 23,
+    "mrr": 0.516,
+    "n": 40,
+    "nao_voltou": 1
+   },
+   "todas": {
+    "top1": 55,
+    "top3": 63,
+    "mrr": 0.758,
+    "n": 80,
+    "nao_voltou": 1
+   }
+  },
+  "híbrido BM25 + denso (RRF)": {
+   "tecnica": {
+    "top1": 40,
+    "top3": 40,
+    "mrr": 1.0,
+    "n": 40,
+    "nao_voltou": 0
+   },
+   "leiga": {
+    "top1": 13,
+    "top3": 23,
+    "mrr": 0.491,
+    "n": 40,
+    "nao_voltou": 1
+   },
+   "todas": {
+    "top1": 53,
+    "top3": 63,
+    "mrr": 0.746,
+    "n": 80,
+    "nao_voltou": 1
+   }
+  }
+ },
+ "perguntas": [
+  {
+   "alvo": "n01",
+   "tipo": "tecnica",
+   "texto": "dispneia aos esforços com saturação baixa",
+   "palavras_em_comum": [
+    "aos",
+    "dispneia",
+    "esforços"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n01",
+    "shimmer (esparso)": "n01",
+    "blink (denso)": "n01",
+    "híbrido BM25 + denso (RRF)": "n01"
+   }
+  },
+  {
+   "alvo": "n01",
+   "tipo": "leiga",
+   "texto": "falta de ar quando anda um pouco",
+   "palavras_em_comum": [
+    "ar"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 12,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n01",
+    "shimmer (esparso)": "n01",
+    "blink (denso)": "n12",
+    "híbrido BM25 + denso (RRF)": "n01"
+   }
+  },
+  {
+   "alvo": "n02",
+   "tipo": "tecnica",
+   "texto": "hipoglicemia com glicemia capilar 52",
+   "palavras_em_comum": [
+    "52",
+    "capilar",
+    "glicemia",
+    "hipoglicemia"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n02",
+    "shimmer (esparso)": "n02",
+    "blink (denso)": "n02",
+    "híbrido BM25 + denso (RRF)": "n02"
+   }
+  },
+  {
+   "alvo": "n02",
+   "tipo": "leiga",
+   "texto": "açúcar no sangue muito baixo de madrugada, suando e tremendo",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 2,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 2
+   },
+   "primeiro": {
+    "BM25": "n10",
+    "shimmer (esparso)": "n10",
+    "blink (denso)": "n02",
+    "híbrido BM25 + denso (RRF)": "n10"
+   }
+  },
+  {
+   "alvo": "n03",
+   "tipo": "tecnica",
+   "texto": "hipertensão arterial com cefaleia occipital",
+   "palavras_em_comum": [
+    "arterial",
+    "cefaleia",
+    "hipertensão",
+    "occipital"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n03",
+    "shimmer (esparso)": "n03",
+    "blink (denso)": "n03",
+    "híbrido BM25 + denso (RRF)": "n03"
+   }
+  },
+  {
+   "alvo": "n03",
+   "tipo": "leiga",
+   "texto": "pressão alta com dor na nuca",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 30,
+    "blink (denso)": 7,
+    "híbrido BM25 + denso (RRF)": 10
+   },
+   "primeiro": {
+    "BM25": "n40",
+    "shimmer (esparso)": "n20",
+    "blink (denso)": "n13",
+    "híbrido BM25 + denso (RRF)": "n20"
+   }
+  },
+  {
+   "alvo": "n04",
+   "tipo": "tecnica",
+   "texto": "flebite grau 2 no acesso venoso periférico",
+   "palavras_em_comum": [
+    "2",
+    "acesso",
+    "flebite",
+    "grau",
+    "periférico",
+    "venoso"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n04",
+    "shimmer (esparso)": "n04",
+    "blink (denso)": "n04",
+    "híbrido BM25 + denso (RRF)": "n04"
+   }
+  },
+  {
+   "alvo": "n04",
+   "tipo": "leiga",
+   "texto": "braço vermelho e inchado onde estava o soro",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 4,
+    "blink (denso)": 12,
+    "híbrido BM25 + denso (RRF)": 12
+   },
+   "primeiro": {
+    "BM25": "n37",
+    "shimmer (esparso)": "n32",
+    "blink (denso)": "n32",
+    "híbrido BM25 + denso (RRF)": "n32"
+   }
+  },
+  {
+   "alvo": "n05",
+   "tipo": "tecnica",
+   "texto": "lesão por pressão estágio 2 sacral",
+   "palavras_em_comum": [
+    "2",
+    "estágio",
+    "lesão",
+    "pressão",
+    "sacral"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n05",
+    "shimmer (esparso)": "n05",
+    "blink (denso)": "n05",
+    "híbrido BM25 + denso (RRF)": "n05"
+   }
+  },
+  {
+   "alvo": "n05",
+   "tipo": "leiga",
+   "texto": "ferida na parte de baixo das costas de ficar muito tempo deitado",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 18,
+    "blink (denso)": 14,
+    "híbrido BM25 + denso (RRF)": 15
+   },
+   "primeiro": {
+    "BM25": "n11",
+    "shimmer (esparso)": "n11",
+    "blink (denso)": "n32",
+    "híbrido BM25 + denso (RRF)": "n11"
+   }
+  },
+  {
+   "alvo": "n06",
+   "tipo": "tecnica",
+   "texto": "êmese após a dieta",
+   "palavras_em_comum": [
+    "dieta",
+    "êmese"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n06",
+    "shimmer (esparso)": "n06",
+    "blink (denso)": "n06",
+    "híbrido BM25 + denso (RRF)": "n06"
+   }
+  },
+  {
+   "alvo": "n06",
+   "tipo": "leiga",
+   "texto": "vomitou depois de comer",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 4,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n36",
+    "blink (denso)": "n06",
+    "híbrido BM25 + denso (RRF)": "n06"
+   }
+  },
+  {
+   "alvo": "n07",
+   "tipo": "tecnica",
+   "texto": "febre com calafrios e hemoculturas coletadas",
+   "palavras_em_comum": [
+    "calafrios",
+    "coletadas",
+    "febre",
+    "hemoculturas"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n07",
+    "shimmer (esparso)": "n07",
+    "blink (denso)": "n07",
+    "híbrido BM25 + denso (RRF)": "n07"
+   }
+  },
+  {
+   "alvo": "n07",
+   "tipo": "leiga",
+   "texto": "ficou quente e tremendo de frio à tarde",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 21,
+    "blink (denso)": 3,
+    "híbrido BM25 + denso (RRF)": 3
+   },
+   "primeiro": {
+    "BM25": "n32",
+    "shimmer (esparso)": "n32",
+    "blink (denso)": "n30",
+    "híbrido BM25 + denso (RRF)": "n32"
+   }
+  },
+  {
+   "alvo": "n08",
+   "tipo": "tecnica",
+   "texto": "retenção urinária com cateterismo vesical de alívio",
+   "palavras_em_comum": [
+    "alívio",
+    "cateterismo",
+    "vesical"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n08",
+    "shimmer (esparso)": "n08",
+    "blink (denso)": "n08",
+    "híbrido BM25 + denso (RRF)": "n08"
+   }
+  },
+  {
+   "alvo": "n08",
+   "tipo": "leiga",
+   "texto": "não conseguia fazer xixi e a barriga embaixo doía",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 10,
+    "blink (denso)": 29,
+    "híbrido BM25 + denso (RRF)": 29
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n28",
+    "blink (denso)": "n10",
+    "híbrido BM25 + denso (RRF)": "n10"
+   }
+  },
+  {
+   "alvo": "n09",
+   "tipo": "tecnica",
+   "texto": "constipação intestinal há 4 dias",
+   "palavras_em_comum": [
+    "4",
+    "constipação",
+    "dias",
+    "intestinal"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n09",
+    "shimmer (esparso)": "n09",
+    "blink (denso)": "n09",
+    "híbrido BM25 + denso (RRF)": "n09"
+   }
+  },
+  {
+   "alvo": "n09",
+   "tipo": "leiga",
+   "texto": "está sem ir ao banheiro faz quatro dias",
+   "palavras_em_comum": [
+    "dias"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 2,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n09",
+    "shimmer (esparso)": "n09",
+    "blink (denso)": "n19",
+    "híbrido BM25 + denso (RRF)": "n09"
+   }
+  },
+  {
+   "alvo": "n10",
+   "tipo": "tecnica",
+   "texto": "diarreia com evacuações líquidas",
+   "palavras_em_comum": [
+    "diarreia",
+    "evacuações",
+    "líquidas"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n10",
+    "shimmer (esparso)": "n10",
+    "blink (denso)": "n10",
+    "híbrido BM25 + denso (RRF)": "n10"
+   }
+  },
+  {
+   "alvo": "n10",
+   "tipo": "leiga",
+   "texto": "intestino solto várias vezes no dia",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 9,
+    "blink (denso)": 5,
+    "híbrido BM25 + denso (RRF)": 5
+   },
+   "primeiro": {
+    "BM25": "n35",
+    "shimmer (esparso)": "n09",
+    "blink (denso)": "n09",
+    "híbrido BM25 + denso (RRF)": "n35"
+   }
+  },
+  {
+   "alvo": "n11",
+   "tipo": "tecnica",
+   "texto": "delirium com agitação psicomotora noturna",
+   "palavras_em_comum": [
+    "agitação",
+    "delirium",
+    "psicomotora"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n11",
+    "shimmer (esparso)": "n11",
+    "blink (denso)": "n11",
+    "híbrido BM25 + denso (RRF)": "n11"
+   }
+  },
+  {
+   "alvo": "n11",
+   "tipo": "leiga",
+   "texto": "ficou confuso de noite e arrancou o soro",
+   "palavras_em_comum": [
+    "noite"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 3,
+    "blink (denso)": 3,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n11",
+    "shimmer (esparso)": "n32",
+    "blink (denso)": "n17",
+    "híbrido BM25 + denso (RRF)": "n11"
+   }
+  },
+  {
+   "alvo": "n12",
+   "tipo": "tecnica",
+   "texto": "queda do leito com escoriação",
+   "palavras_em_comum": [
+    "escoriação",
+    "leito",
+    "queda"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n12",
+    "shimmer (esparso)": "n12",
+    "blink (denso)": "n12",
+    "híbrido BM25 + denso (RRF)": "n12"
+   }
+  },
+  {
+   "alvo": "n12",
+   "tipo": "leiga",
+   "texto": "caiu da cama de madrugada e ralou o joelho",
+   "palavras_em_comum": [
+    "joelho"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n12",
+    "shimmer (esparso)": "n12",
+    "blink (denso)": "n12",
+    "híbrido BM25 + denso (RRF)": "n12"
+   }
+  },
+  {
+   "alvo": "n13",
+   "tipo": "tecnica",
+   "texto": "dor torácica em aperto irradiada para membro superior esquerdo",
+   "palavras_em_comum": [
+    "aperto",
+    "dor",
+    "esquerdo",
+    "irradiada",
+    "membro",
+    "superior",
+    "torácica"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n13",
+    "shimmer (esparso)": "n13",
+    "blink (denso)": "n13",
+    "híbrido BM25 + denso (RRF)": "n13"
+   }
+  },
+  {
+   "alvo": "n13",
+   "tipo": "leiga",
+   "texto": "dor forte no peito que vai para o braço",
+   "palavras_em_comum": [
+    "dor"
+   ],
+   "posicao": {
+    "BM25": 4,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 3,
+    "híbrido BM25 + denso (RRF)": 3
+   },
+   "primeiro": {
+    "BM25": "n39",
+    "shimmer (esparso)": "n13",
+    "blink (denso)": "n25",
+    "híbrido BM25 + denso (RRF)": "n39"
+   }
+  },
+  {
+   "alvo": "n14",
+   "tipo": "tecnica",
+   "texto": "placas urticariformes após antibiótico",
+   "palavras_em_comum": [
+    "antibiótico",
+    "placas",
+    "urticariformes"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n14",
+    "shimmer (esparso)": "n14",
+    "blink (denso)": "n14",
+    "híbrido BM25 + denso (RRF)": "n14"
+   }
+  },
+  {
+   "alvo": "n14",
+   "tipo": "leiga",
+   "texto": "coceira no corpo todo e manchas depois do remédio",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 12,
+    "blink (denso)": 17,
+    "híbrido BM25 + denso (RRF)": 17
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n36",
+    "blink (denso)": "n33",
+    "híbrido BM25 + denso (RRF)": "n33"
+   }
+  },
+  {
+   "alvo": "n15",
+   "tipo": "tecnica",
+   "texto": "edema de membros inferiores com cacifo",
+   "palavras_em_comum": [
+    "cacifo",
+    "edema",
+    "inferiores",
+    "membros"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n15",
+    "shimmer (esparso)": "n15",
+    "blink (denso)": "n15",
+    "híbrido BM25 + denso (RRF)": "n15"
+   }
+  },
+  {
+   "alvo": "n15",
+   "tipo": "leiga",
+   "texto": "pernas inchadas que afundam quando aperta",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": null,
+    "blink (denso)": 2,
+    "híbrido BM25 + denso (RRF)": 2
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n13",
+    "blink (denso)": "n39",
+    "híbrido BM25 + denso (RRF)": "n39"
+   }
+  },
+  {
+   "alvo": "n16",
+   "tipo": "tecnica",
+   "texto": "tosse produtiva com secreção amarelada",
+   "palavras_em_comum": [
+    "amarelada",
+    "produtiva",
+    "secreção",
+    "tosse"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n16",
+    "shimmer (esparso)": "n16",
+    "blink (denso)": "n16",
+    "híbrido BM25 + denso (RRF)": "n16"
+   }
+  },
+  {
+   "alvo": "n16",
+   "tipo": "leiga",
+   "texto": "tossindo e soltando catarro amarelo",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 9,
+    "híbrido BM25 + denso (RRF)": 9
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n16",
+    "blink (denso)": "n10",
+    "híbrido BM25 + denso (RRF)": "n10"
+   }
+  },
+  {
+   "alvo": "n17",
+   "tipo": "tecnica",
+   "texto": "insônia associada a ansiedade",
+   "palavras_em_comum": [
+    "insônia"
+   ],
+   "posicao": {
+    "BM25": 2,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n38",
+    "shimmer (esparso)": "n17",
+    "blink (denso)": "n17",
+    "híbrido BM25 + denso (RRF)": "n17"
+   }
+  },
+  {
+   "alvo": "n17",
+   "tipo": "leiga",
+   "texto": "não consegue dormir de preocupação",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 27,
+    "blink (denso)": 5,
+    "híbrido BM25 + denso (RRF)": 5
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n36",
+    "blink (denso)": "n11",
+    "híbrido BM25 + denso (RRF)": "n11"
+   }
+  },
+  {
+   "alvo": "n18",
+   "tipo": "tecnica",
+   "texto": "disfagia para sólidos com engasgos",
+   "palavras_em_comum": [
+    "disfagia",
+    "engasgos",
+    "sólidos"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n18",
+    "shimmer (esparso)": "n18",
+    "blink (denso)": "n18",
+    "híbrido BM25 + denso (RRF)": "n18"
+   }
+  },
+  {
+   "alvo": "n18",
+   "tipo": "leiga",
+   "texto": "engasga quando tenta engolir comida",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n18",
+    "blink (denso)": "n18",
+    "híbrido BM25 + denso (RRF)": "n18"
+   }
+  },
+  {
+   "alvo": "n19",
+   "tipo": "tecnica",
+   "texto": "hematúria macroscópica na sonda vesical",
+   "palavras_em_comum": [
+    "hematúria",
+    "macroscópica",
+    "sonda",
+    "vesical"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n19",
+    "shimmer (esparso)": "n19",
+    "blink (denso)": "n19",
+    "híbrido BM25 + denso (RRF)": "n19"
+   }
+  },
+  {
+   "alvo": "n19",
+   "tipo": "leiga",
+   "texto": "sangue no xixi da sonda",
+   "palavras_em_comum": [
+    "sonda"
+   ],
+   "posicao": {
+    "BM25": 2,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 2
+   },
+   "primeiro": {
+    "BM25": "n10",
+    "shimmer (esparso)": "n19",
+    "blink (denso)": "n19",
+    "híbrido BM25 + denso (RRF)": "n10"
+   }
+  },
+  {
+   "alvo": "n20",
+   "tipo": "tecnica",
+   "texto": "taquicardia sinusal FC 128",
+   "palavras_em_comum": [
+    "128",
+    "fc",
+    "sinusal",
+    "taquicardia"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n20",
+    "shimmer (esparso)": "n20",
+    "blink (denso)": "n20",
+    "híbrido BM25 + denso (RRF)": "n20"
+   }
+  },
+  {
+   "alvo": "n20",
+   "tipo": "leiga",
+   "texto": "coração acelerado",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": null,
+    "blink (denso)": 4,
+    "híbrido BM25 + denso (RRF)": 4
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n11",
+    "blink (denso)": "n21",
+    "híbrido BM25 + denso (RRF)": "n21"
+   }
+  },
+  {
+   "alvo": "n21",
+   "tipo": "tecnica",
+   "texto": "bradicardia com FC 44",
+   "palavras_em_comum": [
+    "44",
+    "bradicardia",
+    "fc"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n21",
+    "shimmer (esparso)": "n21",
+    "blink (denso)": "n21",
+    "híbrido BM25 + denso (RRF)": "n21"
+   }
+  },
+  {
+   "alvo": "n21",
+   "tipo": "leiga",
+   "texto": "coração batendo muito devagar",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": null,
+    "blink (denso)": 5,
+    "híbrido BM25 + denso (RRF)": 5
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n13",
+    "blink (denso)": "n20",
+    "híbrido BM25 + denso (RRF)": "n20"
+   }
+  },
+  {
+   "alvo": "n22",
+   "tipo": "tecnica",
+   "texto": "hipotensão postural com tontura",
+   "palavras_em_comum": [
+    "hipotensão",
+    "postural",
+    "tontura"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n22",
+    "shimmer (esparso)": "n22",
+    "blink (denso)": "n22",
+    "híbrido BM25 + denso (RRF)": "n22"
+   }
+  },
+  {
+   "alvo": "n22",
+   "tipo": "leiga",
+   "texto": "fica tonto quando levanta da cama",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 2
+   },
+   "primeiro": {
+    "BM25": "n35",
+    "shimmer (esparso)": "n22",
+    "blink (denso)": "n22",
+    "híbrido BM25 + denso (RRF)": "n35"
+   }
+  },
+  {
+   "alvo": "n23",
+   "tipo": "tecnica",
+   "texto": "cefaleia frontal com fotofobia",
+   "palavras_em_comum": [
+    "cefaleia",
+    "fotofobia",
+    "frontal"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n23",
+    "shimmer (esparso)": "n23",
+    "blink (denso)": "n23",
+    "híbrido BM25 + denso (RRF)": "n23"
+   }
+  },
+  {
+   "alvo": "n23",
+   "tipo": "leiga",
+   "texto": "dor de cabeça na testa e a luz incomoda",
+   "palavras_em_comum": [
+    "luz"
+   ],
+   "posicao": {
+    "BM25": 2,
+    "shimmer (esparso)": 5,
+    "blink (denso)": 3,
+    "híbrido BM25 + denso (RRF)": 3
+   },
+   "primeiro": {
+    "BM25": "n38",
+    "shimmer (esparso)": "n39",
+    "blink (denso)": "n20",
+    "híbrido BM25 + denso (RRF)": "n38"
+   }
+  },
+  {
+   "alvo": "n24",
+   "tipo": "tecnica",
+   "texto": "náusea persistente com baixa aceitação da dieta",
+   "palavras_em_comum": [
+    "aceitação",
+    "dieta",
+    "náusea",
+    "persistente"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n24",
+    "shimmer (esparso)": "n24",
+    "blink (denso)": "n24",
+    "híbrido BM25 + denso (RRF)": "n24"
+   }
+  },
+  {
+   "alvo": "n24",
+   "tipo": "leiga",
+   "texto": "enjoado e quase não comeu",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": null,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n18",
+    "blink (denso)": "n24",
+    "híbrido BM25 + denso (RRF)": "n24"
+   }
+  },
+  {
+   "alvo": "n25",
+   "tipo": "tecnica",
+   "texto": "dor abdominal em fossa ilíaca direita com defesa",
+   "palavras_em_comum": [
+    "abdominal",
+    "defesa",
+    "direita",
+    "dor",
+    "fossa",
+    "ilíaca"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n25",
+    "shimmer (esparso)": "n25",
+    "blink (denso)": "n25",
+    "híbrido BM25 + denso (RRF)": "n25"
+   }
+  },
+  {
+   "alvo": "n25",
+   "tipo": "leiga",
+   "texto": "dor do lado direito embaixo da barriga",
+   "palavras_em_comum": [
+    "dor"
+   ],
+   "posicao": {
+    "BM25": 4,
+    "shimmer (esparso)": 2,
+    "blink (denso)": 2,
+    "híbrido BM25 + denso (RRF)": 3
+   },
+   "primeiro": {
+    "BM25": "n39",
+    "shimmer (esparso)": "n39",
+    "blink (denso)": "n13",
+    "híbrido BM25 + denso (RRF)": "n39"
+   }
+  },
+  {
+   "alvo": "n26",
+   "tipo": "tecnica",
+   "texto": "dermatite associada à incontinência com pele macerada",
+   "palavras_em_comum": [
+    "macerada",
+    "pele"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n26",
+    "shimmer (esparso)": "n26",
+    "blink (denso)": "n26",
+    "híbrido BM25 + denso (RRF)": "n26"
+   }
+  },
+  {
+   "alvo": "n26",
+   "tipo": "leiga",
+   "texto": "assadura na região da fralda",
+   "palavras_em_comum": [
+    "fralda",
+    "região"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n26",
+    "shimmer (esparso)": "n26",
+    "blink (denso)": "n26",
+    "híbrido BM25 + denso (RRF)": "n26"
+   }
+  },
+  {
+   "alvo": "n27",
+   "tipo": "tecnica",
+   "texto": "epistaxe anterior em uso de anticoagulante",
+   "palavras_em_comum": [
+    "anterior",
+    "anticoagulante",
+    "epistaxe",
+    "uso"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n27",
+    "shimmer (esparso)": "n27",
+    "blink (denso)": "n27",
+    "híbrido BM25 + denso (RRF)": "n27"
+   }
+  },
+  {
+   "alvo": "n27",
+   "tipo": "leiga",
+   "texto": "sangramento pelo nariz",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": null,
+    "blink (denso)": 4,
+    "híbrido BM25 + denso (RRF)": 4
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n01",
+    "blink (denso)": "n01",
+    "híbrido BM25 + denso (RRF)": "n01"
+   }
+  },
+  {
+   "alvo": "n28",
+   "tipo": "tecnica",
+   "texto": "hiperglicemia 386 com poliúria",
+   "palavras_em_comum": [
+    "386",
+    "hiperglicemia",
+    "poliúria"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n28",
+    "shimmer (esparso)": "n28",
+    "blink (denso)": "n28",
+    "híbrido BM25 + denso (RRF)": "n28"
+   }
+  },
+  {
+   "alvo": "n28",
+   "tipo": "leiga",
+   "texto": "açúcar alto, com muita sede e urinando bastante",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 27,
+    "blink (denso)": 2,
+    "híbrido BM25 + denso (RRF)": 2
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n35",
+    "blink (denso)": "n35",
+    "híbrido BM25 + denso (RRF)": "n35"
+   }
+  },
+  {
+   "alvo": "n29",
+   "tipo": "tecnica",
+   "texto": "crise convulsiva tônico-clônica",
+   "palavras_em_comum": [
+    "clônica",
+    "convulsiva",
+    "crise",
+    "tônico"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n29",
+    "shimmer (esparso)": "n29",
+    "blink (denso)": "n29",
+    "híbrido BM25 + denso (RRF)": "n29"
+   }
+  },
+  {
+   "alvo": "n29",
+   "tipo": "leiga",
+   "texto": "teve um ataque e se debateu",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": null,
+    "blink (denso)": null,
+    "híbrido BM25 + denso (RRF)": null
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n11",
+    "blink (denso)": "n13",
+    "híbrido BM25 + denso (RRF)": "n13"
+   }
+  },
+  {
+   "alvo": "n30",
+   "tipo": "tecnica",
+   "texto": "hipotermia 34,8 com extremidades frias",
+   "palavras_em_comum": [
+    "34",
+    "8",
+    "extremidades",
+    "frias",
+    "hipotermia"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n30",
+    "shimmer (esparso)": "n30",
+    "blink (denso)": "n30",
+    "híbrido BM25 + denso (RRF)": "n30"
+   }
+  },
+  {
+   "alvo": "n30",
+   "tipo": "leiga",
+   "texto": "corpo gelado, mãos e pés frios",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 2,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n32",
+    "blink (denso)": "n30",
+    "híbrido BM25 + denso (RRF)": "n30"
+   }
+  },
+  {
+   "alvo": "n31",
+   "tipo": "tecnica",
+   "texto": "dessaturação com cianose durante o banho",
+   "palavras_em_comum": [
+    "banho",
+    "cianose",
+    "dessaturação",
+    "durante"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n31",
+    "shimmer (esparso)": "n31",
+    "blink (denso)": "n31",
+    "híbrido BM25 + denso (RRF)": "n31"
+   }
+  },
+  {
+   "alvo": "n31",
+   "tipo": "leiga",
+   "texto": "ficou roxo e sem ar no chuveiro",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 13,
+    "blink (denso)": 5,
+    "híbrido BM25 + denso (RRF)": 6
+   },
+   "primeiro": {
+    "BM25": "n01",
+    "shimmer (esparso)": "n10",
+    "blink (denso)": "n16",
+    "híbrido BM25 + denso (RRF)": "n01"
+   }
+  },
+  {
+   "alvo": "n32",
+   "tipo": "tecnica",
+   "texto": "infiltração no acesso venoso com edema frio",
+   "palavras_em_comum": [
+    "edema",
+    "frio",
+    "infiltração"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n32",
+    "shimmer (esparso)": "n32",
+    "blink (denso)": "n32",
+    "híbrido BM25 + denso (RRF)": "n32"
+   }
+  },
+  {
+   "alvo": "n32",
+   "tipo": "leiga",
+   "texto": "a mão inchou e ficou fria onde corria o soro",
+   "palavras_em_comum": [
+    "mão",
+    "soro"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n32",
+    "shimmer (esparso)": "n32",
+    "blink (denso)": "n32",
+    "híbrido BM25 + denso (RRF)": "n32"
+   }
+  },
+  {
+   "alvo": "n33",
+   "tipo": "tecnica",
+   "texto": "lombalgia mecânica ao mobilizar",
+   "palavras_em_comum": [
+    "lombalgia",
+    "mecânica",
+    "mobilizar"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n33",
+    "shimmer (esparso)": "n33",
+    "blink (denso)": "n33",
+    "híbrido BM25 + denso (RRF)": "n33"
+   }
+  },
+  {
+   "alvo": "n33",
+   "tipo": "leiga",
+   "texto": "dor nas costas quando mexe na cama",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": null,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 6
+   },
+   "primeiro": {
+    "BM25": "n35",
+    "shimmer (esparso)": "n35",
+    "blink (denso)": "n33",
+    "híbrido BM25 + denso (RRF)": "n35"
+   }
+  },
+  {
+   "alvo": "n34",
+   "tipo": "tecnica",
+   "texto": "humor deprimido com recusa alimentar",
+   "palavras_em_comum": [
+    "alimentar",
+    "recusa"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n34",
+    "shimmer (esparso)": "n34",
+    "blink (denso)": "n34",
+    "híbrido BM25 + denso (RRF)": "n34"
+   }
+  },
+  {
+   "alvo": "n34",
+   "tipo": "leiga",
+   "texto": "está triste, chorando e não quer comer",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n34",
+    "blink (denso)": "n34",
+    "híbrido BM25 + denso (RRF)": "n34"
+   }
+  },
+  {
+   "alvo": "n35",
+   "tipo": "tecnica",
+   "texto": "incontinência urinária noturna",
+   "palavras_em_comum": [
+    "incontinência",
+    "noturna",
+    "urinária"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n35",
+    "shimmer (esparso)": "n35",
+    "blink (denso)": "n35",
+    "híbrido BM25 + denso (RRF)": "n35"
+   }
+  },
+  {
+   "alvo": "n35",
+   "tipo": "leiga",
+   "texto": "molhou a cama à noite",
+   "palavras_em_comum": [
+    "cama"
+   ],
+   "posicao": {
+    "BM25": 2,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n11",
+    "shimmer (esparso)": "n35",
+    "blink (denso)": "n35",
+    "híbrido BM25 + denso (RRF)": "n35"
+   }
+  },
+  {
+   "alvo": "n36",
+   "tipo": "tecnica",
+   "texto": "sialorreia com dificuldade de manejo de secreção oral",
+   "palavras_em_comum": [
+    "dificuldade",
+    "manejo",
+    "oral",
+    "secreção",
+    "sialorreia"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n36",
+    "shimmer (esparso)": "n36",
+    "blink (denso)": "n36",
+    "híbrido BM25 + denso (RRF)": "n36"
+   }
+  },
+  {
+   "alvo": "n36",
+   "tipo": "leiga",
+   "texto": "babando muito depois do derrame",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 8,
+    "blink (denso)": 17,
+    "híbrido BM25 + denso (RRF)": 17
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n12",
+    "blink (denso)": "n31",
+    "híbrido BM25 + denso (RRF)": "n31"
+   }
+  },
+  {
+   "alvo": "n37",
+   "tipo": "tecnica",
+   "texto": "conjuntivite com secreção purulenta",
+   "palavras_em_comum": [
+    "purulenta",
+    "secreção"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n37",
+    "shimmer (esparso)": "n37",
+    "blink (denso)": "n37",
+    "híbrido BM25 + denso (RRF)": "n37"
+   }
+  },
+  {
+   "alvo": "n37",
+   "tipo": "leiga",
+   "texto": "olho vermelho com remela amarela",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 14,
+    "blink (denso)": 5,
+    "híbrido BM25 + denso (RRF)": 5
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n16",
+    "blink (denso)": "n16",
+    "híbrido BM25 + denso (RRF)": "n16"
+   }
+  },
+  {
+   "alvo": "n38",
+   "tipo": "tecnica",
+   "texto": "vertigem rotatória posicional",
+   "palavras_em_comum": [
+    "rotatória"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n38",
+    "shimmer (esparso)": "n38",
+    "blink (denso)": "n38",
+    "híbrido BM25 + denso (RRF)": "n38"
+   }
+  },
+  {
+   "alvo": "n38",
+   "tipo": "leiga",
+   "texto": "sensação de que o quarto está girando",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 30,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n31",
+    "blink (denso)": "n38",
+    "híbrido BM25 + denso (RRF)": "n38"
+   }
+  },
+  {
+   "alvo": "n39",
+   "tipo": "tecnica",
+   "texto": "suspeita de trombose venosa profunda em panturrilha",
+   "palavras_em_comum": [
+    "panturrilha",
+    "profunda",
+    "suspeita",
+    "trombose",
+    "venosa"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n39",
+    "shimmer (esparso)": "n39",
+    "blink (denso)": "n39",
+    "híbrido BM25 + denso (RRF)": "n39"
+   }
+  },
+  {
+   "alvo": "n39",
+   "tipo": "leiga",
+   "texto": "batata da perna inchada e doendo de um lado só",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 19,
+    "blink (denso)": 6,
+    "híbrido BM25 + denso (RRF)": 6
+   },
+   "primeiro": {
+    "BM25": null,
+    "shimmer (esparso)": "n26",
+    "blink (denso)": "n32",
+    "híbrido BM25 + denso (RRF)": "n32"
+   }
+  },
+  {
+   "alvo": "n40",
+   "tipo": "tecnica",
+   "texto": "hemorragia digestiva alta com hematêmese",
+   "palavras_em_comum": [
+    "alta",
+    "digestiva",
+    "hematêmese",
+    "hemorragia"
+   ],
+   "posicao": {
+    "BM25": 1,
+    "shimmer (esparso)": 1,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 1
+   },
+   "primeiro": {
+    "BM25": "n40",
+    "shimmer (esparso)": "n40",
+    "blink (denso)": "n40",
+    "híbrido BM25 + denso (RRF)": "n40"
+   }
+  },
+  {
+   "alvo": "n40",
+   "tipo": "leiga",
+   "texto": "vomitou sangue e as fezes estão pretas",
+   "palavras_em_comum": [],
+   "posicao": {
+    "BM25": null,
+    "shimmer (esparso)": 2,
+    "blink (denso)": 1,
+    "híbrido BM25 + denso (RRF)": 2
+   },
+   "primeiro": {
+    "BM25": "n10",
+    "shimmer (esparso)": "n10",
+    "blink (denso)": "n40",
+    "híbrido BM25 + denso (RRF)": "n10"
+   }
+  }
+ ],
+ "bm25_sem_pontuacao": {
+  "tecnica": 0,
+  "leiga": 19
+ },
+ "shimmer_sem_pontuacao": {
+  "tecnica": 0,
+  "leiga": 0
+ },
+ "leigas_sem_palavra_em_comum_com_alvo": {
+  "tecnica": 0,
+  "leiga": 29
+ },
+ "tempos_s": {
+  "bm25": 0.001,
+  "carga_sparse": 1.405,
+  "sparse": 0.002,
+  "carga_denso": 1.209,
+  "denso": 0.003
+ },
+ "tamanho_em_disco_bytes": {
+  "minishlab/shimmer-multilingual": 33591642,
+  "minishlab/blink-multilingual-64M": 267659807
+ },
+ "vocab_esparso": 250000,
+ "dim_denso": 256
+}
