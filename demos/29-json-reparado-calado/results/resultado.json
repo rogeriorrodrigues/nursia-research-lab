@@ -1,0 +1,259 @@
+{
+  "estrito": {
+    "total": {
+      "certo": 20,
+      "recusado": 180
+    },
+    "por_defeito": {
+      "controle": {
+        "certo": 20
+      },
+      "cerca_markdown": {
+        "recusado": 20
+      },
+      "texto_em_volta": {
+        "recusado": 20
+      },
+      "virgula_sobrando": {
+        "recusado": 20
+      },
+      "aspas_simples": {
+        "recusado": 20
+      },
+      "comentario": {
+        "recusado": 20
+      },
+      "truncado": {
+        "recusado": 20
+      },
+      "decimal_virgula": {
+        "recusado": 20
+      },
+      "literais_python": {
+        "recusado": 20
+      },
+      "unidade_no_numero": {
+        "recusado": 20
+      }
+    },
+    "campos_errados": {},
+    "exemplos": [],
+    "ms_por_resposta": 0.0046
+  },
+  "envelope": {
+    "total": {
+      "certo": 60,
+      "recusado": 140
+    },
+    "por_defeito": {
+      "controle": {
+        "certo": 20
+      },
+      "cerca_markdown": {
+        "certo": 20
+      },
+      "texto_em_volta": {
+        "certo": 20
+      },
+      "virgula_sobrando": {
+        "recusado": 20
+      },
+      "aspas_simples": {
+        "recusado": 20
+      },
+      "comentario": {
+        "recusado": 20
+      },
+      "truncado": {
+        "recusado": 20
+      },
+      "decimal_virgula": {
+        "recusado": 20
+      },
+      "literais_python": {
+        "recusado": 20
+      },
+      "unidade_no_numero": {
+        "recusado": 20
+      }
+    },
+    "campos_errados": {},
+    "exemplos": [],
+    "ms_por_resposta": 0.0045
+  },
+  "reparo": {
+    "total": {
+      "certo": 160,
+      "recusado": 31,
+      "errado_calado": 9
+    },
+    "por_defeito": {
+      "controle": {
+        "certo": 20
+      },
+      "cerca_markdown": {
+        "certo": 20
+      },
+      "texto_em_volta": {
+        "certo": 20
+      },
+      "virgula_sobrando": {
+        "certo": 20
+      },
+      "aspas_simples": {
+        "certo": 20
+      },
+      "comentario": {
+        "certo": 20
+      },
+      "truncado": {
+        "recusado": 11,
+        "errado_calado": 9
+      },
+      "decimal_virgula": {
+        "recusado": 20
+      },
+      "literais_python": {
+        "certo": 20
+      },
+      "unidade_no_numero": {
+        "certo": 20
+      }
+    },
+    "campos_errados": {
+      "observacao": 9
+    },
+    "exemplos": [
+      {
+        "id": 123,
+        "defeito": "truncado",
+        "campo": "observacao",
+        "gabarito": "Aceitou dieta pastosa, deambula com auxílio.",
+        "obtido": "Aceitou dieta pastosa, deambula co"
+      },
+      {
+        "id": 124,
+        "defeito": "truncado",
+        "campo": "observacao",
+        "gabarito": "Refere tontura ao levantar, orientado a chamar a enfermagem.",
+        "obtido": "Refere tontura ao levantar, orientado a chamar a enfe"
+      },
+      {
+        "id": 125,
+        "defeito": "truncado",
+        "campo": "observacao",
+        "gabarito": "Curativo em MSE limpo e seco, sem sinais flogísticos.",
+        "obtido": "Curativo em MSE limpo e seco, sem sinais flog"
+      }
+    ],
+    "ms_por_resposta": 0.073
+  },
+  "strict": {
+    "total": {
+      "certo": 120,
+      "recusado": 71,
+      "errado_calado": 9
+    },
+    "por_defeito": {
+      "controle": {
+        "certo": 20
+      },
+      "cerca_markdown": {
+        "recusado": 20
+      },
+      "texto_em_volta": {
+        "recusado": 20
+      },
+      "virgula_sobrando": {
+        "certo": 20
+      },
+      "aspas_simples": {
+        "certo": 20
+      },
+      "comentario": {
+        "certo": 20
+      },
+      "truncado": {
+        "recusado": 11,
+        "errado_calado": 9
+      },
+      "decimal_virgula": {
+        "recusado": 20
+      },
+      "literais_python": {
+        "certo": 20
+      },
+      "unidade_no_numero": {
+        "certo": 20
+      }
+    },
+    "campos_errados": {
+      "observacao": 9
+    },
+    "exemplos": [
+      {
+        "id": 123,
+        "defeito": "truncado",
+        "campo": "observacao",
+        "gabarito": "Aceitou dieta pastosa, deambula com auxílio.",
+        "obtido": "Aceitou dieta pastosa, deambula co"
+      },
+      {
+        "id": 124,
+        "defeito": "truncado",
+        "campo": "observacao",
+        "gabarito": "Refere tontura ao levantar, orientado a chamar a enfermagem.",
+        "obtido": "Refere tontura ao levantar, orientado a chamar a enfe"
+      },
+      {
+        "id": 125,
+        "defeito": "truncado",
+        "campo": "observacao",
+        "gabarito": "Curativo em MSE limpo e seco, sem sinais flogísticos.",
+        "obtido": "Curativo em MSE limpo e seco, sem sinais flog"
+      }
+    ],
+    "ms_por_resposta": 0.0773
+  },
+  "freio": {
+    "total": {
+      "certo": 160,
+      "recusado": 40
+    },
+    "por_defeito": {
+      "controle": {
+        "certo": 20
+      },
+      "cerca_markdown": {
+        "certo": 20
+      },
+      "texto_em_volta": {
+        "certo": 20
+      },
+      "virgula_sobrando": {
+        "certo": 20
+      },
+      "aspas_simples": {
+        "certo": 20
+      },
+      "comentario": {
+        "certo": 20
+      },
+      "truncado": {
+        "recusado": 20
+      },
+      "decimal_virgula": {
+        "recusado": 20
+      },
+      "literais_python": {
+        "certo": 20
+      },
+      "unidade_no_numero": {
+        "certo": 20
+      }
+    },
+    "campos_errados": {},
+    "exemplos": [],
+    "ms_por_resposta": 0.0809
+  }
+}

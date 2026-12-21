@@ -1,0 +1,8 @@
+data: 2026-12-20 21:08 -0300
+sistema: Linux x86_64, CPU, sem GPU
+Python 3.13.18
+json_repair==0.64.10
+matplotlib==3.10.7
+pydantic==2.14.4
+pydantic_core==2.50.5
+pytest==8.4.2

@@ -1,0 +1,76 @@
+200 respostas sintéticas, 10 grupos de 20 (1 controle + 9 defeitos)
+
+caminho      certo  recusado  errado_calado  ms/resp
+estrito         20       180              0    0.005
+envelope        60       140              0    0.004
+reparo         160        31              9    0.073
+strict         120        71              9    0.077
+freio          160        40              0    0.081
+
+[estrito] por defeito: certo / recusado / errado_calado
+  controle              20   0   0
+  cerca_markdown         0  20   0
+  texto_em_volta         0  20   0
+  virgula_sobrando       0  20   0
+  aspas_simples          0  20   0
+  comentario             0  20   0
+  truncado               0  20   0
+  decimal_virgula        0  20   0
+  literais_python        0  20   0
+  unidade_no_numero      0  20   0
+
+[envelope] por defeito: certo / recusado / errado_calado
+  controle              20   0   0
+  cerca_markdown        20   0   0
+  texto_em_volta        20   0   0
+  virgula_sobrando       0  20   0
+  aspas_simples          0  20   0
+  comentario             0  20   0
+  truncado               0  20   0
+  decimal_virgula        0  20   0
+  literais_python        0  20   0
+  unidade_no_numero      0  20   0
+
+[reparo] por defeito: certo / recusado / errado_calado
+  controle              20   0   0
+  cerca_markdown        20   0   0
+  texto_em_volta        20   0   0
+  virgula_sobrando      20   0   0
+  aspas_simples         20   0   0
+  comentario            20   0   0
+  truncado               0  11   9
+  decimal_virgula        0  20   0
+  literais_python       20   0   0
+  unidade_no_numero     20   0   0
+  campos que saíram errados sem erro: {'observacao': 9}
+  ex. id 123 (truncado): observacao gabarito='Aceitou dieta pastosa, deambula com auxílio.' obtido='Aceitou dieta pastosa, deambula co'
+  ex. id 124 (truncado): observacao gabarito='Refere tontura ao levantar, orientado a chamar a enfermagem.' obtido='Refere tontura ao levantar, orientado a chamar a enfe'
+  ex. id 125 (truncado): observacao gabarito='Curativo em MSE limpo e seco, sem sinais flogísticos.' obtido='Curativo em MSE limpo e seco, sem sinais flog'
+
+[strict] por defeito: certo / recusado / errado_calado
+  controle              20   0   0
+  cerca_markdown         0  20   0
+  texto_em_volta         0  20   0
+  virgula_sobrando      20   0   0
+  aspas_simples         20   0   0
+  comentario            20   0   0
+  truncado               0  11   9
+  decimal_virgula        0  20   0
+  literais_python       20   0   0
+  unidade_no_numero     20   0   0
+  campos que saíram errados sem erro: {'observacao': 9}
+  ex. id 123 (truncado): observacao gabarito='Aceitou dieta pastosa, deambula com auxílio.' obtido='Aceitou dieta pastosa, deambula co'
+  ex. id 124 (truncado): observacao gabarito='Refere tontura ao levantar, orientado a chamar a enfermagem.' obtido='Refere tontura ao levantar, orientado a chamar a enfe'
+  ex. id 125 (truncado): observacao gabarito='Curativo em MSE limpo e seco, sem sinais flogísticos.' obtido='Curativo em MSE limpo e seco, sem sinais flog'
+
+[freio] por defeito: certo / recusado / errado_calado
+  controle              20   0   0
+  cerca_markdown        20   0   0
+  texto_em_volta        20   0   0
+  virgula_sobrando      20   0   0
+  aspas_simples         20   0   0
+  comentario            20   0   0
+  truncado               0  20   0
+  decimal_virgula        0  20   0
+  literais_python       20   0   0
+  unidade_no_numero     20   0   0

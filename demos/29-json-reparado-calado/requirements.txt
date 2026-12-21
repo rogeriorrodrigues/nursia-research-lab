@@ -1,0 +1,4 @@
+json-repair==0.64.10
+pydantic==2.14.4
+matplotlib==3.10.7
+pytest==8.4.2
