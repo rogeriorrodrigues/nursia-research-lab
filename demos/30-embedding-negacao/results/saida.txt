@@ -8,9 +8,9 @@ Demo 30 · 30 achados (afirmação, paráfrase, negação) e 15 pares invertidos
 
 (colunas 2 a 5: cosseno médio com a frase original)
 
-blink-multilingual-64M (estático): paráfrase >= 0,85 em 1/30; invertida >= 0,85 em 15/15; negação no top 3 da busca em 30/30; carga 6.02 s, codificar 5.651 s
-paraphrase-multilingual-MiniLM-L12-v2: paráfrase >= 0,85 em 1/30; invertida >= 0,85 em 15/15; negação no top 3 da busca em 28/30; carga 16.78 s, codificar 0.369 s
-multilingual-e5-small: paráfrase >= 0,85 em 30/30; invertida >= 0,85 em 15/15; negação no top 3 da busca em 30/30; carga 7.67 s, codificar 0.371 s
+blink-multilingual-64M (estático): paráfrase >= 0,85 em 1/30; invertida >= 0,85 em 15/15; negação no top 3 da busca em 30/30; carga 2.13 s, codificar 7.741 s
+paraphrase-multilingual-MiniLM-L12-v2: paráfrase >= 0,85 em 1/30; invertida >= 0,85 em 15/15; negação no top 3 da busca em 28/30; carga 6.36 s, codificar 0.397 s
+multilingual-e5-small: paráfrase >= 0,85 em 30/30; invertida >= 0,85 em 15/15; negação no top 3 da busca em 30/30; carga 2.88 s, codificar 0.341 s
 
 Achado a achado (cosseno afirmação x paráfrase / afirmação x negação):
   a01 Paciente refere dor torácica.                    0.40/0.86  0.81/0.71  0.91/0.96

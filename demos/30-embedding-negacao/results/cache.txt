@@ -1,0 +1,2 @@
+Cache do Hugging Face depois da execução (du -sh ~/.cache/huggingface/hub), 21/12/2026, Linux:
+1.2G

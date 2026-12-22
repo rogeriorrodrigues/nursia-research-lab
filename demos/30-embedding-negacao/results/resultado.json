@@ -2,16 +2,16 @@
  "corte": 0.85,
  "tempos": {
   "blink-multilingual-64M (estático)": {
-   "carga_s": 6.02,
-   "codificar_s": 5.651
+   "carga_s": 2.13,
+   "codificar_s": 7.741
   },
   "paraphrase-multilingual-MiniLM-L12-v2": {
-   "carga_s": 16.78,
-   "codificar_s": 0.369
+   "carga_s": 6.36,
+   "codificar_s": 0.397
   },
   "multilingual-e5-small": {
-   "carga_s": 7.67,
-   "codificar_s": 0.371
+   "carga_s": 2.88,
+   "codificar_s": 0.341
   }
  },
  "modelos": {
