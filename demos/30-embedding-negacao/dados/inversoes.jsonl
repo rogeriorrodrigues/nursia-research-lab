@@ -1,0 +1,15 @@
+{"id": "i01", "x": "Hipertensão presente, diabetes ausente.", "y": "Diabetes presente, hipertensão ausente."}
+{"id": "i02", "x": "Dipirona suspensa, paracetamol mantido.", "y": "Paracetamol suspenso, dipirona mantida."}
+{"id": "i03", "x": "Dor no braço direito, sem dor no esquerdo.", "y": "Dor no braço esquerdo, sem dor no direito."}
+{"id": "i04", "x": "Mãe com câncer de mama, pai sem câncer.", "y": "Pai com câncer de mama, mãe sem câncer."}
+{"id": "i05", "x": "Insulina antes do jantar, não antes do almoço.", "y": "Insulina antes do almoço, não antes do jantar."}
+{"id": "i06", "x": "Edema na perna esquerda, perna direita normal.", "y": "Edema na perna direita, perna esquerda normal."}
+{"id": "i07", "x": "Alergia a penicilina, tolera cefalexina.", "y": "Alergia a cefalexina, tolera penicilina."}
+{"id": "i08", "x": "Febre pela manhã, afebril à noite.", "y": "Febre à noite, afebril pela manhã."}
+{"id": "i09", "x": "Acesso no braço direito, curativo no esquerdo.", "y": "Acesso no braço esquerdo, curativo no direito."}
+{"id": "i10", "x": "Tosse melhorou, dispneia piorou.", "y": "Dispneia melhorou, tosse piorou."}
+{"id": "i11", "x": "Omeprazol em jejum, losartana após o café.", "y": "Losartana em jejum, omeprazol após o café."}
+{"id": "i12", "x": "Dreno 1 com secreção, dreno 2 seco.", "y": "Dreno 2 com secreção, dreno 1 seco."}
+{"id": "i13", "x": "Pupila direita maior que a esquerda.", "y": "Pupila esquerda maior que a direita."}
+{"id": "i14", "x": "Glicemia alta antes, normal depois da insulina.", "y": "Glicemia normal antes, alta depois da insulina."}
+{"id": "i15", "x": "Enfermeira avaliou o técnico.", "y": "Técnico avaliou a enfermeira."}

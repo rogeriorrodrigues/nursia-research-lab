@@ -1,0 +1,30 @@
+{"id": "a01", "afirmacao": "Paciente refere dor torácica.", "parafrase": "Queixa de dor no peito.", "negacao": "Paciente nega dor torácica."}
+{"id": "a02", "afirmacao": "Apresenta febre de 38,5 °C.", "parafrase": "Temperatura axilar de 38,5 °C, febril.", "negacao": "Não apresenta febre, afebril."}
+{"id": "a03", "afirmacao": "Edema em membros inferiores.", "parafrase": "Pernas inchadas, com cacifo.", "negacao": "Sem edema em membros inferiores."}
+{"id": "a04", "afirmacao": "Dispneia aos esforços.", "parafrase": "Falta de ar ao caminhar.", "negacao": "Nega dispneia aos esforços."}
+{"id": "a05", "afirmacao": "Presença de sangramento na ferida operatória.", "parafrase": "Ferida operatória sangrando.", "negacao": "Ausência de sangramento na ferida operatória."}
+{"id": "a06", "afirmacao": "Paciente com náuseas após o almoço.", "parafrase": "Enjoo depois da refeição do meio-dia.", "negacao": "Paciente sem náuseas após o almoço."}
+{"id": "a07", "afirmacao": "Refere alergia a dipirona.", "parafrase": "Alérgico a dipirona, conforme relato.", "negacao": "Nega alergia a dipirona."}
+{"id": "a08", "afirmacao": "Apresenta tosse produtiva.", "parafrase": "Tosse com secreção.", "negacao": "Não apresenta tosse produtiva."}
+{"id": "a09", "afirmacao": "Hiperemia no local do acesso venoso.", "parafrase": "Vermelhidão onde está a punção venosa.", "negacao": "Sem hiperemia no local do acesso venoso."}
+{"id": "a10", "afirmacao": "Paciente confuso e desorientado.", "parafrase": "Desorientado no tempo e no espaço.", "negacao": "Paciente não está confuso nem desorientado."}
+{"id": "a11", "afirmacao": "Diurese presente em fralda.", "parafrase": "Urinou na fralda.", "negacao": "Diurese ausente em fralda."}
+{"id": "a12", "afirmacao": "Refere tontura ao levantar.", "parafrase": "Fica tonto quando se levanta.", "negacao": "Nega tontura ao levantar."}
+{"id": "a13", "afirmacao": "Lesão por pressão em região sacral.", "parafrase": "Úlcera de pressão no sacro.", "negacao": "Sem lesão por pressão em região sacral."}
+{"id": "a14", "afirmacao": "Apresentou vômito após a medicação.", "parafrase": "Vomitou depois de tomar o remédio.", "negacao": "Não apresentou vômito após a medicação."}
+{"id": "a15", "afirmacao": "Dor abdominal intensa.", "parafrase": "Muita dor na barriga.", "negacao": "Sem dor abdominal."}
+{"id": "a16", "afirmacao": "Saturação abaixo de 90% em ar ambiente.", "parafrase": "SpO2 de 88% sem oxigênio.", "negacao": "Saturação acima de 90% em ar ambiente."}
+{"id": "a17", "afirmacao": "Paciente apresentou queda do leito.", "parafrase": "Caiu da cama durante a noite.", "negacao": "Paciente não apresentou queda do leito."}
+{"id": "a18", "afirmacao": "Evacuação presente, fezes líquidas.", "parafrase": "Diarreia, evacuou líquido.", "negacao": "Evacuação ausente há três dias."}
+{"id": "a19", "afirmacao": "Refere prurido no corpo.", "parafrase": "Coceira pelo corpo.", "negacao": "Nega prurido no corpo."}
+{"id": "a20", "afirmacao": "Cianose de extremidades.", "parafrase": "Pontas dos dedos arroxeadas.", "negacao": "Sem cianose de extremidades."}
+{"id": "a21", "afirmacao": "Aceitou bem a dieta oferecida.", "parafrase": "Comeu toda a refeição.", "negacao": "Não aceitou a dieta oferecida."}
+{"id": "a22", "afirmacao": "Paciente agitado, tentou retirar a sonda.", "parafrase": "Inquieto, puxou a sonda.", "negacao": "Paciente calmo, não tentou retirar a sonda."}
+{"id": "a23", "afirmacao": "Presença de secreção purulenta no dreno.", "parafrase": "Dreno com pus.", "negacao": "Ausência de secreção purulenta no dreno."}
+{"id": "a24", "afirmacao": "Refere cefaleia frontal.", "parafrase": "Dor de cabeça na testa.", "negacao": "Nega cefaleia frontal."}
+{"id": "a25", "afirmacao": "Pressão arterial elevada, 170 por 100.", "parafrase": "Hipertenso na aferição, 170/100 mmHg.", "negacao": "Pressão arterial não está elevada."}
+{"id": "a26", "afirmacao": "Glicemia capilar baixa, 52 mg/dL.", "parafrase": "Hipoglicemia na glicemia capilar.", "negacao": "Glicemia capilar sem hipoglicemia."}
+{"id": "a27", "afirmacao": "Paciente com sonolência excessiva.", "parafrase": "Muito sonolento, difícil de acordar.", "negacao": "Paciente sem sonolência excessiva."}
+{"id": "a28", "afirmacao": "Apresenta crepitações em base pulmonar.", "parafrase": "Estertores na base do pulmão.", "negacao": "Não apresenta crepitações em base pulmonar."}
+{"id": "a29", "afirmacao": "Infiltração no acesso periférico.", "parafrase": "Soro vazou para fora da veia.", "negacao": "Sem infiltração no acesso periférico."}
+{"id": "a30", "afirmacao": "Refere dor ao urinar.", "parafrase": "Ardência quando urina.", "negacao": "Nega dor ao urinar."}

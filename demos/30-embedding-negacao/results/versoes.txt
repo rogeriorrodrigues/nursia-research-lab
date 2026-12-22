@@ -1,0 +1,8 @@
+Python 3.13.18 · Linux x86_64 · CPU
+model2vec==0.13.0
+sentence-transformers==6.3.0
+transformers==5.27.1
+torch==2.16.0+cpu
+tokenizers==0.23.3
+numpy==2.5.5
+matplotlib==3.11.2
