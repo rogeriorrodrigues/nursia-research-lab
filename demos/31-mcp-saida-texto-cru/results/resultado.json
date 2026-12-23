@@ -18,6 +18,13 @@
       "extra_no_texto": 0,
       "extra_no_estruturado": 0
     },
+    "limpa|devolve_dict_sem_extra": {
+      "n": 10,
+      "ok": 10,
+      "divergente": 0,
+      "extra_no_texto": 0,
+      "extra_no_estruturado": 0
+    },
     "fc_texto|devolve_dict": {
       "n": 10,
       "ok": 10,
@@ -32,6 +39,13 @@
       "extra_no_texto": 0,
       "extra_no_estruturado": 0
     },
+    "fc_texto|devolve_dict_sem_extra": {
+      "n": 10,
+      "ok": 10,
+      "divergente": 10,
+      "extra_no_texto": 0,
+      "extra_no_estruturado": 0
+    },
     "fc_decimal_exato|devolve_dict": {
       "n": 10,
       "ok": 10,
@@ -40,6 +54,13 @@
       "extra_no_estruturado": 0
     },
     "fc_decimal_exato|devolve_modelo": {
+      "n": 10,
+      "ok": 10,
+      "divergente": 0,
+      "extra_no_texto": 0,
+      "extra_no_estruturado": 0
+    },
+    "fc_decimal_exato|devolve_dict_sem_extra": {
       "n": 10,
       "ok": 10,
       "divergente": 0,
@@ -60,11 +81,19 @@
       "extra_no_texto": 0,
       "extra_no_estruturado": 0
     },
+    "campo_extra|devolve_dict_sem_extra": {
+      "n": 10,
+      "erro": 10
+    },
     "fc_decimal_quebrado|devolve_dict": {
       "n": 10,
       "erro": 10
     },
     "fc_decimal_quebrado|devolve_modelo": {
+      "n": 10,
+      "erro": 10
+    },
+    "fc_decimal_quebrado|devolve_dict_sem_extra": {
       "n": 10,
       "erro": 10
     },
@@ -76,11 +105,19 @@
       "n": 10,
       "erro": 10
     },
+    "fc_booleano|devolve_dict_sem_extra": {
+      "n": 10,
+      "erro": 10
+    },
     "fc_com_unidade|devolve_dict": {
       "n": 10,
       "erro": 10
     },
     "fc_com_unidade|devolve_modelo": {
+      "n": 10,
+      "erro": 10
+    },
+    "fc_com_unidade|devolve_dict_sem_extra": {
       "n": 10,
       "erro": 10
     },
@@ -92,11 +129,19 @@
       "n": 10,
       "erro": 10
     },
+    "temp_virgula|devolve_dict_sem_extra": {
+      "n": 10,
+      "erro": 10
+    },
     "temp_fahrenheit|devolve_dict": {
       "n": 10,
       "erro": 10
     },
     "temp_fahrenheit|devolve_modelo": {
+      "n": 10,
+      "erro": 10
+    },
+    "temp_fahrenheit|devolve_dict_sem_extra": {
       "n": 10,
       "erro": 10
     },
@@ -108,6 +153,10 @@
       "n": 10,
       "erro": 10
     },
+    "spo2_zero|devolve_dict_sem_extra": {
+      "n": 10,
+      "erro": 10
+    },
     "spo2_nulo|devolve_dict": {
       "n": 10,
       "erro": 10
@@ -116,11 +165,19 @@
       "n": 10,
       "erro": 10
     },
+    "spo2_nulo|devolve_dict_sem_extra": {
+      "n": 10,
+      "erro": 10
+    },
     "spo2_ausente|devolve_dict": {
       "n": 10,
       "erro": 10
     },
     "spo2_ausente|devolve_modelo": {
+      "n": 10,
+      "erro": 10
+    },
+    "spo2_ausente|devolve_dict_sem_extra": {
       "n": 10,
       "erro": 10
     }
@@ -141,6 +198,14 @@
       "extra_no_texto": 0,
       "extra_no_estruturado": 0,
       "erro": 80
+    },
+    "devolve_dict_sem_extra": {
+      "n": 120,
+      "ok": 30,
+      "divergente": 10,
+      "extra_no_texto": 0,
+      "extra_no_estruturado": 0,
+      "erro": 90
     }
   }
 }

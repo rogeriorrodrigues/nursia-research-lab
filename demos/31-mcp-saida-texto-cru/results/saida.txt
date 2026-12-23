@@ -17,6 +17,8 @@ spo2_ausente           |    10    0          0      0 |    10    0          0   
 
 devolve_dict: 80 erro, 40 ok, texto diferente do estruturado em 20 de 40, campo extra no texto em 10, no estruturado em 0
 devolve_modelo: 80 erro, 40 ok, texto diferente do estruturado em 0 de 40, campo extra no texto em 0, no estruturado em 0
+devolve_dict_sem_extra: 90 erro, 30 ok, texto diferente do estruturado em 10 de 30, campo extra no texto em 0, no estruturado em 0
+devolve_dict_sem_extra (extra="forbid"), tipo campo_extra: 10 erro de 10
 
 exemplos (devolve_dict):
   fc_texto: content={"leito":"L11","fc":"98","spo2":95,"temp":36.4}

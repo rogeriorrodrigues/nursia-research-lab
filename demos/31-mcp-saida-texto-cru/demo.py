@@ -14,7 +14,7 @@ from collections import Counter, defaultdict
 from importlib.metadata import version
 from pathlib import Path
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, ConfigDict, Field
 
 from mcp import Client
 from mcp.server.mcpserver import MCPServer
@@ -22,6 +22,7 @@ from mcp.server.mcpserver import MCPServer
 logging.disable(logging.CRITICAL)  # o SDK loga o traceback de cada erro; aqui só interessa o resultado
 
 AQUI = Path(__file__).parent
+TOOLS = ("devolve_dict", "devolve_modelo", "devolve_dict_sem_extra")
 EXTRAS = ("nome_paciente", "obs_livre")
 
 
@@ -30,6 +31,10 @@ class SinaisVitais(BaseModel):
     fc: int = Field(ge=20, le=250, description="frequência cardíaca, bpm")
     spo2: int = Field(ge=50, le=100, description="saturação de O2, %")
     temp: float = Field(ge=30, le=45, description="temperatura axilar, °C")
+
+
+class SinaisVitaisSemExtra(SinaisVitais):
+    model_config = ConfigDict(extra="forbid")
 
 
 servidor = MCPServer("sinais-vitais-sintetico")
@@ -48,6 +53,12 @@ def devolve_modelo(leito: str) -> SinaisVitais:
     return SinaisVitais.model_validate(atual["leitura"])
 
 
+@servidor.tool()
+def devolve_dict_sem_extra(leito: str) -> SinaisVitaisSemExtra:
+    """Mesma tool que devolve_dict, com o modelo recusando campo fora do schema."""
+    return atual["leitura"]
+
+
 def texto_do_content(res) -> str:
     return "".join(getattr(b, "text", "") for b in (res.content or []))
 
@@ -57,7 +68,7 @@ async def roda(leituras):
     async with Client(servidor) as cliente:  # validate_tool_results=True é o padrão
         for item in leituras:
             atual["leitura"] = item["leitura"]
-            for tool in ("devolve_dict", "devolve_modelo"):
+            for tool in TOOLS:
                 res = await cliente.call_tool(tool, {"leito": item["leitura"]["leito"]})
                 txt = texto_do_content(res)
                 linha = {"tipo": item["tipo"], "tool": tool, "erro": bool(res.is_error), "texto": txt}
@@ -100,13 +111,15 @@ def main():
         a, b = tab[(t, "devolve_dict")], tab[(t, "devolve_modelo")]
         out.append(f"{t:22} | {a['erro']:>5} {a['ok']:>4} {a['divergente']:>10} {a['extra_no_texto']:>6} | "
                    f"{b['erro']:>5} {b['ok']:>4} {b['divergente']:>10} {b['extra_no_texto']:>6}")
-    tot = {tool: Counter() for tool in ("devolve_dict", "devolve_modelo")}
+    tot = {tool: Counter() for tool in TOOLS}
     for (t, tool), c in tab.items():
         tot[tool].update(c)
     out.append("")
     for tool, c in tot.items():
         out.append(f"{tool}: {c['erro']} erro, {c['ok']} ok, texto diferente do estruturado em {c['divergente']} de {c['ok']}, "
                    f"campo extra no texto em {c['extra_no_texto']}, no estruturado em {c['extra_no_estruturado']}")
+    c = tab[("campo_extra", "devolve_dict_sem_extra")]
+    out.append(f"devolve_dict_sem_extra (extra=\"forbid\"), tipo campo_extra: {c['erro']} erro de {c['n']}")
     out.append("")
     out.append("exemplos (devolve_dict):")
     for t in ("fc_texto", "campo_extra", "fc_decimal_exato", "spo2_zero"):

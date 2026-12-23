@@ -23,7 +23,7 @@ python3 gera_dados.py && python3 demo.py && python3 grafico.py && python3 -m pyt
 ## O que tem aqui
 
 - `gera_dados.py`: 120 leituras sintéticas (semente 31), 10 de cada tipo: limpa, FC como texto, FC `96.0`, campo extra, FC `88.5`, FC `true`, FC `"88 bpm"`, temperatura com vírgula, temperatura em °F, SpO2 0, SpO2 nulo e SpO2 ausente. Grava `dados/leituras.jsonl`.
-- `demo.py`: o modelo `SinaisVitais` (faixas de valor com `Field(ge=..., le=...)`), o servidor `MCPServer` com duas tools de mesma assinatura (`devolve_dict` e `devolve_modelo`) e o cliente `mcp.Client` em processo, com `validate_tool_results=True` (o padrão). Para cada chamada, grava se deu erro, se o texto do `content` bate com o `structured_content` e se o campo extra chegou a cada um.
+- `demo.py`: o modelo `SinaisVitais` (faixas de valor com `Field(ge=..., le=...)`), o servidor `MCPServer` com três tools de mesma assinatura (`devolve_dict`, `devolve_modelo` e `devolve_dict_sem_extra`, que devolve o `dict` mas com o modelo em `extra="forbid"`) e o cliente `mcp.Client` em processo, com `validate_tool_results=True` (o padrão). Para cada chamada, grava se deu erro, se o texto do `content` bate com o `structured_content` e se o campo extra chegou a cada um.
 - `grafico.py`: desenha `results/fluxo.png` a partir de `results/resultado.json`.
 - `tests/test_saida.py`: confere os dados sintéticos e roda de novo os casos de campo extra e SpO2 0.
 - `results/`: `saida.txt` (tabela), `resultado.json`, `fluxo.png`, `pytest.txt`, `versoes.txt` e `capa.webp` (capa do artigo).
@@ -44,6 +44,8 @@ Exemplo com campo extra (`devolve_dict`):
 content={"leito":"L31","fc":110,"spo2":92,"temp":37.0,"nome_paciente":"Paciente Sintético 31","obs_livre":"familiar relata queda em casa ontem"}
 structured_content={"leito": "L31", "fc": 110, "spo2": 92, "temp": 37.0}
 ```
+
+Com `extra="forbid"` no modelo (`devolve_dict_sem_extra`), as 10 leituras com campo extra viraram erro (10 de 10), e o campo não chegou a lugar nenhum. A FC como texto continuou diferente entre texto e estruturado (10 de 30 respostas sem erro): o `forbid` trata campo a mais, não o valor cru.
 
 A comparação "texto ≠ estruturado" é por valor JSON. No tipo `fc_decimal_exato`, o texto traz `96.0` e o estruturado `96`; como valor JSON é o mesmo número, conta como igual.
 
