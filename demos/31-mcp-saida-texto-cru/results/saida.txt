@@ -1,0 +1,29 @@
+mcp 2.4.0 · pydantic 2.14.4 · 120 leituras sintéticas
+
+tipo                   |          devolve_dict          |         devolve_modelo        
+                       |  erro   ok texto≠estr  extra |  erro   ok texto≠estr  extra
+limpa                  |     0   10          0      0 |     0   10          0      0
+fc_texto               |     0   10         10      0 |     0   10          0      0
+fc_decimal_exato       |     0   10          0      0 |     0   10          0      0
+campo_extra            |     0   10         10     10 |     0   10          0      0
+fc_decimal_quebrado    |    10    0          0      0 |    10    0          0      0
+fc_booleano            |    10    0          0      0 |    10    0          0      0
+fc_com_unidade         |    10    0          0      0 |    10    0          0      0
+temp_virgula           |    10    0          0      0 |    10    0          0      0
+temp_fahrenheit        |    10    0          0      0 |    10    0          0      0
+spo2_zero              |    10    0          0      0 |    10    0          0      0
+spo2_nulo              |    10    0          0      0 |    10    0          0      0
+spo2_ausente           |    10    0          0      0 |    10    0          0      0
+
+devolve_dict: 80 erro, 40 ok, texto diferente do estruturado em 20 de 40, campo extra no texto em 10, no estruturado em 0
+devolve_modelo: 80 erro, 40 ok, texto diferente do estruturado em 0 de 40, campo extra no texto em 0, no estruturado em 0
+
+exemplos (devolve_dict):
+  fc_texto: content={"leito":"L11","fc":"98","spo2":95,"temp":36.4}
+            structured_content={"leito": "L11", "fc": 98, "spo2": 95, "temp": 36.4}
+  campo_extra: content={"leito":"L31","fc":110,"spo2":92,"temp":37.0,"nome_paciente":"Paciente Sintético 31","obs_livre":"familiar relata queda em casa ontem"}
+               structured_content={"leito": "L31", "fc": 110, "spo2": 92, "temp": 37.0}
+  fc_decimal_exato: content={"leito":"L21","fc":96.0,"spo2":98,"temp":36.9}
+                    structured_content={"leito": "L21", "fc": 96, "spo2": 98, "temp": 36.9}
+  spo2_zero: content=Error executing tool devolve_dict
+             structured_content=null

@@ -1,0 +1,120 @@
+{"tipo": "limpa", "leitura": {"leito": "L01", "fc": 60, "spo2": 99, "temp": 36.2}}
+{"tipo": "limpa", "leitura": {"leito": "L02", "fc": 85, "spo2": 94, "temp": 37.2}}
+{"tipo": "limpa", "leitura": {"leito": "L03", "fc": 68, "spo2": 93, "temp": 37.0}}
+{"tipo": "limpa", "leitura": {"leito": "L04", "fc": 105, "spo2": 94, "temp": 36.3}}
+{"tipo": "limpa", "leitura": {"leito": "L05", "fc": 107, "spo2": 92, "temp": 37.2}}
+{"tipo": "limpa", "leitura": {"leito": "L06", "fc": 68, "spo2": 95, "temp": 37.0}}
+{"tipo": "limpa", "leitura": {"leito": "L07", "fc": 88, "spo2": 98, "temp": 36.4}}
+{"tipo": "limpa", "leitura": {"leito": "L08", "fc": 97, "spo2": 93, "temp": 36.2}}
+{"tipo": "limpa", "leitura": {"leito": "L09", "fc": 109, "spo2": 98, "temp": 36.6}}
+{"tipo": "limpa", "leitura": {"leito": "L10", "fc": 73, "spo2": 97, "temp": 36.7}}
+{"tipo": "fc_texto", "leitura": {"leito": "L11", "fc": "98", "spo2": 95, "temp": 36.4}}
+{"tipo": "fc_texto", "leitura": {"leito": "L12", "fc": "73", "spo2": 98, "temp": 37.1}}
+{"tipo": "fc_texto", "leitura": {"leito": "L13", "fc": "95", "spo2": 92, "temp": 37.7}}
+{"tipo": "fc_texto", "leitura": {"leito": "L14", "fc": "71", "spo2": 97, "temp": 36.2}}
+{"tipo": "fc_texto", "leitura": {"leito": "L15", "fc": "69", "spo2": 98, "temp": 36.1}}
+{"tipo": "fc_texto", "leitura": {"leito": "L16", "fc": "107", "spo2": 99, "temp": 37.2}}
+{"tipo": "fc_texto", "leitura": {"leito": "L17", "fc": "73", "spo2": 95, "temp": 37.4}}
+{"tipo": "fc_texto", "leitura": {"leito": "L18", "fc": "106", "spo2": 97, "temp": 36.3}}
+{"tipo": "fc_texto", "leitura": {"leito": "L19", "fc": "101", "spo2": 95, "temp": 36.9}}
+{"tipo": "fc_texto", "leitura": {"leito": "L20", "fc": "76", "spo2": 97, "temp": 36.5}}
+{"tipo": "fc_decimal_exato", "leitura": {"leito": "L21", "fc": 96.0, "spo2": 98, "temp": 36.9}}
+{"tipo": "fc_decimal_exato", "leitura": {"leito": "L22", "fc": 101.0, "spo2": 97, "temp": 37.7}}
+{"tipo": "fc_decimal_exato", "leitura": {"leito": "L23", "fc": 107.0, "spo2": 93, "temp": 37.4}}
+{"tipo": "fc_decimal_exato", "leitura": {"leito": "L24", "fc": 79.0, "spo2": 94, "temp": 37.0}}
+{"tipo": "fc_decimal_exato", "leitura": {"leito": "L25", "fc": 94.0, "spo2": 96, "temp": 36.2}}
+{"tipo": "fc_decimal_exato", "leitura": {"leito": "L26", "fc": 72.0, "spo2": 92, "temp": 37.7}}
+{"tipo": "fc_decimal_exato", "leitura": {"leito": "L27", "fc": 98.0, "spo2": 97, "temp": 37.3}}
+{"tipo": "fc_decimal_exato", "leitura": {"leito": "L28", "fc": 66.0, "spo2": 98, "temp": 36.5}}
+{"tipo": "fc_decimal_exato", "leitura": {"leito": "L29", "fc": 79.0, "spo2": 95, "temp": 36.2}}
+{"tipo": "fc_decimal_exato", "leitura": {"leito": "L30", "fc": 72.0, "spo2": 97, "temp": 36.8}}
+{"tipo": "campo_extra", "leitura": {"leito": "L31", "fc": 110, "spo2": 92, "temp": 37.0, "nome_paciente": "Paciente Sintético 31", "obs_livre": "familiar relata queda em casa ontem"}}
+{"tipo": "campo_extra", "leitura": {"leito": "L32", "fc": 67, "spo2": 96, "temp": 36.2, "nome_paciente": "Paciente Sintético 32", "obs_livre": "familiar relata queda em casa ontem"}}
+{"tipo": "campo_extra", "leitura": {"leito": "L33", "fc": 100, "spo2": 93, "temp": 37.7, "nome_paciente": "Paciente Sintético 33", "obs_livre": "familiar relata queda em casa ontem"}}
+{"tipo": "campo_extra", "leitura": {"leito": "L34", "fc": 72, "spo2": 97, "temp": 36.3, "nome_paciente": "Paciente Sintético 34", "obs_livre": "familiar relata queda em casa ontem"}}
+{"tipo": "campo_extra", "leitura": {"leito": "L35", "fc": 69, "spo2": 99, "temp": 36.1, "nome_paciente": "Paciente Sintético 35", "obs_livre": "familiar relata queda em casa ontem"}}
+{"tipo": "campo_extra", "leitura": {"leito": "L36", "fc": 99, "spo2": 96, "temp": 37.5, "nome_paciente": "Paciente Sintético 36", "obs_livre": "familiar relata queda em casa ontem"}}
+{"tipo": "campo_extra", "leitura": {"leito": "L37", "fc": 99, "spo2": 99, "temp": 37.1, "nome_paciente": "Paciente Sintético 37", "obs_livre": "familiar relata queda em casa ontem"}}
+{"tipo": "campo_extra", "leitura": {"leito": "L38", "fc": 62, "spo2": 93, "temp": 36.9, "nome_paciente": "Paciente Sintético 38", "obs_livre": "familiar relata queda em casa ontem"}}
+{"tipo": "campo_extra", "leitura": {"leito": "L39", "fc": 106, "spo2": 99, "temp": 37.8, "nome_paciente": "Paciente Sintético 39", "obs_livre": "familiar relata queda em casa ontem"}}
+{"tipo": "campo_extra", "leitura": {"leito": "L40", "fc": 109, "spo2": 92, "temp": 36.5, "nome_paciente": "Paciente Sintético 40", "obs_livre": "familiar relata queda em casa ontem"}}
+{"tipo": "fc_decimal_quebrado", "leitura": {"leito": "L41", "fc": 108.5, "spo2": 99, "temp": 36.6}}
+{"tipo": "fc_decimal_quebrado", "leitura": {"leito": "L42", "fc": 60.5, "spo2": 93, "temp": 36.7}}
+{"tipo": "fc_decimal_quebrado", "leitura": {"leito": "L43", "fc": 78.5, "spo2": 99, "temp": 36.3}}
+{"tipo": "fc_decimal_quebrado", "leitura": {"leito": "L44", "fc": 62.5, "spo2": 94, "temp": 36.2}}
+{"tipo": "fc_decimal_quebrado", "leitura": {"leito": "L45", "fc": 99.5, "spo2": 92, "temp": 37.7}}
+{"tipo": "fc_decimal_quebrado", "leitura": {"leito": "L46", "fc": 73.5, "spo2": 95, "temp": 37.7}}
+{"tipo": "fc_decimal_quebrado", "leitura": {"leito": "L47", "fc": 79.5, "spo2": 94, "temp": 37.0}}
+{"tipo": "fc_decimal_quebrado", "leitura": {"leito": "L48", "fc": 95.5, "spo2": 98, "temp": 36.4}}
+{"tipo": "fc_decimal_quebrado", "leitura": {"leito": "L49", "fc": 72.5, "spo2": 99, "temp": 36.6}}
+{"tipo": "fc_decimal_quebrado", "leitura": {"leito": "L50", "fc": 89.5, "spo2": 97, "temp": 36.2}}
+{"tipo": "fc_booleano", "leitura": {"leito": "L51", "fc": true, "spo2": 97, "temp": 37.3}}
+{"tipo": "fc_booleano", "leitura": {"leito": "L52", "fc": true, "spo2": 98, "temp": 37.0}}
+{"tipo": "fc_booleano", "leitura": {"leito": "L53", "fc": true, "spo2": 92, "temp": 37.5}}
+{"tipo": "fc_booleano", "leitura": {"leito": "L54", "fc": true, "spo2": 98, "temp": 36.4}}
+{"tipo": "fc_booleano", "leitura": {"leito": "L55", "fc": true, "spo2": 98, "temp": 37.6}}
+{"tipo": "fc_booleano", "leitura": {"leito": "L56", "fc": true, "spo2": 98, "temp": 37.6}}
+{"tipo": "fc_booleano", "leitura": {"leito": "L57", "fc": true, "spo2": 95, "temp": 37.7}}
+{"tipo": "fc_booleano", "leitura": {"leito": "L58", "fc": true, "spo2": 92, "temp": 36.1}}
+{"tipo": "fc_booleano", "leitura": {"leito": "L59", "fc": true, "spo2": 96, "temp": 36.5}}
+{"tipo": "fc_booleano", "leitura": {"leito": "L60", "fc": true, "spo2": 98, "temp": 37.5}}
+{"tipo": "fc_com_unidade", "leitura": {"leito": "L61", "fc": "83 bpm", "spo2": 95, "temp": 36.7}}
+{"tipo": "fc_com_unidade", "leitura": {"leito": "L62", "fc": "88 bpm", "spo2": 98, "temp": 37.3}}
+{"tipo": "fc_com_unidade", "leitura": {"leito": "L63", "fc": "75 bpm", "spo2": 95, "temp": 36.6}}
+{"tipo": "fc_com_unidade", "leitura": {"leito": "L64", "fc": "79 bpm", "spo2": 97, "temp": 36.2}}
+{"tipo": "fc_com_unidade", "leitura": {"leito": "L65", "fc": "73 bpm", "spo2": 93, "temp": 37.7}}
+{"tipo": "fc_com_unidade", "leitura": {"leito": "L66", "fc": "99 bpm", "spo2": 99, "temp": 37.6}}
+{"tipo": "fc_com_unidade", "leitura": {"leito": "L67", "fc": "88 bpm", "spo2": 96, "temp": 37.2}}
+{"tipo": "fc_com_unidade", "leitura": {"leito": "L68", "fc": "86 bpm", "spo2": 92, "temp": 36.1}}
+{"tipo": "fc_com_unidade", "leitura": {"leito": "L69", "fc": "69 bpm", "spo2": 96, "temp": 37.5}}
+{"tipo": "fc_com_unidade", "leitura": {"leito": "L70", "fc": "60 bpm", "spo2": 92, "temp": 36.5}}
+{"tipo": "temp_virgula", "leitura": {"leito": "L71", "fc": 77, "spo2": 96, "temp": "36,5"}}
+{"tipo": "temp_virgula", "leitura": {"leito": "L72", "fc": 75, "spo2": 96, "temp": "36,7"}}
+{"tipo": "temp_virgula", "leitura": {"leito": "L73", "fc": 109, "spo2": 95, "temp": "36,4"}}
+{"tipo": "temp_virgula", "leitura": {"leito": "L74", "fc": 69, "spo2": 97, "temp": "37,5"}}
+{"tipo": "temp_virgula", "leitura": {"leito": "L75", "fc": 102, "spo2": 95, "temp": "36,0"}}
+{"tipo": "temp_virgula", "leitura": {"leito": "L76", "fc": 94, "spo2": 99, "temp": "37,7"}}
+{"tipo": "temp_virgula", "leitura": {"leito": "L77", "fc": 103, "spo2": 99, "temp": "36,9"}}
+{"tipo": "temp_virgula", "leitura": {"leito": "L78", "fc": 76, "spo2": 96, "temp": "37,4"}}
+{"tipo": "temp_virgula", "leitura": {"leito": "L79", "fc": 85, "spo2": 95, "temp": "37,0"}}
+{"tipo": "temp_virgula", "leitura": {"leito": "L80", "fc": 74, "spo2": 98, "temp": "36,1"}}
+{"tipo": "temp_fahrenheit", "leitura": {"leito": "L81", "fc": 96, "spo2": 95, "temp": 99.9}}
+{"tipo": "temp_fahrenheit", "leitura": {"leito": "L82", "fc": 75, "spo2": 92, "temp": 99.5}}
+{"tipo": "temp_fahrenheit", "leitura": {"leito": "L83", "fc": 86, "spo2": 97, "temp": 97.7}}
+{"tipo": "temp_fahrenheit", "leitura": {"leito": "L84", "fc": 66, "spo2": 92, "temp": 97.9}}
+{"tipo": "temp_fahrenheit", "leitura": {"leito": "L85", "fc": 106, "spo2": 99, "temp": 99.3}}
+{"tipo": "temp_fahrenheit", "leitura": {"leito": "L86", "fc": 87, "spo2": 94, "temp": 99.3}}
+{"tipo": "temp_fahrenheit", "leitura": {"leito": "L87", "fc": 79, "spo2": 97, "temp": 99.3}}
+{"tipo": "temp_fahrenheit", "leitura": {"leito": "L88", "fc": 86, "spo2": 95, "temp": 98.6}}
+{"tipo": "temp_fahrenheit", "leitura": {"leito": "L89", "fc": 88, "spo2": 94, "temp": 97.0}}
+{"tipo": "temp_fahrenheit", "leitura": {"leito": "L90", "fc": 91, "spo2": 99, "temp": 98.2}}
+{"tipo": "spo2_zero", "leitura": {"leito": "L91", "fc": 90, "spo2": 0, "temp": 37.2}}
+{"tipo": "spo2_zero", "leitura": {"leito": "L92", "fc": 60, "spo2": 0, "temp": 36.4}}
+{"tipo": "spo2_zero", "leitura": {"leito": "L93", "fc": 65, "spo2": 0, "temp": 37.5}}
+{"tipo": "spo2_zero", "leitura": {"leito": "L94", "fc": 63, "spo2": 0, "temp": 37.6}}
+{"tipo": "spo2_zero", "leitura": {"leito": "L95", "fc": 80, "spo2": 0, "temp": 36.4}}
+{"tipo": "spo2_zero", "leitura": {"leito": "L96", "fc": 74, "spo2": 0, "temp": 37.2}}
+{"tipo": "spo2_zero", "leitura": {"leito": "L97", "fc": 88, "spo2": 0, "temp": 37.6}}
+{"tipo": "spo2_zero", "leitura": {"leito": "L98", "fc": 86, "spo2": 0, "temp": 37.4}}
+{"tipo": "spo2_zero", "leitura": {"leito": "L99", "fc": 68, "spo2": 0, "temp": 36.8}}
+{"tipo": "spo2_zero", "leitura": {"leito": "L100", "fc": 95, "spo2": 0, "temp": 37.4}}
+{"tipo": "spo2_nulo", "leitura": {"leito": "L101", "fc": 89, "spo2": null, "temp": 36.2}}
+{"tipo": "spo2_nulo", "leitura": {"leito": "L102", "fc": 97, "spo2": null, "temp": 37.6}}
+{"tipo": "spo2_nulo", "leitura": {"leito": "L103", "fc": 72, "spo2": null, "temp": 37.2}}
+{"tipo": "spo2_nulo", "leitura": {"leito": "L104", "fc": 89, "spo2": null, "temp": 36.5}}
+{"tipo": "spo2_nulo", "leitura": {"leito": "L105", "fc": 81, "spo2": null, "temp": 37.4}}
+{"tipo": "spo2_nulo", "leitura": {"leito": "L106", "fc": 77, "spo2": null, "temp": 37.5}}
+{"tipo": "spo2_nulo", "leitura": {"leito": "L107", "fc": 86, "spo2": null, "temp": 36.1}}
+{"tipo": "spo2_nulo", "leitura": {"leito": "L108", "fc": 101, "spo2": null, "temp": 37.6}}
+{"tipo": "spo2_nulo", "leitura": {"leito": "L109", "fc": 70, "spo2": null, "temp": 37.4}}
+{"tipo": "spo2_nulo", "leitura": {"leito": "L110", "fc": 66, "spo2": null, "temp": 36.5}}
+{"tipo": "spo2_ausente", "leitura": {"leito": "L111", "fc": 109, "temp": 36.8}}
+{"tipo": "spo2_ausente", "leitura": {"leito": "L112", "fc": 65, "temp": 36.6}}
+{"tipo": "spo2_ausente", "leitura": {"leito": "L113", "fc": 94, "temp": 36.9}}
+{"tipo": "spo2_ausente", "leitura": {"leito": "L114", "fc": 69, "temp": 36.9}}
+{"tipo": "spo2_ausente", "leitura": {"leito": "L115", "fc": 63, "temp": 37.1}}
+{"tipo": "spo2_ausente", "leitura": {"leito": "L116", "fc": 80, "temp": 37.0}}
+{"tipo": "spo2_ausente", "leitura": {"leito": "L117", "fc": 109, "temp": 36.2}}
+{"tipo": "spo2_ausente", "leitura": {"leito": "L118", "fc": 105, "temp": 37.0}}
+{"tipo": "spo2_ausente", "leitura": {"leito": "L119", "fc": 97, "temp": 36.5}}
+{"tipo": "spo2_ausente", "leitura": {"leito": "L120", "fc": 94, "temp": 37.4}}
