@@ -1,0 +1,677 @@
+[
+ {
+  "ubs": "ubs-P0099",
+  "hosp": "hosp-P0099",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0154",
+  "hosp": "hosp-P0154",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0058",
+  "hosp": "hosp-P0058",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0178",
+  "hosp": "hosp-P0178",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0047",
+  "hosp": "hosp-P0047",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0195",
+  "hosp": "hosp-P0195",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0189",
+  "hosp": "hosp-P0189",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0134",
+  "hosp": "hosp-P0134",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0036",
+  "hosp": "hosp-P0036",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0021",
+  "hosp": "hosp-P0021",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0045",
+  "hosp": "hosp-P0045",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0181",
+  "hosp": "hosp-P0181",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0199",
+  "hosp": "hosp-P0199",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0109",
+  "hosp": "hosp-P0109",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0119",
+  "hosp": "hosp-P0119",
+  "tipo": "igual"
+ },
+ {
+  "ubs": "ubs-P0145",
+  "hosp": "hosp-P0145",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0132",
+  "hosp": "hosp-P0132",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0197",
+  "hosp": "hosp-P0197",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0110",
+  "hosp": "hosp-P0110",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0053",
+  "hosp": "hosp-P0053",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0175",
+  "hosp": "hosp-P0175",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0041",
+  "hosp": "hosp-P0041",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0149",
+  "hosp": "hosp-P0149",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0198",
+  "hosp": "hosp-P0198",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0022",
+  "hosp": "hosp-P0022",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0040",
+  "hosp": "hosp-P0040",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0098",
+  "hosp": "hosp-P0098",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0159",
+  "hosp": "hosp-P0159",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0037",
+  "hosp": "hosp-P0037",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0122",
+  "hosp": "hosp-P0122",
+  "tipo": "sem_acento"
+ },
+ {
+  "ubs": "ubs-P0078",
+  "hosp": "hosp-P0078",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0081",
+  "hosp": "hosp-P0081",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0114",
+  "hosp": "hosp-P0114",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0139",
+  "hosp": "hosp-P0139",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0050",
+  "hosp": "hosp-P0050",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0193",
+  "hosp": "hosp-P0193",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0031",
+  "hosp": "hosp-P0031",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0038",
+  "hosp": "hosp-P0038",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0027",
+  "hosp": "hosp-P0027",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0080",
+  "hosp": "hosp-P0080",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0064",
+  "hosp": "hosp-P0064",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0048",
+  "hosp": "hosp-P0048",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0155",
+  "hosp": "hosp-P0155",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0088",
+  "hosp": "hosp-P0088",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0102",
+  "hosp": "hosp-P0102",
+  "tipo": "sem_particula"
+ },
+ {
+  "ubs": "ubs-P0182",
+  "hosp": "hosp-P0182",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0015",
+  "hosp": "hosp-P0015",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0032",
+  "hosp": "hosp-P0032",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0054",
+  "hosp": "hosp-P0054",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0101",
+  "hosp": "hosp-P0101",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0009",
+  "hosp": "hosp-P0009",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0061",
+  "hosp": "hosp-P0061",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0116",
+  "hosp": "hosp-P0116",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0007",
+  "hosp": "hosp-P0007",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0144",
+  "hosp": "hosp-P0144",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0017",
+  "hosp": "hosp-P0017",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0096",
+  "hosp": "hosp-P0096",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0079",
+  "hosp": "hosp-P0079",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0094",
+  "hosp": "hosp-P0094",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0150",
+  "hosp": "hosp-P0150",
+  "tipo": "meio_abreviado"
+ },
+ {
+  "ubs": "ubs-P0014",
+  "hosp": "hosp-P0014",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0001",
+  "hosp": "hosp-P0001",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0190",
+  "hosp": "hosp-P0190",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0089",
+  "hosp": "hosp-P0089",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0071",
+  "hosp": "hosp-P0071",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0138",
+  "hosp": "hosp-P0138",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0183",
+  "hosp": "hosp-P0183",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0085",
+  "hosp": "hosp-P0085",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0056",
+  "hosp": "hosp-P0056",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0062",
+  "hosp": "hosp-P0062",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0091",
+  "hosp": "hosp-P0091",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0086",
+  "hosp": "hosp-P0086",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0107",
+  "hosp": "hosp-P0107",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0076",
+  "hosp": "hosp-P0076",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0105",
+  "hosp": "hosp-P0105",
+  "tipo": "sobrenome_de_casada"
+ },
+ {
+  "ubs": "ubs-P0188",
+  "hosp": "hosp-P0188",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0121",
+  "hosp": "hosp-P0121",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0100",
+  "hosp": "hosp-P0100",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0039",
+  "hosp": "hosp-P0039",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0156",
+  "hosp": "hosp-P0156",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0194",
+  "hosp": "hosp-P0194",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0063",
+  "hosp": "hosp-P0063",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0137",
+  "hosp": "hosp-P0137",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0200",
+  "hosp": "hosp-P0200",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0130",
+  "hosp": "hosp-P0130",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0161",
+  "hosp": "hosp-P0161",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0111",
+  "hosp": "hosp-P0111",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0135",
+  "hosp": "hosp-P0135",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0043",
+  "hosp": "hosp-P0043",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0004",
+  "hosp": "hosp-P0004",
+  "tipo": "digitacao"
+ },
+ {
+  "ubs": "ubs-P0115",
+  "hosp": "hosp-P0115",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0028",
+  "hosp": "hosp-P0028",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0185",
+  "hosp": "hosp-P0185",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0033",
+  "hosp": "hosp-P0033",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0172",
+  "hosp": "hosp-P0172",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0186",
+  "hosp": "hosp-P0186",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0123",
+  "hosp": "hosp-P0123",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0104",
+  "hosp": "hosp-P0104",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0044",
+  "hosp": "hosp-P0044",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0142",
+  "hosp": "hosp-P0142",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0006",
+  "hosp": "hosp-P0006",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0057",
+  "hosp": "hosp-P0057",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0141",
+  "hosp": "hosp-P0141",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0163",
+  "hosp": "hosp-P0163",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0167",
+  "hosp": "hosp-P0167",
+  "tipo": "dia_mes_trocados"
+ },
+ {
+  "ubs": "ubs-P0023",
+  "hosp": "hosp-P0023",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0024",
+  "hosp": "hosp-P0024",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0066",
+  "hosp": "hosp-P0066",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0133",
+  "hosp": "hosp-P0133",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0126",
+  "hosp": "hosp-P0126",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0084",
+  "hosp": "hosp-P0084",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0152",
+  "hosp": "hosp-P0152",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0065",
+  "hosp": "hosp-P0065",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0112",
+  "hosp": "hosp-P0112",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0075",
+  "hosp": "hosp-P0075",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0165",
+  "hosp": "hosp-P0165",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0192",
+  "hosp": "hosp-P0192",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0103",
+  "hosp": "hosp-P0103",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0157",
+  "hosp": "hosp-P0157",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0034",
+  "hosp": "hosp-P0034",
+  "tipo": "so_primeiro_e_ultimo"
+ },
+ {
+  "ubs": "ubs-P0124",
+  "hosp": "hosp-P0124",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0146",
+  "hosp": "hosp-P0146",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0097",
+  "hosp": "hosp-P0097",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0173",
+  "hosp": "hosp-P0173",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0179",
+  "hosp": "hosp-P0179",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0073",
+  "hosp": "hosp-P0073",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0095",
+  "hosp": "hosp-P0095",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0191",
+  "hosp": "hosp-P0191",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0125",
+  "hosp": "hosp-P0125",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0108",
+  "hosp": "hosp-P0108",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0069",
+  "hosp": "hosp-P0069",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0026",
+  "hosp": "hosp-P0026",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0151",
+  "hosp": "hosp-P0151",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0083",
+  "hosp": "hosp-P0083",
+  "tipo": "dia_digitado_errado"
+ },
+ {
+  "ubs": "ubs-P0059",
+  "hosp": "hosp-P0059",
+  "tipo": "dia_digitado_errado"
+ }
+]

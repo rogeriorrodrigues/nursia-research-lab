@@ -1,0 +1,249 @@
+{
+ "total_pares": 135,
+ "hospital": 225,
+ "ubs": 200,
+ "limiar_nome": 0.9,
+ "limiar_mae": 0.85,
+ "regras": {
+  "cns": {
+   "acertos": 51,
+   "por_tipo": {
+    "igual": 5,
+    "sem_acento": 8,
+    "sem_particula": 6,
+    "meio_abreviado": 6,
+    "sobrenome_de_casada": 2,
+    "digitacao": 7,
+    "dia_mes_trocados": 5,
+    "so_primeiro_e_ultimo": 7,
+    "dia_digitado_errado": 5
+   },
+   "fusoes_erradas": 0,
+   "fusoes_por_motivo": {},
+   "exemplo_fusao_errada": []
+  },
+  "exato": {
+   "acertos": 15,
+   "por_tipo": {
+    "igual": 15,
+    "sem_acento": 0,
+    "sem_particula": 0,
+    "meio_abreviado": 0,
+    "sobrenome_de_casada": 0,
+    "digitacao": 0,
+    "dia_mes_trocados": 0,
+    "so_primeiro_e_ultimo": 0,
+    "dia_digitado_errado": 0
+   },
+   "fusoes_erradas": 10,
+   "fusoes_por_motivo": {
+    "homonimo_mesma_data": 10
+   },
+   "exemplo_fusao_errada": [
+    [
+     "hosp-P0267",
+     "ubs-P0093"
+    ],
+    [
+     "hosp-P0261",
+     "ubs-P0005"
+    ],
+    [
+     "hosp-P0270",
+     "ubs-P0020"
+    ]
+   ]
+  },
+  "normalizado": {
+   "acertos": 45,
+   "por_tipo": {
+    "igual": 15,
+    "sem_acento": 15,
+    "sem_particula": 15,
+    "meio_abreviado": 0,
+    "sobrenome_de_casada": 0,
+    "digitacao": 0,
+    "dia_mes_trocados": 0,
+    "so_primeiro_e_ultimo": 0,
+    "dia_digitado_errado": 0
+   },
+   "fusoes_erradas": 10,
+   "fusoes_por_motivo": {
+    "homonimo_mesma_data": 10
+   },
+   "exemplo_fusao_errada": [
+    [
+     "hosp-P0267",
+     "ubs-P0093"
+    ],
+    [
+     "hosp-P0261",
+     "ubs-P0005"
+    ],
+    [
+     "hosp-P0270",
+     "ubs-P0020"
+    ]
+   ]
+  },
+  "aproximado": {
+   "acertos": 120,
+   "por_tipo": {
+    "igual": 15,
+    "sem_acento": 15,
+    "sem_particula": 15,
+    "meio_abreviado": 15,
+    "sobrenome_de_casada": 15,
+    "digitacao": 15,
+    "dia_mes_trocados": 15,
+    "so_primeiro_e_ultimo": 15,
+    "dia_digitado_errado": 0
+   },
+   "fusoes_erradas": 10,
+   "fusoes_por_motivo": {
+    "homonimo_mesma_data": 10
+   },
+   "exemplo_fusao_errada": [
+    [
+     "hosp-P0267",
+     "ubs-P0093"
+    ],
+    [
+     "hosp-P0261",
+     "ubs-P0005"
+    ],
+    [
+     "hosp-P0270",
+     "ubs-P0020"
+    ]
+   ]
+  },
+  "aproximado_mae": {
+   "acertos": 120,
+   "por_tipo": {
+    "igual": 15,
+    "sem_acento": 15,
+    "sem_particula": 15,
+    "meio_abreviado": 15,
+    "sobrenome_de_casada": 15,
+    "digitacao": 15,
+    "dia_mes_trocados": 15,
+    "so_primeiro_e_ultimo": 15,
+    "dia_digitado_errado": 0
+   },
+   "fusoes_erradas": 1,
+   "fusoes_por_motivo": {
+    "homonimo_mesma_data": 1
+   },
+   "exemplo_fusao_errada": [
+    [
+     "hosp-P0263",
+     "ubs-P0147"
+    ]
+   ]
+  },
+  "cns_mais_regra": {
+   "acertos": 125,
+   "por_tipo": {
+    "igual": 15,
+    "sem_acento": 15,
+    "sem_particula": 15,
+    "meio_abreviado": 15,
+    "sobrenome_de_casada": 15,
+    "digitacao": 15,
+    "dia_mes_trocados": 15,
+    "so_primeiro_e_ultimo": 15,
+    "dia_digitado_errado": 5
+   },
+   "fusoes_erradas": 1,
+   "fusoes_por_motivo": {
+    "homonimo_mesma_data": 1
+   },
+   "exemplo_fusao_errada": [
+    [
+     "hosp-P0263",
+     "ubs-P0147"
+    ]
+   ]
+  }
+ },
+ "varredura_limiar": [
+  {
+   "limiar": 0.8,
+   "cns_mais_regra": [
+    125,
+    1
+   ],
+   "aproximado": [
+    120,
+    10
+   ]
+  },
+  {
+   "limiar": 0.85,
+   "cns_mais_regra": [
+    125,
+    1
+   ],
+   "aproximado": [
+    120,
+    10
+   ]
+  },
+  {
+   "limiar": 0.88,
+   "cns_mais_regra": [
+    125,
+    1
+   ],
+   "aproximado": [
+    120,
+    10
+   ]
+  },
+  {
+   "limiar": 0.9,
+   "cns_mais_regra": [
+    125,
+    1
+   ],
+   "aproximado": [
+    120,
+    10
+   ]
+  },
+  {
+   "limiar": 0.92,
+   "cns_mais_regra": [
+    125,
+    1
+   ],
+   "aproximado": [
+    120,
+    10
+   ]
+  },
+  {
+   "limiar": 0.95,
+   "cns_mais_regra": [
+    124,
+    1
+   ],
+   "aproximado": [
+    116,
+    10
+   ]
+  },
+  {
+   "limiar": 0.98,
+   "cns_mais_regra": [
+    116,
+    1
+   ],
+   "aproximado": [
+    105,
+    10
+   ]
+  }
+ ]
+}

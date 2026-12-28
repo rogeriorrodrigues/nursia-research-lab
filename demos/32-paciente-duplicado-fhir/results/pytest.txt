@@ -1,0 +1,6 @@
+.
+exato: 15 de 135, 10 fusões erradas
+.
+aproximado: 120 e 10 fusões · cns_mais_regra: 125 e 1 fusões
+..
+4 passed in 0.08s

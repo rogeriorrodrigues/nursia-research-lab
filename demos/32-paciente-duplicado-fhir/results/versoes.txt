@@ -1,0 +1,7 @@
+Python 3.13.18
+Linux x86_64
+matplotlib==3.11.2
+numpy==2.5.5
+pytest==9.2.0
+RapidFuzz==4.0.1
+2026-12-27T21:09:06-03:00

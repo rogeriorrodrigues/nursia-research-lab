@@ -1,0 +1,28 @@
+UBS 200 Patient · hospital 225 Patient · 135 pares verdadeiros (15 por tipo) · limiar nome 0.9 · limiar mãe 0.85
+
+regra            acertos/135  fusões erradas      igual sem_acen sem_part meio_abr sobrenom digitaca dia_mes_ so_prime dia_digi
+cns                       51               0          5        8        6        6        2        7        5        7        5
+exato                     15              10         15        0        0        0        0        0        0        0        0
+normalizado               45              10         15       15       15        0        0        0        0        0        0
+aproximado               120              10         15       15       15       15       15       15       15       15        0
+aproximado_mae           120               1         15       15       15       15       15       15       15       15        0
+cns_mais_regra           125               1         15       15       15       15       15       15       15       15        5
+
+tipos (15 cada): igual, sem_acento, sem_particula, meio_abreviado, sobrenome_de_casada, digitacao, dia_mes_trocados, so_primeiro_e_ultimo, dia_digitado_errado
+
+fusões erradas por origem:
+  cns: {}
+  exato: {'homonimo_mesma_data': 10}
+  normalizado: {'homonimo_mesma_data': 10}
+  aproximado: {'homonimo_mesma_data': 10}
+  aproximado_mae: {'homonimo_mesma_data': 1}
+  cns_mais_regra: {'homonimo_mesma_data': 1}
+
+varredura do limiar de nome (acertos, fusões erradas):
+  0.80  aproximado [120, 10]  cns_mais_regra [125, 1]
+  0.85  aproximado [120, 10]  cns_mais_regra [125, 1]
+  0.88  aproximado [120, 10]  cns_mais_regra [125, 1]
+  0.90  aproximado [120, 10]  cns_mais_regra [125, 1]
+  0.92  aproximado [120, 10]  cns_mais_regra [125, 1]
+  0.95  aproximado [116, 10]  cns_mais_regra [124, 1]
+  0.98  aproximado [105, 10]  cns_mais_regra [116, 1]
