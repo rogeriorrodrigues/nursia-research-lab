@@ -1,0 +1,1 @@
+Cache do Hugging Face nesta máquina depois da execução: 2,9 GB em disco (du -sh, Linux, 28/12/2026). O número inclui o download do BERTimbau, tentado antes e descartado (ver README); os três modelos usados não foram medidos em separado.

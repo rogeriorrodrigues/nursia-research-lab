@@ -1,0 +1,30 @@
+Demo 33 · atenção do pronome (ele/ela) em frases sintéticas de enfermagem
+
+Conjunto A (gênero decide): 20 frases · Conjunto B (sentido decide): 40 frases em 20 pares gêmeos
+Acerto = o pronome deu mais peso de atenção ao substantivo certo do que ao outro. Chute fixo = 50%.
+
+== DistilBERT multilíngue (distilbert/distilbert-base-multilingual-cased): 6 camadas x 12 cabeças = 72
+A gênero: melhor cabeça L3H6 acertou 19/20; cabeças com 20/20: 0; com 18+/20: 1; média das cabeças 10.7/20
+B sentido: melhor cabeça 25/40 (olhando as 40, otimista); média das cabeças 20.3/40; cabeças com 30+/40: 0
+B escolha honesta: cabeça L4H8 escolhida nos pares 0-9 (12/20) acertou 11/20 nos pares 10-19
+B pares gêmeos: a cabeça que mais trocou de substantivo trocou em 8/20 pares (média 1.7); cabeças que nunca trocaram: 27/72; máximo de pares com as duas frases certas: 6/20
+A melhor cabeça de gênero (L3H6) no conjunto B: 17/40
+carga do modelo: 172.6 s
+
+== XLM-RoBERTa base (FacebookAI/xlm-roberta-base): 12 camadas x 12 cabeças = 144
+A gênero: melhor cabeça L4H8 acertou 20/20; cabeças com 20/20: 2; com 18+/20: 6; média das cabeças 11.3/20
+B sentido: melhor cabeça 30/40 (olhando as 40, otimista); média das cabeças 21.2/40; cabeças com 30+/40: 1
+B escolha honesta: cabeça L11H11 escolhida nos pares 0-9 (16/20) acertou 13/20 nos pares 10-19
+B pares gêmeos: a cabeça que mais trocou de substantivo trocou em 10/20 pares (média 2.4); cabeças que nunca trocaram: 43/144; máximo de pares com as duas frases certas: 10/20
+A melhor cabeça de gênero (L4H8) no conjunto B: 20/40
+carga do modelo: 2.8 s
+
+== GPT-2 small (o modelo do Transformer Explainer)
+frase: The cat sat on the mat because it was tired.
+it -> cat / mat em L5H3 (índice começando em 0): 0.07 / 0.025
+it -> cat / mat em L4H2 (contando de 1, a mesma 'camada 5 cabeça 3'): 0.022 / 0.018
+maior peso it -> cat: {'cabeca': 'L4H3', 'cat': 0.837, 'mat': 0.036}
+cabeças em que cat > mat: 68/144
+trocando cat por dog, it -> dog em L5H3: 0.075
+'tired' trocado por 'dirty': maior diferença nos pesos do token it = 0.000000
+peso médio do it no 1º token da frase ('The'): 0.561

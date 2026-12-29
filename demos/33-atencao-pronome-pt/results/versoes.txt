@@ -1,0 +1,13 @@
+Python 3.13.18, Linux 6.18.44-fc-v5796, CPU (4 núcleos), sem GPU, 2026-12-28
+huggingface_hub==2.8.0
+matplotlib==3.11.2
+numpy==2.5.5
+pytest==9.2.0
+safetensors==0.8.0
+tokenizers==0.23.3
+torch==2.16.0+cpu
+transformers==5.27.1
+modelos (revisão do Hub):
+  FacebookAI/xlm-roberta-base e73636d4f797dec63c3081bb6ed5c7b0bb3f2089
+  distilbert/distilbert-base-multilingual-cased 45c032ab32cc946ad88a166f7cb282f58c753c2e
+  openai-community/gpt2 607a30d783dfa663caf39e06633721c8d4cfcd7e

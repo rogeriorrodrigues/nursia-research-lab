@@ -1,0 +1,40 @@
+{"id": "B00a", "par": 0, "texto": "A enfermeira medicou a paciente porque ela sentia dor.", "pronome": "ela", "n1": "enfermeira", "n2": "paciente", "certo": 2}
+{"id": "B00b", "par": 0, "texto": "A enfermeira medicou a paciente porque ela estava de plantão.", "pronome": "ela", "n1": "enfermeira", "n2": "paciente", "certo": 1}
+{"id": "B01a", "par": 1, "texto": "O técnico acalmou o paciente porque ele estava ansioso.", "pronome": "ele", "n1": "técnico", "n2": "paciente", "certo": 2}
+{"id": "B01b", "par": 1, "texto": "O técnico acalmou o paciente porque ele tinha experiência.", "pronome": "ele", "n1": "técnico", "n2": "paciente", "certo": 1}
+{"id": "B02a", "par": 2, "texto": "A médica examinou a idosa porque ela caiu no banheiro.", "pronome": "ela", "n1": "médica", "n2": "idosa", "certo": 2}
+{"id": "B02b", "par": 2, "texto": "A médica examinou a idosa porque ela era a plantonista.", "pronome": "ela", "n1": "médica", "n2": "idosa", "certo": 1}
+{"id": "B03a", "par": 3, "texto": "O enfermeiro chamou o médico porque ele precisava de uma prescrição.", "pronome": "ele", "n1": "enfermeiro", "n2": "médico", "certo": 1}
+{"id": "B03b", "par": 3, "texto": "O enfermeiro chamou o médico porque ele era o responsável pelo leito.", "pronome": "ele", "n1": "enfermeiro", "n2": "médico", "certo": 2}
+{"id": "B04a", "par": 4, "texto": "A cuidadora levou a paciente ao banho porque ela não conseguia andar sozinha.", "pronome": "ela", "n1": "cuidadora", "n2": "paciente", "certo": 2}
+{"id": "B04b", "par": 4, "texto": "A cuidadora levou a paciente ao banho porque ela começava o turno às sete.", "pronome": "ela", "n1": "cuidadora", "n2": "paciente", "certo": 1}
+{"id": "B05a", "par": 5, "texto": "O residente consultou o preceptor porque ele tinha dúvida na dose.", "pronome": "ele", "n1": "residente", "n2": "preceptor", "certo": 1}
+{"id": "B05b", "par": 5, "texto": "O residente consultou o preceptor porque ele conhecia o protocolo.", "pronome": "ele", "n1": "residente", "n2": "preceptor", "certo": 2}
+{"id": "B06a", "par": 6, "texto": "A farmacêutica ligou para a enfermeira porque ela encontrou um erro na prescrição.", "pronome": "ela", "n1": "farmacêutica", "n2": "enfermeira", "certo": 1}
+{"id": "B06b", "par": 6, "texto": "A farmacêutica ligou para a enfermeira porque ela ia administrar o remédio.", "pronome": "ela", "n1": "farmacêutica", "n2": "enfermeira", "certo": 2}
+{"id": "B07a", "par": 7, "texto": "O paciente agradeceu ao enfermeiro porque ele se sentiu bem cuidado.", "pronome": "ele", "n1": "paciente", "n2": "enfermeiro", "certo": 1}
+{"id": "B07b", "par": 7, "texto": "O paciente agradeceu ao enfermeiro porque ele foi atencioso.", "pronome": "ele", "n1": "paciente", "n2": "enfermeiro", "certo": 2}
+{"id": "B08a", "par": 8, "texto": "A mãe acordou a enfermeira porque ela ouviu o bebê tossir.", "pronome": "ela", "n1": "mãe", "n2": "enfermeira", "certo": 1}
+{"id": "B08b", "par": 8, "texto": "A mãe acordou a enfermeira porque ela era a responsável pela noite.", "pronome": "ela", "n1": "mãe", "n2": "enfermeira", "certo": 2}
+{"id": "B09a", "par": 9, "texto": "O fisioterapeuta ajudou o paciente porque ele não conseguia levantar.", "pronome": "ele", "n1": "fisioterapeuta", "n2": "paciente", "certo": 2}
+{"id": "B09b", "par": 9, "texto": "O fisioterapeuta ajudou o paciente porque ele estava livre naquela hora.", "pronome": "ele", "n1": "fisioterapeuta", "n2": "paciente", "certo": 1}
+{"id": "B10a", "par": 10, "texto": "A enfermeira repreendeu a estagiária porque ela esqueceu de lavar as mãos.", "pronome": "ela", "n1": "enfermeira", "n2": "estagiária", "certo": 2}
+{"id": "B10b", "par": 10, "texto": "A enfermeira repreendeu a estagiária porque ela era a supervisora do setor.", "pronome": "ela", "n1": "enfermeira", "n2": "estagiária", "certo": 1}
+{"id": "B11a", "par": 11, "texto": "O médico tranquilizou o pai porque ele estava assustado.", "pronome": "ele", "n1": "médico", "n2": "pai", "certo": 2}
+{"id": "B11b", "par": 11, "texto": "O médico tranquilizou o pai porque ele já tinha visto o exame.", "pronome": "ele", "n1": "médico", "n2": "pai", "certo": 1}
+{"id": "B12a", "par": 12, "texto": "A técnica avisou a médica porque ela viu a pressão cair.", "pronome": "ela", "n1": "técnica", "n2": "médica", "certo": 1}
+{"id": "B12b", "par": 12, "texto": "A técnica avisou a médica porque ela precisava decidir a conduta.", "pronome": "ela", "n1": "técnica", "n2": "médica", "certo": 2}
+{"id": "B13a", "par": 13, "texto": "O enfermeiro virou o paciente porque ele estava acamado havia dias.", "pronome": "ele", "n1": "enfermeiro", "n2": "paciente", "certo": 2}
+{"id": "B13b", "par": 13, "texto": "O enfermeiro virou o paciente porque ele seguia a escala de mudança de decúbito.", "pronome": "ele", "n1": "enfermeiro", "n2": "paciente", "certo": 1}
+{"id": "B14a", "par": 14, "texto": "A paciente procurou a enfermeira porque ela sentia tontura.", "pronome": "ela", "n1": "paciente", "n2": "enfermeira", "certo": 1}
+{"id": "B14b", "par": 14, "texto": "A paciente procurou a enfermeira porque ela estava no posto.", "pronome": "ela", "n1": "paciente", "n2": "enfermeira", "certo": 2}
+{"id": "B15a", "par": 15, "texto": "O motorista levou o paciente ao hospital porque ele estava passando mal.", "pronome": "ele", "n1": "motorista", "n2": "paciente", "certo": 2}
+{"id": "B15b", "par": 15, "texto": "O motorista levou o paciente ao hospital porque ele conhecia o caminho.", "pronome": "ele", "n1": "motorista", "n2": "paciente", "certo": 1}
+{"id": "B16a", "par": 16, "texto": "A filha chamou a enfermeira porque ela viu o soro acabar.", "pronome": "ela", "n1": "filha", "n2": "enfermeira", "certo": 1}
+{"id": "B16b", "par": 16, "texto": "A filha chamou a enfermeira porque ela sabia trocar o soro.", "pronome": "ela", "n1": "filha", "n2": "enfermeira", "certo": 2}
+{"id": "B17a", "par": 17, "texto": "O cirurgião operou o paciente porque ele tinha apendicite.", "pronome": "ele", "n1": "cirurgião", "n2": "paciente", "certo": 2}
+{"id": "B17b", "par": 17, "texto": "O cirurgião operou o paciente porque ele estava de plantão.", "pronome": "ele", "n1": "cirurgião", "n2": "paciente", "certo": 1}
+{"id": "B18a", "par": 18, "texto": "A recepcionista atendeu a paciente porque ela precisava marcar uma consulta.", "pronome": "ela", "n1": "recepcionista", "n2": "paciente", "certo": 2}
+{"id": "B18b", "par": 18, "texto": "A recepcionista atendeu a paciente porque ela cuidava do agendamento.", "pronome": "ela", "n1": "recepcionista", "n2": "paciente", "certo": 1}
+{"id": "B19a", "par": 19, "texto": "O enfermeiro vacinou o bebê porque ele estava com a vacina atrasada.", "pronome": "ele", "n1": "enfermeiro", "n2": "bebê", "certo": 2}
+{"id": "B19b", "par": 19, "texto": "O enfermeiro vacinou o bebê porque ele trabalhava na sala de vacina.", "pronome": "ele", "n1": "enfermeiro", "n2": "bebê", "certo": 1}
