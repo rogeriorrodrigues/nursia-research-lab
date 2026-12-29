@@ -1,0 +1,3 @@
+Duas execuções do demo.py em 28/12/2026 (Linux, CPU). sha256 (16 primeiros) da saida.txt sem as linhas 'carga do modelo':
+1ª: 46271e9b87f1fd33
+2ª: 46271e9b87f1fd33

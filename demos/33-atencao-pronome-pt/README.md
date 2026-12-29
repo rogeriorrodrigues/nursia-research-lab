@@ -7,7 +7,7 @@ Resultado (28/12/2026, Linux, CPU), 20 frases em que o gênero decide e 40 frase
 - **Gênero decide:** a melhor cabeça acertou **19 de 20** no DistilBERT multilíngue e **20 de 20** no XLM-RoBERTa base. A média das cabeças ficou perto do chute (10,7 e 11,3 de 20).
 - **Sentido decide:** escolhendo a melhor cabeça nos pares 1 a 10 e testando nos pares 11 a 20, o acerto foi **11 de 20** (DistilBERT) e **13 de 20** (XLM-RoBERTa). Chute dá 10.
 - **A atenção quase não muda quando o sentido muda:** nos pares gêmeos, a cabeça que mais trocou de substantivo trocou em **8 de 20** pares (DistilBERT) e **10 de 20** (XLM-RoBERTa). **27 de 72** e **43 de 144** cabeças nunca trocaram.
-- **GPT-2, a frase do Transformer Explainer:** "The cat sat on the mat because it was tired." Trocando "tired" por "dirty", os pesos do token "it" mudaram **0,000000**: o GPT-2 só olha pra trás, então o "it" ainda não viu a palavra que decide.
+- **GPT-2 small, o modelo do Transformer Explainer, com a frase clássica do pronome:** "The cat sat on the mat because it was tired." Trocando "tired" por "dirty", os pesos do token "it" mudaram **0,000000**: o GPT-2 só olha pra trás, então o "it" ainda não viu a palavra que decide.
 
 *English: Where does the pronoun look? On synthetic Brazilian Portuguese nursing sentences, the best attention head picked the right noun in 19/20 (distilbert-base-multilingual-cased) and 20/20 (xlm-roberta-base) when grammatical gender decides. When meaning decides (20 twin pairs, same gender), a head selected on pairs 1-10 scored 11/20 and 13/20 on pairs 11-20, against a chance level of 10. The most responsive head switched nouns in only 8/20 and 10/20 twin pairs. In GPT-2 small, swapping "tired" for "dirty" changed the attention weights of "it" by 0.000000: a causal model has not seen the deciding word yet. CPU only, no API key.*
 
@@ -23,14 +23,14 @@ pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0 && pi
 python3 gera_dados.py && python3 demo.py && python3 -m pytest tests -q   # grava results/
 ```
 
-CPU, sem GPU, sem chave de API, sem conta. Na primeira execução o `demo.py` baixa três modelos do Hugging Face (só arquivos safetensors). Depois do download, a análise toda levou menos de 30 s nesta máquina.
+CPU, sem GPU, sem chave de API, sem conta. Na primeira execução o `demo.py` baixa três modelos do Hugging Face (só arquivos safetensors).
 
 ## O que tem aqui
 
 - `gera_dados.py`: 20 frases em que os dois substantivos têm gêneros diferentes e o pronome concorda com um (o motivo, "estava com pressa", serve pros dois), e 20 pares gêmeos em que os dois substantivos têm o mesmo gênero e só o fim da frase muda o referente. Metade das respostas aponta pro 1º substantivo, metade pro 2º. Grava `dados/genero.jsonl` e `dados/sentido.jsonl`. Nenhum dado de paciente real.
-- `demo.py`: roda cada frase nos dois encoders com `output_attentions=True`, pega o peso que o pronome dá a cada substantivo (somando os sub-tokens) em cada camada e cabeça, e conta os acertos. Faz a escolha honesta da cabeça (escolhe nos pares 0-9, testa nos 10-19) e mede quantos pares gêmeos fizeram a cabeça trocar de substantivo. No fim, roda o GPT-2 small na frase do Transformer Explainer.
+- `demo.py`: roda cada frase nos dois encoders com `output_attentions=True`, pega o peso que o pronome dá a cada substantivo (somando os sub-tokens) em cada camada e cabeça, e conta os acertos. Faz a escolha honesta da cabeça (escolhe nos pares 0-9, testa nos 10-19) e mede quantos pares gêmeos fizeram a cabeça trocar de substantivo. No fim, roda o GPT-2 small (o modelo que o Transformer Explainer usa) na frase clássica do pronome em inglês.
 - `tests/test_dados_e_resultado.py`: confere o balanceamento, que o gênero decide no conjunto A, que os gêmeos trocam o referente, a busca do pronome e o resultado gravado.
-- `results/`: `saida.txt` (o resumo), `resultado.json` (acerto por cabeça e tudo o mais), `cabecas.png` (mapa de acertos por camada e cabeça), `versoes.txt` (versões e revisões dos modelos), `pytest.txt`, `cache.txt`, `capa.webp` (capa do artigo).
+- `results/`: `saida.txt` (o resumo), `resultado.json` (acerto por cabeça e tudo o mais), `cabecas.png` (mapa de acertos por camada e cabeça), `versoes.txt` (versões e revisões dos modelos), `pytest.txt`, `cache.txt`, `repeticao.txt`, `bertimbau.txt`, `capa.webp` (capa do artigo).
 
 O núcleo:
 
@@ -54,13 +54,13 @@ att = mod(**enc, output_attentions=True).attentions  # 12 camadas, cada uma [1, 
 - **O máximo de pares com as duas frases certas** foi 6 de 20 (DistilBERT) e 10 de 20 (XLM-RoBERTa).
 - **"Melhor cabeça vendo as 40" é otimista:** com 144 cabeças tentando, alguma acerta mais que o chute por sorte. Por isso a escolha honesta separa os pares que escolhem dos pares que testam.
 - **GPT-2 small:** na camada 5, cabeça 3 (índice começando em 0) o "it" deu 0,070 pro "cat" e 0,025 pro "mat". Contando os dois a partir de 1 (L4H2 no índice), 0,022 e 0,018. O maior peso de "it" pra "cat" foi 0,837, na L4H3 (camada 5 contando de 1, cabeça 3 contando de 0). Em 68 de 144 cabeças o "cat" ganhou do "mat". Trocando "cat" por "dog", L5H3 deu 0,075. O "it" pôs em média 0,561 do peso no 1º token ("The").
-- Execução: Linux, CPU (4 núcleos), Python 3.13.18. Rodei duas vezes e a `saida.txt` saiu igual, fora o tempo de carga.
+- Execução: Linux, CPU (4 núcleos), Python 3.13.18. Rodei duas vezes e a `saida.txt` saiu igual, fora o tempo de carga (hash em `results/repeticao.txt`).
 
 ## Limites honestos
 
 - **Peso de atenção não é explicação.** O que medi é pra onde o pronome olha em cada cabeça, não o que o modelo "entendeu". A informação pode estar no vetor do token por outros caminhos (as outras camadas, a parte feed-forward). Um modelo pode resolver o pronome sem que nenhuma cabeça mostre isso de forma limpa.
 - **Encoders pequenos e genéricos.** DistilBERT multilíngue (6 camadas) e XLM-RoBERTa base (12 camadas), sem ajuste fino pra co-referência. Um modelo grande ou treinado pra isso pode ter cabeças melhores. Não testei LLM grande.
-- **Tentei o BERTimbau (BERT em português) e desisti:** o repositório só tem pesos no formato pickle antigo, que o PyTorch 2.16 recusa carregar no modo seguro. Não liguei o modo inseguro.
+- **Tentei o BERTimbau (BERT em português) e desisti:** o repositório não tem safetensors, os pesos PyTorch estão em `pytorch_model.bin` (pickle antigo), e o transformers 5.27.1 com PyTorch 2.16 recusou carregar no modo seguro (`weights_only=True`). Não liguei o modo inseguro; a demo carrega só safetensors. Erro em `results/bertimbau.txt`.
 - **Frases curtas e escritas por mim.** 20 frases de gênero e 20 pares gêmeos, sem intervalo de confiança. 13 de 20 contra chute de 10 é tendência, não prova.
 - **O GPT-2 não resolve o "it" no próprio "it".** É modelo causal: cada token só vê os anteriores. O peso do "it" pro "cat" não pode depender de "tired", que vem depois. O modelo pode juntar as pistas mais adiante, no token "tired"; não medi isso.
 - **Não conferi como o Transformer Explainer numera camadas e cabeças**, nem se ele mostra o mesmo peso bruto que o `output_attentions`. Os números do GPT-2 aqui são do modelo da Hugging Face, não da tela do Explainer.

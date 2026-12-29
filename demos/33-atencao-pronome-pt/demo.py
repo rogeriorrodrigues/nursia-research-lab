@@ -2,8 +2,8 @@
 
 Mede, em cada camada e cabeça, se o peso de atenção do pronome vai mais pro
 substantivo certo do que pro outro. Dois modelos de encoder (veem a frase
-inteira) e um teste com o GPT-2 (só vê o que veio antes), o modelo do
-Transformer Explainer. CPU, sem chave de API. Grava tudo em results/.
+inteira) e um teste com o GPT-2 small (só vê o que veio antes), o modelo
+que o Transformer Explainer usa. CPU, sem chave de API. Grava tudo em results/.
 """
 import json
 import re
@@ -120,7 +120,7 @@ def avalia(nome, repo, A, B):
 
 
 def gpt2_teste():
-    """A frase do Transformer Explainer, no GPT-2 small. Modelo causal: o token
+    """A frase clássica do pronome, no GPT-2 small (o modelo do Transformer Explainer). Modelo causal: o token
     'it' só enxerga o que veio antes dele."""
     repo = "openai-community/gpt2"
     tok = AutoTokenizer.from_pretrained(repo)

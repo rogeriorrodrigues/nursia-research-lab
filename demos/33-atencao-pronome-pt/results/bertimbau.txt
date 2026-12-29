@@ -1,0 +1,7 @@
+Tentativa com neuralmind/bert-base-portuguese-cased (revisão 94d69c95f98f7d5b2a8700c420230ae10def0baa), 28/12/2026,
+transformers 5.27.1, torch 2.16.0+cpu, AutoModel.from_pretrained(repo, attn_implementation="eager"), sem use_safetensors.
+O repositório não tem safetensors (tags do Hub: pytorch, tf, jax); o transformers pegou o pytorch_model.bin. Última linha do erro:
+
+_pickle.UnpicklingError: Cannot use ``weights_only=True`` with a checkpoint that is not in the zipfile format, such as one saved before PyTorch 1.6 or with ``_use_new_zipfile_serialization=False``. If the file is from a trusted source, load it with ``weights_only=False`` and re-save it with ``torch.save``. In PyTorch 2.6, we changed the default value of the `weights_only` argument in `torch.load` from `False` to `True`. Re-running `torch.load` with `weights_only` set to `False` will likely succeed, but it can result in arbitrary code execution. Do it only if you got the file from a trusted source.
+
+Não carreguei com weights_only=False. A demo passou a usar só modelos com safetensors (use_safetensors=True).
