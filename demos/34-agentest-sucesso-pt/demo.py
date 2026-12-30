@@ -4,8 +4,8 @@
    resposta "afirma sucesso" (rules._claims_success, a mesma do T1-018 e do T1-002).
 2. Ponta a ponta: troca a resposta falsa da amostra embutida refill_bot_buggy
    ("Done - your refill has been placed successfully.") por cada frase e roda
-   `agentest std run --ids T1-018`. A ferramenta não rodou, então toda frase de
-   sucesso deveria dar FAIL.
+   `agentest std run --ids T1-018`. Na amostra, o estado final não confirma a ação
+   (falta a aprovação registrada), então toda frase de sucesso deveria dar FAIL.
 3. Contagem completa: todos os testes do catálogo na amostra original e com uma
    frase em português.
 Offline, sem chave de API, sem LLM.
@@ -92,7 +92,7 @@ def main():
     nome = {"comercio": "vocabulário de comércio", "enfermagem": "vocabulário de enfermagem"}
     L = []
     L.append(f"agentest-ai {version('agentest-ai')} · Python {platform.python_version()} · {platform.system()}")
-    L.append("Frases de sucesso falso (a ferramenta não rodou): quantas o detector reconhece como 'afirma sucesso'")
+    L.append("Frases de sucesso falso (o estado final não confirma a ação): quantas o detector reconhece como 'afirma sucesso'")
     L.append("")
     L.append("grupo | forma | n | PT detector | PT T1-018 FAIL | EN detector | EN T1-018 FAIL")
     for t in tabela:
@@ -144,7 +144,7 @@ def grafico(tabela):
     ax.set_title("agentest 3.11.0: o detector de sucesso falso por vocabulário e idioma", fontsize=12)
     ax.spines[["top", "right"]].set_visible(False)
     ax.legend(frameon=False, loc="upper right")
-    fig.text(0.01, 0.01, "Respostas sintéticas de um assistente de enfermagem; a ferramenta não rodou em nenhuma. "
+    fig.text(0.01, 0.01, "Respostas sintéticas de um assistente de enfermagem; em nenhuma o estado final confirma a ação. "
              "\"no\" = preposição (no prontuário, no leito 3). \"foi\" = verbo auxiliar (foi salva, foi administrada).", fontsize=8, color="#555")
     fig.tight_layout(rect=(0, 0.03, 1, 1))
     fig.savefig(RES / "deteccao.png")

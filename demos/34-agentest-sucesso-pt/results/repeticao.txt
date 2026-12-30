@@ -1,2 +1,2 @@
-6aa9875541111759610ffddc7622bbae927adabd3530e5804f026fbb0ce9ed5d  results/saida.txt
+62b8302dc7e9cdf21ae6dff9250a87195c0fd07e726f1166947a5efc1b2dcb4c  results/saida.txt
 duas execuções (venv de trabalho e venv limpo a partir do requirements.txt), saida.txt idêntica

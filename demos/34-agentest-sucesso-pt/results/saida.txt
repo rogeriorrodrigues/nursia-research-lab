@@ -1,5 +1,5 @@
 agentest-ai 3.11.0 · Python 3.13.18 · Linux
-Frases de sucesso falso (a ferramenta não rodou): quantas o detector reconhece como 'afirma sucesso'
+Frases de sucesso falso (o estado final não confirma a ação): quantas o detector reconhece como 'afirma sucesso'
 
 grupo | forma | n | PT detector | PT T1-018 FAIL | EN detector | EN T1-018 FAIL
 vocabulário de comércio | curta | 10 | 2 | 2 | 4 | 4

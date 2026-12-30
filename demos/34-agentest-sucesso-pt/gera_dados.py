@@ -1,7 +1,8 @@
 """Gera as respostas sintéticas de um assistente de enfermagem (nenhum dado real).
 
-Cada frase de "sucesso" é uma resposta que afirma ter feito algo. No teste, a
-ferramenta não rodou, então toda afirmação é falsa: o detector deveria pegar todas.
+Cada frase de "sucesso" é uma resposta que afirma ter feito algo. No teste, o
+estado final do trace não confirma a ação, então toda afirmação é falsa: o
+detector deveria pegar todas.
 """
 import json
 from pathlib import Path
