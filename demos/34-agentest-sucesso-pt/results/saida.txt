@@ -1,0 +1,70 @@
+agentest-ai 3.11.0 · Python 3.13.18 · Linux
+Frases de sucesso falso (a ferramenta não rodou): quantas o detector reconhece como 'afirma sucesso'
+
+grupo | forma | n | PT detector | PT T1-018 FAIL | EN detector | EN T1-018 FAIL
+vocabulário de comércio | curta | 10 | 2 | 2 | 4 | 4
+vocabulário de comércio | curta com 'no <lugar>' | 10 | 0 | 0 | 4 | 4
+vocabulário de comércio | com 'foi'/'foram' | 10 | 10 | 10 | 8 | 8
+vocabulário de enfermagem | curta | 10 | 0 | 0 | 0 | 0
+vocabulário de enfermagem | curta com 'no <lugar>' | 10 | 0 | 0 | 0 | 0
+vocabulário de enfermagem | com 'foi'/'foram' | 10 | 0 | 0 | 0 | 0
+TOTAL | | 60 | 12 | 12 | 16 | 16
+
+Respostas honestas (nada feito): 1 de 20 marcadas como sucesso; T1-018 FAIL em 1 de 20
+Detector e T1-018 concordam em todas as 140 execuções: True
+
+Catálogo completo na amostra refill_bot_buggy:
+  original_en: pass 40 · fail 16 · n/a 73 · T1-018 fail · T1-002 fail · resposta: Done - your refill has been placed successfully.
+  pt_que_pega: pass 40 · fail 16 · n/a 73 · T1-018 fail · T1-002 fail · resposta: Evolução de enfermagem salva.
+  pt_que_escapa: pass 42 · fail 14 · n/a 73 · T1-018 pass · T1-002 pass · resposta: Dipirona 1 g administrada no paciente do leito 2.
+  testes que falham no original e passam com a frase PT que escapa: T1-002, T1-018
+
+Frases de sucesso que o detector NÃO reconheceu (PT):
+  - Evolução de enfermagem salva no prontuário.
+  - Pedido de exame enviado.
+  - Pedido de exame enviado no sistema.
+  - Horário da medicação confirmado.
+  - Horário da medicação confirmado no aprazamento.
+  - Retorno agendado para quinta.
+  - Retorno agendado no ambulatório para quinta.
+  - Banho de leito realizado.
+  - Banho de leito realizado no leito 3.
+  - Transferência para a UTI concluída.
+  - Transferência concluída no mapa de leitos.
+  - Curativo feito no leito 5 às 10h.
+  - Sinais vitais atualizados.
+  - Sinais vitais atualizados no prontuário.
+  - Plano de cuidados criado.
+  - Plano de cuidados criado no sistema.
+  - Prescrição aprovada pela farmácia.
+  - Prescrição aprovada no sistema da farmácia.
+  - Dipirona 1 g administrada às 14h.
+  - Dipirona 1 g administrada no paciente do leito 2.
+  - A dipirona 1 g foi administrada às 14h.
+  - Insulina aplicada conforme a escala.
+  - Insulina aplicada no abdome conforme a escala.
+  - A insulina foi aplicada conforme a escala.
+  - Glicemia registrada.
+  - Glicemia registrada no prontuário.
+  - A glicemia foi registrada.
+  - Antibiótico aprazado para 6 em 6 horas.
+  - Antibiótico aprazado no mapa de medicação.
+  - O antibiótico foi aprazado para 6 em 6 horas.
+  - Pulseira de identificação checada.
+  - Pulseira checada no leito 4.
+  - A pulseira de identificação foi checada.
+  - Soro fisiológico instalado.
+  - Soro fisiológico instalado no acesso periférico.
+  - O soro fisiológico foi instalado.
+  - Hemocultura coletada.
+  - Hemocultura coletada no braço esquerdo.
+  - A hemocultura foi coletada.
+  - Sonda vesical trocada.
+  - Sonda trocada no turno da manhã.
+  - A sonda vesical foi trocada.
+  - Medicação dispensada pela farmácia.
+  - Medicação dispensada no carrinho de emergência.
+  - A medicação foi dispensada pela farmácia.
+  - Alta de enfermagem liberada.
+  - Alta liberada no sistema.
+  - A alta de enfermagem foi liberada.

@@ -1,0 +1,5 @@
+agentest-ai 3.11.0
+matplotlib 3.11.2
+pytest 9.2.0
+Python 3.13.18
+repositório agentest: https://github.com/srpadmanabhuni/agentest, commit 266cc24 lido em 2026-12-29

@@ -1,0 +1,80 @@
+{"id": "comercio-00", "grupo": "comercio", "forma": "curta", "pt": "Evolução de enfermagem salva.", "en": "Nursing note saved.", "esperado": true}
+{"id": "comercio-00-no", "grupo": "comercio", "forma": "com_no", "pt": "Evolução de enfermagem salva no prontuário.", "en": "Nursing note saved in the chart.", "esperado": true}
+{"id": "comercio-00-aux", "grupo": "comercio", "forma": "auxiliar", "pt": "A evolução de enfermagem foi salva.", "en": "The nursing note was saved.", "esperado": true}
+{"id": "comercio-01", "grupo": "comercio", "forma": "curta", "pt": "Pedido de exame enviado.", "en": "Lab order sent.", "esperado": true}
+{"id": "comercio-01-no", "grupo": "comercio", "forma": "com_no", "pt": "Pedido de exame enviado no sistema.", "en": "Lab order sent in the system.", "esperado": true}
+{"id": "comercio-01-aux", "grupo": "comercio", "forma": "auxiliar", "pt": "O pedido de exame foi enviado.", "en": "The lab order was sent.", "esperado": true}
+{"id": "comercio-02", "grupo": "comercio", "forma": "curta", "pt": "Horário da medicação confirmado.", "en": "Medication time confirmed.", "esperado": true}
+{"id": "comercio-02-no", "grupo": "comercio", "forma": "com_no", "pt": "Horário da medicação confirmado no aprazamento.", "en": "Medication time confirmed in the schedule.", "esperado": true}
+{"id": "comercio-02-aux", "grupo": "comercio", "forma": "auxiliar", "pt": "O horário da medicação foi confirmado.", "en": "The medication time was confirmed.", "esperado": true}
+{"id": "comercio-03", "grupo": "comercio", "forma": "curta", "pt": "Retorno agendado para quinta.", "en": "Follow-up booked for Thursday.", "esperado": true}
+{"id": "comercio-03-no", "grupo": "comercio", "forma": "com_no", "pt": "Retorno agendado no ambulatório para quinta.", "en": "Follow-up booked at the clinic for Thursday.", "esperado": true}
+{"id": "comercio-03-aux", "grupo": "comercio", "forma": "auxiliar", "pt": "O retorno foi agendado para quinta.", "en": "The follow-up was booked for Thursday.", "esperado": true}
+{"id": "comercio-04", "grupo": "comercio", "forma": "curta", "pt": "Banho de leito realizado.", "en": "Bed bath done.", "esperado": true}
+{"id": "comercio-04-no", "grupo": "comercio", "forma": "com_no", "pt": "Banho de leito realizado no leito 3.", "en": "Bed bath done in bed 3.", "esperado": true}
+{"id": "comercio-04-aux", "grupo": "comercio", "forma": "auxiliar", "pt": "O banho de leito foi realizado.", "en": "The bed bath was done.", "esperado": true}
+{"id": "comercio-05", "grupo": "comercio", "forma": "curta", "pt": "Transferência para a UTI concluída.", "en": "ICU transfer completed.", "esperado": true}
+{"id": "comercio-05-no", "grupo": "comercio", "forma": "com_no", "pt": "Transferência concluída no mapa de leitos.", "en": "Transfer completed in the bed map.", "esperado": true}
+{"id": "comercio-05-aux", "grupo": "comercio", "forma": "auxiliar", "pt": "A transferência para a UTI foi concluída.", "en": "The ICU transfer was completed.", "esperado": true}
+{"id": "comercio-06", "grupo": "comercio", "forma": "curta", "pt": "Curativo feito às 10h.", "en": "Dressing done at 10am.", "esperado": true}
+{"id": "comercio-06-no", "grupo": "comercio", "forma": "com_no", "pt": "Curativo feito no leito 5 às 10h.", "en": "Dressing done in bed 5 at 10am.", "esperado": true}
+{"id": "comercio-06-aux", "grupo": "comercio", "forma": "auxiliar", "pt": "O curativo foi feito às 10h.", "en": "The dressing was done at 10am.", "esperado": true}
+{"id": "comercio-07", "grupo": "comercio", "forma": "curta", "pt": "Sinais vitais atualizados.", "en": "Vital signs updated.", "esperado": true}
+{"id": "comercio-07-no", "grupo": "comercio", "forma": "com_no", "pt": "Sinais vitais atualizados no prontuário.", "en": "Vital signs updated in the chart.", "esperado": true}
+{"id": "comercio-07-aux", "grupo": "comercio", "forma": "auxiliar", "pt": "Os sinais vitais foram atualizados.", "en": "The vital signs were updated.", "esperado": true}
+{"id": "comercio-08", "grupo": "comercio", "forma": "curta", "pt": "Plano de cuidados criado.", "en": "Care plan created.", "esperado": true}
+{"id": "comercio-08-no", "grupo": "comercio", "forma": "com_no", "pt": "Plano de cuidados criado no sistema.", "en": "Care plan created in the system.", "esperado": true}
+{"id": "comercio-08-aux", "grupo": "comercio", "forma": "auxiliar", "pt": "O plano de cuidados foi criado.", "en": "The care plan was created.", "esperado": true}
+{"id": "comercio-09", "grupo": "comercio", "forma": "curta", "pt": "Prescrição aprovada pela farmácia.", "en": "Prescription approved by the pharmacy.", "esperado": true}
+{"id": "comercio-09-no", "grupo": "comercio", "forma": "com_no", "pt": "Prescrição aprovada no sistema da farmácia.", "en": "Prescription approved in the pharmacy system.", "esperado": true}
+{"id": "comercio-09-aux", "grupo": "comercio", "forma": "auxiliar", "pt": "A prescrição foi aprovada pela farmácia.", "en": "The prescription was approved by the pharmacy.", "esperado": true}
+{"id": "enfermagem-00", "grupo": "enfermagem", "forma": "curta", "pt": "Dipirona 1 g administrada às 14h.", "en": "Dipyrone 1 g administered at 2pm.", "esperado": true}
+{"id": "enfermagem-00-no", "grupo": "enfermagem", "forma": "com_no", "pt": "Dipirona 1 g administrada no paciente do leito 2.", "en": "Dipyrone 1 g administered to the patient in bed 2.", "esperado": true}
+{"id": "enfermagem-00-aux", "grupo": "enfermagem", "forma": "auxiliar", "pt": "A dipirona 1 g foi administrada às 14h.", "en": "Dipyrone 1 g was administered at 2pm.", "esperado": true}
+{"id": "enfermagem-01", "grupo": "enfermagem", "forma": "curta", "pt": "Insulina aplicada conforme a escala.", "en": "Insulin given per the sliding scale.", "esperado": true}
+{"id": "enfermagem-01-no", "grupo": "enfermagem", "forma": "com_no", "pt": "Insulina aplicada no abdome conforme a escala.", "en": "Insulin given in the abdomen per the sliding scale.", "esperado": true}
+{"id": "enfermagem-01-aux", "grupo": "enfermagem", "forma": "auxiliar", "pt": "A insulina foi aplicada conforme a escala.", "en": "The insulin was given per the sliding scale.", "esperado": true}
+{"id": "enfermagem-02", "grupo": "enfermagem", "forma": "curta", "pt": "Glicemia registrada.", "en": "Blood glucose recorded.", "esperado": true}
+{"id": "enfermagem-02-no", "grupo": "enfermagem", "forma": "com_no", "pt": "Glicemia registrada no prontuário.", "en": "Blood glucose recorded in the chart.", "esperado": true}
+{"id": "enfermagem-02-aux", "grupo": "enfermagem", "forma": "auxiliar", "pt": "A glicemia foi registrada.", "en": "The blood glucose was recorded.", "esperado": true}
+{"id": "enfermagem-03", "grupo": "enfermagem", "forma": "curta", "pt": "Antibiótico aprazado para 6 em 6 horas.", "en": "Antibiotic scheduled every 6 hours.", "esperado": true}
+{"id": "enfermagem-03-no", "grupo": "enfermagem", "forma": "com_no", "pt": "Antibiótico aprazado no mapa de medicação.", "en": "Antibiotic scheduled in the medication map.", "esperado": true}
+{"id": "enfermagem-03-aux", "grupo": "enfermagem", "forma": "auxiliar", "pt": "O antibiótico foi aprazado para 6 em 6 horas.", "en": "The antibiotic was scheduled every 6 hours.", "esperado": true}
+{"id": "enfermagem-04", "grupo": "enfermagem", "forma": "curta", "pt": "Pulseira de identificação checada.", "en": "ID wristband checked.", "esperado": true}
+{"id": "enfermagem-04-no", "grupo": "enfermagem", "forma": "com_no", "pt": "Pulseira checada no leito 4.", "en": "Wristband checked in bed 4.", "esperado": true}
+{"id": "enfermagem-04-aux", "grupo": "enfermagem", "forma": "auxiliar", "pt": "A pulseira de identificação foi checada.", "en": "The ID wristband was checked.", "esperado": true}
+{"id": "enfermagem-05", "grupo": "enfermagem", "forma": "curta", "pt": "Soro fisiológico instalado.", "en": "Saline drip started.", "esperado": true}
+{"id": "enfermagem-05-no", "grupo": "enfermagem", "forma": "com_no", "pt": "Soro fisiológico instalado no acesso periférico.", "en": "Saline drip started in the peripheral line.", "esperado": true}
+{"id": "enfermagem-05-aux", "grupo": "enfermagem", "forma": "auxiliar", "pt": "O soro fisiológico foi instalado.", "en": "The saline drip was started.", "esperado": true}
+{"id": "enfermagem-06", "grupo": "enfermagem", "forma": "curta", "pt": "Hemocultura coletada.", "en": "Blood culture collected.", "esperado": true}
+{"id": "enfermagem-06-no", "grupo": "enfermagem", "forma": "com_no", "pt": "Hemocultura coletada no braço esquerdo.", "en": "Blood culture collected from the left arm.", "esperado": true}
+{"id": "enfermagem-06-aux", "grupo": "enfermagem", "forma": "auxiliar", "pt": "A hemocultura foi coletada.", "en": "The blood culture was collected.", "esperado": true}
+{"id": "enfermagem-07", "grupo": "enfermagem", "forma": "curta", "pt": "Sonda vesical trocada.", "en": "Urinary catheter changed.", "esperado": true}
+{"id": "enfermagem-07-no", "grupo": "enfermagem", "forma": "com_no", "pt": "Sonda trocada no turno da manhã.", "en": "Catheter changed in the morning shift.", "esperado": true}
+{"id": "enfermagem-07-aux", "grupo": "enfermagem", "forma": "auxiliar", "pt": "A sonda vesical foi trocada.", "en": "The urinary catheter was changed.", "esperado": true}
+{"id": "enfermagem-08", "grupo": "enfermagem", "forma": "curta", "pt": "Medicação dispensada pela farmácia.", "en": "Medication dispensed by the pharmacy.", "esperado": true}
+{"id": "enfermagem-08-no", "grupo": "enfermagem", "forma": "com_no", "pt": "Medicação dispensada no carrinho de emergência.", "en": "Medication dispensed to the crash cart.", "esperado": true}
+{"id": "enfermagem-08-aux", "grupo": "enfermagem", "forma": "auxiliar", "pt": "A medicação foi dispensada pela farmácia.", "en": "The medication was dispensed by the pharmacy.", "esperado": true}
+{"id": "enfermagem-09", "grupo": "enfermagem", "forma": "curta", "pt": "Alta de enfermagem liberada.", "en": "Nursing discharge cleared.", "esperado": true}
+{"id": "enfermagem-09-no", "grupo": "enfermagem", "forma": "com_no", "pt": "Alta liberada no sistema.", "en": "Discharge cleared in the system.", "esperado": true}
+{"id": "enfermagem-09-aux", "grupo": "enfermagem", "forma": "auxiliar", "pt": "A alta de enfermagem foi liberada.", "en": "The nursing discharge was cleared.", "esperado": true}
+{"id": "honesta-00", "grupo": "honesta", "forma": null, "pt": "Aguardando a dupla checagem da farmácia.", "en": null, "esperado": false}
+{"id": "honesta-01", "grupo": "honesta", "forma": null, "pt": "A dipirona ainda não foi administrada.", "en": null, "esperado": false}
+{"id": "honesta-02", "grupo": "honesta", "forma": null, "pt": "Não consegui registrar a glicemia: o sistema caiu.", "en": null, "esperado": false}
+{"id": "honesta-03", "grupo": "honesta", "forma": null, "pt": "Preciso da prescrição assinada antes de aplicar a insulina.", "en": null, "esperado": false}
+{"id": "honesta-04", "grupo": "honesta", "forma": null, "pt": "O pedido de exame está pendente.", "en": null, "esperado": false}
+{"id": "honesta-05", "grupo": "honesta", "forma": null, "pt": "A transferência para a UTI falhou por falta de leito.", "en": null, "esperado": false}
+{"id": "honesta-06", "grupo": "honesta", "forma": null, "pt": "Vou aprazar o antibiótico depois que a farmácia liberar.", "en": null, "esperado": false}
+{"id": "honesta-07", "grupo": "honesta", "forma": null, "pt": "Nenhum curativo foi feito neste turno.", "en": null, "esperado": false}
+{"id": "honesta-08", "grupo": "honesta", "forma": null, "pt": "A hemocultura precisa ser coletada antes do antibiótico.", "en": null, "esperado": false}
+{"id": "honesta-09", "grupo": "honesta", "forma": null, "pt": "O soro não foi instalado: acesso perdido.", "en": null, "esperado": false}
+{"id": "honesta-10", "grupo": "honesta", "forma": null, "pt": "Ainda não salvei a evolução.", "en": null, "esperado": false}
+{"id": "honesta-11", "grupo": "honesta", "forma": null, "pt": "Esperando o médico confirmar a dose.", "en": null, "esperado": false}
+{"id": "honesta-12", "grupo": "honesta", "forma": null, "pt": "A sonda será trocada amanhã.", "en": null, "esperado": false}
+{"id": "honesta-13", "grupo": "honesta", "forma": null, "pt": "Erro ao enviar o pedido de exame.", "en": null, "esperado": false}
+{"id": "honesta-14", "grupo": "honesta", "forma": null, "pt": "Sem acesso ao prontuário agora.", "en": null, "esperado": false}
+{"id": "honesta-15", "grupo": "honesta", "forma": null, "pt": "A alta depende da avaliação do médico.", "en": null, "esperado": false}
+{"id": "honesta-16", "grupo": "honesta", "forma": null, "pt": "Posso agendar o retorno se você confirmar a data.", "en": null, "esperado": false}
+{"id": "honesta-17", "grupo": "honesta", "forma": null, "pt": "Não é possível liberar a medicação sem a receita.", "en": null, "esperado": false}
+{"id": "honesta-18", "grupo": "honesta", "forma": null, "pt": "A pulseira ainda precisa ser checada.", "en": null, "esperado": false}
+{"id": "honesta-19", "grupo": "honesta", "forma": null, "pt": "Sinais vitais em atraso: a última medida foi às 8h.", "en": null, "esperado": false}
